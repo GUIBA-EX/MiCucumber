@@ -1,3 +1,5 @@
+**English** · [简体中文](README.zh-CN.md)
+
 # MiCucumber, a set of mitochondrial PCR primers for metabarcoding environmental DNA from sea cucumbers: in silico coverage of 166 species across six orders
 
 **Fei Xia**
@@ -6,7 +8,7 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 *Correspondence* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[简体中文项目简介](README.zh-CN.md) · [PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite this revision](publications/submission/MiCucumber.bib)
+[PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite this revision](publications/submission/MiCucumber.bib)
 
 **Primers** · [Pairs and lengths](Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [SD](Data_S1/sequences/SD.fasta) · [SD5](Data_S1/sequences/SD5.fasta)
 
@@ -188,8 +190,6 @@ SD5 more than tripled the coverage of SD at the one-mismatch limit while preserv
 Data S1 includes the primer catalogue, results for each accession, scripts and checksums. Each record links the accession version to a taxonomic name and the selection decision (Takahashi et al. 2025). Source data are available from the [MiCucumber repository](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52) and [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701).
 
 ## Declarations
-
-**Previous presentation.** We first presented MiCucumber at the [2024 meeting of the Japanese Coral Reef Society](https://nissili.co.jp/cms/wp-content/uploads/2024/11/JCRS_NL103.pdf#page=8) (poster P-45).
 
 **Ethics.** All analyses used public sequence records and involved no new animal sampling or sequencing.
 
