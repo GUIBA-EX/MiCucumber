@@ -1,5 +1,13 @@
 # MiCucumber changelog
 
+## Working revision, 27 December 2026
+
+- Compare the single 16S SD pair, SD5 (2F + 3R) and supplemented LD with hol.11 and Holo3 on 174 representatives, 166 shared evaluable records and 31 additional accessions.
+- Add standalone SD and SD5 files, recalculate insert groups, and document the 169-species selection set, component omissions and 5′ sensitivity. Retain the earlier three-oligonucleotide formulation as a historical control.
+- Recompute MIDORI2 GB273 matches and show the effect of limiting 16S references to at least 1,200 bp. Check exact 16S hits independently.
+- Compare insert identity on shared accessions. Audit five COI genus fields and two family fields and report a sensitivity analysis for alternative valid identifiers.
+- Update the manuscript, supporting tables and figures, editable letter and bilingual documentation. Keep the archived v1.8 manuscript intact.
+
 ## Preprint v1.8
 
 - Compare 12S and COI on shared five-window and short-window species panels alongside the available panels.

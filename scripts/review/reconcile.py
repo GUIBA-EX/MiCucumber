@@ -3,12 +3,13 @@ from pathlib import Path
 from Bio import SeqIO
 from collections import defaultdict,Counter
 root=Path(__file__).resolve().parents[2]; work=root/'work/review'; db=json.loads((work/'worms_results.json').read_text())
+checked={x['AphiaID']:x for x in json.loads((root/'results/comparison_202612/worms_accepted.json').read_text())}
 def clean(n):return re.sub(r'\s*\([^)]*\)','',n or '').strip()
 def match(name):
  items=db.get(name) or []
  for x in items:
   if x.get('rank')=='Species' and clean(x.get('scientificname')).casefold()==clean(name).casefold() and x.get('class')=='Holothuroidea':
-   return dict(species=clean(x.get('valid_name') or name),genus=x.get('genus') or name.split()[0],family=x.get('family') or '',order=x.get('order') or '',status=x.get('status') or '',aphia=x.get('valid_AphiaID'))
+   return dict(species=clean(x.get('valid_name') or name),genus=clean(x.get('valid_name') or name).split()[0],family=checked.get(x.get('valid_AphiaID'),x).get('family') or '',order=x.get('order') or '',status=x.get('status') or '',aphia=x.get('valid_AphiaID'))
  return None
 aln={r.id.removeprefix('_R_'):r for r in SeqIO.parse(root/'markers/12S_COI/COI/aligned.fasta','fasta')}
 anchor=(root/'markers/12S_COI/COI/anchor.txt').read_text().strip();cols=[i for i,b in enumerate(str(aln[anchor].seq)) if b!='-']

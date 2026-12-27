@@ -8,35 +8,51 @@
 
 [Word 稿件](publications/submission/MiCucumber_revision.docx) · [补充材料 PDF](publications/submission/Supplementary.pdf) · [引物对表](publications/submission/ESM_1.xlsx) · [完整序列表](publications/submission/ESM_2.xlsx) · [Fig. 1 A4](publications/submission/figures/Fig1_A4.pdf)
 
-## 全部引物
+## 16S 短片段方案
 
-项目提供靶向 16S、12S 和 COI 的 29 对基础引物，以及 3 条 16S 谱系补充寡核苷酸。上方完整 FASTA 和序列表可用于测试不同基因和长度的方案。XS、S、M、L、XL 表示长度等级，D 表示简并引物对。 [16S 引物对表](sequences/primer_pairs.csv) · [12S 与 COI 引物对表](markers/12S_COI/candidates.csv) · [谱系补充组合](results/lineage_evaluation/README.md)
+[SD5（2F + 3R）](sequences/SD5.fasta) 为五条引物的组合。[SD（1F + 1R）](sequences/SD.fasta) 为原始简并引物对。SD5 保留 SD 两条引物，另加 F29、R14 和 R83。六种正反向配对的内部条形码区相同。早期树手目补充引物仅用作历史对照，两个文件均不包含该条原序列。
 
-## 详细计算比较
+[四套详细方案](sequences/detailed_assays.fasta)还包括带 Elasipodida 补充引物的 16S LD 和 COI LD 引物对。完整目录包含 16S、12S 和 COI 共 29 对基础引物、3 条谱系补充引物及 SD5 的 5 条记录。66 条记录中有 61 种不同的序列。XS 至 XL 表示长度等级，D 表示简并。[16S 基础引物对](sequences/primer_pairs.csv) · [12S 与 COI 基础引物对](markers/12S_COI/candidates.csv)
 
-| 方案 | 参考跨度 | 每条引物 0 / ≤1 / ≤2 个错配时匹配物种 | MIDORI2 非目标物种，≤2 个错配 |
+## 2026 年 12 月 27 日修订稿
+
+以 [2024 年日本珊瑚礁学会海报 P-45](https://nissili.co.jp/cms/wp-content/uploads/2024/11/JCRS_NL103.pdf#page=8) 记录项目沿革。本次用相同的序列筛选规则比较 MiCucumber、[hol.11](https://doi.org/10.56899/151.03.14) 和 [Holo3](https://doi.org/10.3897/arphapreprints.e227713)。本版为计算研究工作稿，旧版 [v1.8](publications/MiCucumber_preprint.pdf) 使用了不同的面板及匹配规则。
+
+![主图 2，海参共同面板与非目标参考匹配](publications/submission/figures/figure2_coverage.png)
+
+### 16S 共同面板
+
+每格依次列出每条引物允许 0、≤1、≤2 个错配时的匹配数。174 条代表记录中，8 条未完整覆盖 hol.11 反向结合区。共同面板只保留其余 166 条。非目标统计来自MIDORI2 GB273 数据库，每个物种标签保留最长序列。
+
+| 方案 | 共同面板（166） | 全部代表（174） | 非目标标签（118,998） |
 |---|---:|---:|---:|
-| 16S SD | 226 bp | 1 / 46 / 155，分母 174 | 7 |
-| 16S LD | 302 bp | 29 / 66 / 99，分母 174 | 45 |
-| COI LD | 293 bp | 10 / 58 / 118，分母 274 | 0 |
+| MiCucumber 16S SD | 0 / 24 / 127 | 0 / 24 / 130 | 0 / 0 / 2 |
+| MiCucumber 16S SD5 | 5 / 84 / 155 | 5 / 84 / 158 | 0 / 0 / 3 |
+| MiCucumber 16S LD | 29 / 64 / 92 | 29 / 66 / 99 | 0 / 0 / 45 |
+| hol.11 | 122 / 161 / 163 | 122 / 161 / 163 | 1 / 1,267 / 49,352 |
+| Holo3 | 144 / 164 / 166 | 150 / 172 / 174 | 423 / 6,370 / 34,148 |
 
-此处详细比较的两套 16S 方案各含一条补充寡核苷酸。表中列出采用更新后 MIDORI2 面板评估的方案。COI 分母为经 WoRMS 统一物种名、在既有比对中窗口可评价的面板，四个未能精确匹配的物种名列在审核记录中。两套 16S 方案均未匹配 5 个无足目代表，COI LD 匹配 19 个代表中的 1 个。同一套最多两个错配规则下，文献引物 hol.11 匹配 163/174 个海参代表物种，并匹配 49,352 个 MIDORI2 非目标物种。MIDORI2 收录真核生物线粒体参考，结果均为计算预测。 [分目匹配](results/complementarity/) · [MIDORI2 命中物种](results/specificity/) · [参考片段分辨率](results/resolution/)
+每端最多 1 个错配时，SD5 保留 SD 命中的全部 24 种，新增 60 种。每端最多 2 个错配时，SD5 与 LD 分别搜索后合计覆盖 174 种中的 166 种，均未命中 5 种无足目。筛选 SD5 时参考了排除无足目后的 169 种、额外记录及 MIDORI2 背景数据。若忽略每条引物的 5′ 首位，每端最多 2 个错配时，SD 的非目标标签从 2 增至 237，SD5 从 3 增至 261。结果受匹配规则影响，部分评价数据参与过筛选。[组分与 5′ 端敏感性核查](results/comparison_202612/sd_sensitivity.csv)
 
-![引物位置](publications/submission/figures/figure1_positions.png)
+普通 S 引物对在 174 种中分别命中 5、26、110 种。COI LD 在单独的 274 种面板中分别命中 10、58、118 种，未命中 242,622 个 COI 非目标标签中的任何一个。
 
-[各目匹配情况](publications/submission/figures/figure2_coverage.png) · [参考片段一致度](publications/submission/figures/figure3_identity.png) · [复现说明](scripts/review/README.md)
+**共同记录的条形码比较**　SD5 和 Holo3 共同检出 158 个物种的 1,351 条无模糊碱基记录。两者按序列分组的结果完全一致，共 490 组。SD5 多出的 11 个碱基没有进一步拆分这些组。单对 SD 与 Holo3 共有 1,255 条记录，二者均形成相同的 427 组。
 
-普通 16S S 在同一批 174 个物种中，0、≤1、≤2 个错配时分别匹配 5、26、110 个物种，新增比较包括目标匹配与片段相似度。Fig. 1 展示七个目、21 个科的 31 条代表序列及五档结合位置；Fig. 3 按目展示 16S SD，其他引物矩阵见补充 Fig. S5。
+[比较数据与复现说明](results/comparison_202612/README.md) · [逐条判定](results/comparison_202612/membership.csv) · [共同记录](results/comparison_202612/sd5_holo3_shared.csv) · [分目结果](publications/submission/figures/FigS6.png) · [片段一致度](publications/submission/figures/figure3_identity.png) · [引物位置](publications/submission/figures/figure1_positions.png)
 
-## 三套详细比较方案的序列
+## 四套详细比较方案的序列
 
-序列方向为 5′→3′。每套 16S 方案使用所列主引物对及对应的补充寡核苷酸。
+序列按 5′→3′ 方向书写，按所属方案分别列出。
 
 | 方案 | 寡核苷酸 | 序列 |
 |---|---|---|
 | 16S SD | F | `TAAGAAAGACGARAAGACCCTRTC` |
 | 16S SD | R | `GAGAAGATGACGCTGTTATCCCTR` |
-| 16S SD | R-Dendrochirotida | `AAGGAGATTACGCTGTTATCCCTG` |
+| 16S SD5 | F0 | `TAAGAAAGACGARAAGACCCTRTC` |
+| 16S SD5 | F29 | `TCAGAAAGACGAGAAGACCCTGTC` |
+| 16S SD5 | R0 | `GAGAAGATGACGCTGTTATCCCTR` |
+| 16S SD5 | R14 | `AGGAGATGACGCTGTTATCCCTG` |
+| 16S SD5 | R83 | `TTAAAGGAGATTACGCTGTTATCCCTG` |
 | 16S LD | F | `AGACTTGTATGAAYGGCRAAACMT` |
 | 16S LD | F-Elasipodida | `AAACTAGTATGAATGGCTTTTCAT` |
 | 16S LD | R | `CGCTGTTATCCCTGCRGT` |
@@ -45,7 +61,24 @@
 
 ## 参考片段分辨率
 
-在可评价参考记录中，16S SD 的 483 种不同片段有 473 种仅对应一个物种，16S LD 为 338/346，COI LD 为 666/683。物种、属、科各层级结果和共享序列见分辨率表。
+在可评价参考记录中，各方案仅对应一个物种的片段占所有不同片段的比例分别为 16S SD 417/427、SD5 480/490，16S LD 为 338/346，COI LD 为 666/683。Holo3 对应的全部记录为 507/518。详见[不同分类层级结果](results/comparison_202612/resolution.csv)和[共享序列](results/comparison_202612/collisions.csv)。
+
+<details>
+<summary>16S 基础引物对（不含谱系补充序列）</summary>
+
+| 16S | F (5′–3′) | R (5′–3′) |
+|---|---|---|
+| XS | `AACTTTGGTTGGGGYAAC` | `TTTCCCCAATCCAACATCGA` |
+| S | `CCAGAAAGACGAGAAGACCCTGTC` | `GAGGAGATAACGCTGTTATCCCTG` |
+| SD | `TAAGAAAGACGARAAGACCCTRTC` | `GAGAAGATGACGCTGTTATCCCTR` |
+| M | `AAACTTCTATTAACGTGAAGAA` | `GTTATCCCTGCGGTAACT` |
+| MD | `AAACTTCTATTHAYGTGAAGAA` | `GTTATCCCTGCGGTAACT` |
+| L | `AGACTCGTATGAACGGCAAAACCT` | `CGCTGTTATCCCTGCGGT` |
+| LD | `AGACTTGTATGAAYGGCRAAACMT` | `CGCTGTTATCCCTGCRGT` |
+| XL | `GGTCACGCCTGCCCAGTGGA` | `AAGATAACGCTGTTATCCCTGCGGTAACTT` |
+| XLD | `GGTAACGCCTGCCCARTGGA` | `GAGATTACGCTGTTATCCCTGCGGTAACTD` |
+
+</details>
 
 <details>
 <summary>先前比较与补充材料</summary>

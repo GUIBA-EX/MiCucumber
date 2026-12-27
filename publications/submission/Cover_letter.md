@@ -6,17 +6,17 @@ Dear Editors,
 
 Please consider my manuscript “MiCucumber — in silico design and evaluation of mitochondrial primers for sea cucumber eDNA metabarcoding” as a Methods and Resource Article in *Conservation Genetics Resources*.
 
-MiCucumber provides 29 primer pairs from three mitochondrial loci and three supplementary oligonucleotides for sea cucumber surveys. The manuscript examines three assays in detail using reference-based estimates of target matching, non-target matches and taxonomic resolution. The complete catalogue, comparator and evaluation records give researchers a common basis for testing assays across loci and product lengths.
+The manuscript asks how primer choice changes the sea cucumbers represented in a reference screen and how well the recovered sequences distinguish species. It provides 29 candidate pairs and a comparison of three MiCucumber 16S formulations with hol.11 and Holo3 under the same matching rules.
 
-This study used public sequence data and computational evaluation. The results identify trade-offs and poorly represented lineages that can guide validation with tissue DNA, mock communities and environmental samples. The resource is relevant to monitoring harvested sea cucumber assemblages, including groups containing taxa listed in Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora.
+At one mismatch per primer, the five-oligonucleotide SD5 pool matched 84 of 174 species compared with 24 for the SD pair. At two mismatches, SD5 retrieved fewer sea cucumber species and substantially fewer non-target labels than Holo3. The two assays grouped their 1,351 shared accessions identically by insert sequence. The study distinguishes the effects of primer choice on retrieval from those of barcode length on taxonomic resolution. The study is computational and includes no new experimental validation.
 
-The manuscript discloses generative AI assistance with analysis scripting and drafting.
+The manuscript cites the 2024 MiCucumber conference presentation and the recent Holo3 preprint. An earlier computational preprint is available through the MiCucumber GitHub repository. The manuscript discloses the use of generative AI for scripting and drafting.
 
 Potential reviewers for the editors’ consideration, subject to an independence check by the author:
 
 - Ryan Kelly, University of Washington, United States. Marine environmental DNA and the interpretation of biodiversity monitoring data. <https://smea.uw.edu/faculty/ryan-kelly/>
 - Elise Furlan, University of Canberra, Australia. Aquatic environmental DNA assay development and validation. <https://researchprofiles.canberra.edu.au/en/persons/elise-furlan/>
-- Rupert A. Collins, Natural History Museum, United Kingdom. Marine environmental DNA and DNA barcode reference libraries. <https://www.nhm.ac.uk/business-services/publishing/Journals.html>
+- Rupert A. Collins, Natural History Museum, United Kingdom. Marine environmental DNA and DNA barcode reference libraries.
 
 Sincerely,
 

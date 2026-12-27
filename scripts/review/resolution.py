@@ -12,6 +12,7 @@ for obj in matches:
 for r in accepted.values():
  if r.get('species') and r.get('family'):namefamily[r['species']]=r['family']
 worms=json.loads((work/'worms_results.json').read_text())
+checked={x['AphiaID']:x for x in json.loads((root/'results/comparison_202612/worms_accepted.json').read_text())}
 def clean(name):return re.sub(r'\s*\([^)]*\)','',name or '').strip()
 filtered=[]
 for row in rows:
@@ -19,7 +20,7 @@ for row in rows:
   name=row['species']; candidates=worms.get(name) or []
   match=next((r for r in candidates if r.get('rank')=='Species' and clean(r.get('scientificname')).casefold()==clean(name).casefold() and r.get('class')=='Holothuroidea'),None)
   if not match:continue
-  row['species']=clean(match.get('valid_name') or name);row['genus']=row['species'].split()[0];row['family']=match.get('family') or '';row['order']=match.get('order') or ''
+  row['species']=clean(match.get('valid_name') or name);row['genus']=row['species'].split()[0];row['family']=checked.get(match.get('valid_AphiaID'),match).get('family') or '';row['order']=match.get('order') or ''
  else:row['family']=namefamily.get(row['species'],row['family'])
  filtered.append(row)
 rows=filtered

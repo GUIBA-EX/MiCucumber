@@ -8,13 +8,13 @@ PP853087.1,Protankyra bidentata,Protankyra,Synaptidae,Apodida,accepted,242013
 LR694133.1,Holothuria poli,Holothuria,Holothuriidae,Holothuriida,alternative representation,124525
 MK617314.1,Laetmogone violacea,Laetmogone,Laetmogonidae,Elasipodida,accepted,124756
 MN163001.1,Holothuria hilla,Holothuria,Holothuriidae,Holothuriida,accepted,529402
-MZ305458.1,Phyllophorus proteus,Neocucumis,Cucumariidae,Dendrochirotida,superseded combination,241991
+MZ305458.1,Phyllophorus proteus,Phyllophorus,Phyllophoridae,Dendrochirotida,superseded combination,241991
 NC_013884.1,Holothuria forskali,Holothuria,Holothuriidae,Holothuriida,accepted,1670329
 NC_045853.1,Holothuria pervicax,Holothuria,Holothuriidae,Holothuriida,accepted,210901
 NC_046508.1,Holothuria spinifera,Holothuria,Holothuriidae,Holothuriida,alternative representation,210860
 NC_046849.1,Holothuria leucospilota,Holothuria,Holothuriidae,Holothuriida,accepted,1672774
 NC_051928.1,Holothuria edulis,Holothuria,Holothuriidae,Holothuriida,accepted,1672771
-OQ731944.1,Bohadschia ocellata,Holothuria,Holothuriidae,Holothuriida,unaccepted,530032
+OQ731944.1,Bohadschia ocellata,Bohadschia,Holothuriidae,Holothuriida,unaccepted,530032
 PV998923.1,Holothuria atra,Holothuria,Holothuriidae,Holothuriida,accepted,1672768
 PZ510019.1,Thelenota anax,Thelenota,Stichopodidae,Synallactida,accepted,210915
 MK050109.1,Acaudina molpadioides,Acaudina,Caudinidae,Molpadida,accepted,241765
@@ -26,7 +26,7 @@ MZ188901.1,Isostichopus badionotus,Isostichopus,Stichopodidae,Synallactida,accep
 MZ305460.1,Holothuria fuscogilva,Holothuria,Holothuriidae,Holothuriida,alternative representation,210874
 MZ469138.1,Stichopus naso,Stichopus,Stichopodidae,Synallactida,accepted,242057
 NC_012616.1,Apostichopus japonicus,Apostichopus,Stichopodidae,Synallactida,accepted,241776
-NC_013432.1,Apostichopus nigripunctatus,Parastichopus,Stichopodidae,Synallactida,superseded combination,529433
+NC_013432.1,Apostichopus nigripunctatus,Apostichopus,Stichopodidae,Synallactida,superseded combination,529433
 NC_014454.1,Stichopus horrens,Stichopus,Stichopodidae,Synallactida,accepted,210914
 NC_026727.1,Apostichopus californicus,Apostichopus,Stichopodidae,Synallactida,accepted,529363
 NC_027086.1,Holothuria scabra,Holothuria,Holothuriidae,Holothuriida,accepted,1672770
@@ -127,7 +127,7 @@ KX874368.1,Paracucumis turricata,Paracucumis,Paracucumidae,Dendrochirotida,accep
 OP158704.1,Holothuria mammata,Holothuria,Holothuriidae,Holothuriida,alternative representation,124512
 MZ570476.1,Benthodytes sibogae,Benthodytes,Psychropotidae,Elasipodida,accepted,414292
 KX874335.1,Abyssocucumis abyssorum,Abyssocucumis,Cucumariidae,Dendrochirotida,accepted,124597
-KX874344.1,Caudina arenicola,Molpadia,Molpadiidae,Molpadida,unaccepted,1495289
+KX874344.1,Caudina arenicola,Caudina,Caudinidae,Molpadida,unaccepted,1495289
 KX874348.1,Afrocucumis africana,Afrocucumis,Sclerodactylidae,Dendrochirotida,accepted,210950
 KX874349.1,Psolidium whittakeri,Psolidium,Psolidae,Dendrochirotida,accepted,529075
 KX874402.1,Euapta tahitiensis,Euapta,Synaptidae,Apodida,accepted,528788
@@ -259,7 +259,7 @@ PP778477.1,Psychroplanes convexa,Psychroplanes,Elpidiidae,Elasipodida,accepted,5
 AF486430.1,Pseudostichopus aemulatus,Pseudostichopus,Pseudostichopodidae,Persiculida,accepted,389029
 AF486434.1,Molpadiodemas villosus,Molpadiodemas,Molpadiodemidae,Persiculida,accepted,529559
 KX874384.1,Peniagone diaphana,Peniagone,Elpidiidae,Elasipodida,accepted,124735
-MK562383.1,Sclerothyone multipes,Sclerodactyla,Sclerodactylidae,Dendrochirotida,superseded combination,1805101
+MK562383.1,Sclerothyone multipes,Sclerothyone,Sclerodactylidae,Dendrochirotida,superseded combination,1805101
 KX874387.1,Pachythyone rubra,Pachythyone,Sclerodactylidae,Dendrochirotida,accepted,529582
 KC626165.1,Euapta lappa,Euapta,Synaptidae,Apodida,accepted,124454
 MN313656.1,Psychropotes raripes,Psychropotes,Psychropotidae,Elasipodida,accepted,530148

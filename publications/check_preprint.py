@@ -1,7 +1,12 @@
 from pathlib import Path
 import csv,json,hashlib,re
 import subprocess
-repo=Path(__file__).resolve().parents[1];name=repo.name;p=repo/'publications';md=(p/f'{name}_preprint.md').read_text();prov=json.loads((p/'preprint_provenance.json').read_text())
+repo=Path(__file__).resolve().parents[1]
+p=repo/'publications'
+prov=json.loads((p/'preprint_provenance.json').read_text())
+name=json.loads((p/'release.json').read_text())['project']
+assert name==prov['project']
+md=(p/f'{name}_preprint.md').read_text()
 from tables import generated_tables
 for number,blocks in generated_tables().items():
  for block in blocks:assert block in md,f'Table {number} differs from source CSV'
@@ -14,8 +19,9 @@ assert all(len(x.strip())>150 for x in pages)
 assert not any(x in md for x in ['author confirmation','To be completed','49 labels','A/B alternatives'])
 assert 'Computational assistance' not in md and 'OpenAI Codex' not in md
 for f,d in prov['inputs'].items():assert hashlib.sha256((repo/f).read_bytes()).hexdigest()==d,f
-prov['artifacts']={f:hashlib.sha256((p/f).read_bytes()).hexdigest() for f in prov['artifacts']}
-(p/'preprint_provenance.json').write_text(json.dumps(prov,indent=2)+'\n')
+# A validation run must never replace the reference digests with observed values.
+assert set(prov['artifacts'])=={f'{name}_preprint.md',f'{name}_preprint.pdf'}
+for f,d in prov['artifacts'].items():assert hashlib.sha256((p/f).read_bytes()).hexdigest()==d,f
 flat=re.sub(r'\s+','',text)
 for x in csv.DictReader((repo/'sequences/primer_pairs.csv').open()):
  for side in ['F','R']:assert x[side] in md and x[side] in flat,(x['name'],side)
@@ -49,7 +55,7 @@ for f,d in checks['input_sha256'].items():assert hashlib.sha256((repo/f).read_by
 for scheme in ('SD-Dendrochirotida','LD-Elasipodida'):
  figure=f'figures/base_matching_{scheme}.svg'
  assert figure in md and figure in prov['inputs']
- for file in ('README.md','README.zh-CN.md'):assert figure in (repo/file).read_text()
+ assert '../'+figure in (p/'README.md').read_text(),figure
 external=repo/'results/external_panel'
 verification=json.loads((external/'verification.json').read_text())
 assert verification['status']=='PASS' and verification['assays']==33
@@ -71,4 +77,5 @@ for r in csv.DictReader((external/'summary.csv').open()):
  for key in ('exact','strict','limited','strict_GT'):
   if r[key]:assert sum(x[key]=='1' for x in rows)==int(r[key])
 result=dict(project=name,author='Fei Xia',pages=len(pages),checks=['source input hashes','artifact hashes','all released primer sequences in PDF and Markdown','all Tables 1–15 against source CSV', 'binding figures against current marker figures', 'common-panel table against CSV','conditional holdout table against CSV','eight diagnostic figures and captions','six independent lineage comparisons','29-assay diagnostic verification','15 barcode matrices and 130599 comparisons','external panel accession exclusion and prediction totals','requested section removed','no near-empty final page'],status='PASS')
-(p/'preprint_validation.json').write_text(json.dumps(result,indent=2)+'\n');print(name,'PASS',len(pages),'pages')
+assert result==json.loads((p/'preprint_validation.json').read_text()),'Historical validation report differs'
+print(name,'PASS',len(pages),'pages')

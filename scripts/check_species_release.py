@@ -1,6 +1,6 @@
 from pathlib import Path
 import csv,json,math,re,collections,xml.etree.ElementTree as ET
-p=Path(__file__).resolve().parents[1];project=p.name
+p=Path(__file__).resolve().parents[1];project=json.loads((p/'publications/release.json').read_text())['project']
 assert project in ('MiCucumber','MiLily')
 def read(f,delimiter=','):
  with f.open() as h:return list(csv.DictReader(h,delimiter=delimiter))

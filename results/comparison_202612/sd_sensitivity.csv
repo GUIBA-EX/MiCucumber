@@ -1,0 +1,85 @@
+mode,panel,n,assay,mismatches,hits,added_vs_SD,lost_vs_SD
+full,panel,174,SD,0,0,0,0
+full,panel,174,SD5,0,5,5,0
+full,panel,174,Legacy trio,0,1,1,0
+full,panel,174,SD5 minus F0,0,3,3,0
+full,panel,174,SD5 minus F29,0,2,2,0
+full,panel,174,SD5 minus R0,0,5,5,0
+full,panel,174,SD5 minus R14,0,1,1,0
+full,panel,174,SD5 minus R83,0,4,4,0
+full,panel,174,SD5 with unextended R83,0,5,5,0
+full,panel,174,SD,1,24,0,0
+full,panel,174,SD5,1,84,60,0
+full,panel,174,Legacy trio,1,46,22,0
+full,panel,174,SD5 minus F0,1,50,38,12
+full,panel,174,SD5 minus F29,1,51,27,0
+full,panel,174,SD5 minus R0,1,69,57,12
+full,panel,174,SD5 minus R14,1,57,33,0
+full,panel,174,SD5 minus R83,1,83,59,0
+full,panel,174,SD5 with unextended R83,1,84,60,0
+full,panel,174,SD,2,130,0,0
+full,panel,174,SD5,2,158,28,0
+full,panel,174,Legacy trio,2,155,25,0
+full,panel,174,SD5 minus F0,2,127,24,27
+full,panel,174,SD5 minus F29,2,157,27,0
+full,panel,174,SD5 minus R0,2,139,28,19
+full,panel,174,SD5 minus R14,2,155,25,0
+full,panel,174,SD5 minus R83,2,158,28,0
+full,panel,174,SD5 with unextended R83,2,158,28,0
+full,design,169,SD,0,0,0,0
+full,design,169,SD5,0,5,5,0
+full,design,169,Legacy trio,0,1,1,0
+full,design,169,SD5 minus F0,0,3,3,0
+full,design,169,SD5 minus F29,0,2,2,0
+full,design,169,SD5 minus R0,0,5,5,0
+full,design,169,SD5 minus R14,0,1,1,0
+full,design,169,SD5 minus R83,0,4,4,0
+full,design,169,SD5 with unextended R83,0,5,5,0
+full,design,169,SD,1,24,0,0
+full,design,169,SD5,1,84,60,0
+full,design,169,Legacy trio,1,46,22,0
+full,design,169,SD5 minus F0,1,50,38,12
+full,design,169,SD5 minus F29,1,51,27,0
+full,design,169,SD5 minus R0,1,69,57,12
+full,design,169,SD5 minus R14,1,57,33,0
+full,design,169,SD5 minus R83,1,83,59,0
+full,design,169,SD5 with unextended R83,1,84,60,0
+full,design,169,SD,2,130,0,0
+full,design,169,SD5,2,158,28,0
+full,design,169,Legacy trio,2,155,25,0
+full,design,169,SD5 minus F0,2,127,24,27
+full,design,169,SD5 minus F29,2,157,27,0
+full,design,169,SD5 minus R0,2,139,28,19
+full,design,169,SD5 minus R14,2,155,25,0
+full,design,169,SD5 minus R83,2,158,28,0
+full,design,169,SD5 with unextended R83,2,158,28,0
+full,non_target,118998,SD,2,2,0,0
+full,non_target,118998,SD5,2,3,1,0
+full,non_target,118998,Legacy trio,2,7,5,0
+full,non_target,118998,SD5 minus F0,2,2,0,0
+full,non_target,118998,SD5 minus F29,2,3,1,0
+full,non_target,118998,SD5 minus R0,2,1,1,2
+full,non_target,118998,SD5 minus R14,2,2,0,0
+full,non_target,118998,SD5 minus R83,2,3,1,0
+full,non_target,118998,SD5 with unextended R83,2,8,6,0
+omit_5prime_base,panel,174,SD,0,2,0,0
+omit_5prime_base,panel,174,SD5,0,35,33,0
+omit_5prime_base,panel,174,Legacy trio,0,8,6,0
+omit_5prime_base,panel,174,SD,1,81,0,0
+omit_5prime_base,panel,174,SD5,1,126,45,0
+omit_5prime_base,panel,174,Legacy trio,1,121,40,0
+omit_5prime_base,panel,174,SD,2,152,0,0
+omit_5prime_base,panel,174,SD5,2,160,8,0
+omit_5prime_base,panel,174,Legacy trio,2,159,7,0
+omit_5prime_base,design,169,SD,0,2,0,0
+omit_5prime_base,design,169,SD5,0,35,33,0
+omit_5prime_base,design,169,Legacy trio,0,8,6,0
+omit_5prime_base,design,169,SD,1,81,0,0
+omit_5prime_base,design,169,SD5,1,126,45,0
+omit_5prime_base,design,169,Legacy trio,1,121,40,0
+omit_5prime_base,design,169,SD,2,152,0,0
+omit_5prime_base,design,169,SD5,2,160,8,0
+omit_5prime_base,design,169,Legacy trio,2,159,7,0
+omit_5prime_base,non_target,118998,SD,2,237,0,0
+omit_5prime_base,non_target,118998,SD5,2,261,24,0
+omit_5prime_base,non_target,118998,Legacy trio,2,250,13,0

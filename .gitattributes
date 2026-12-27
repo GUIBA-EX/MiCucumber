@@ -2,3 +2,6 @@
 
 # Keep empty terminal fields in tab-separated scan outputs.
 markers/**/*.tsv whitespace=-blank-at-eol
+
+# This upstream result table uses CRLF.
+results/complementarity/coi_worms_panel.csv whitespace=cr-at-eol

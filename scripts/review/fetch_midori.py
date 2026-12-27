@@ -1,6 +1,7 @@
-"""Download the two named-species UNIQ rRNA members of the versioned MIDORI2 archive.
+"""Download the two UNIQ lrRNA and CO1 members of the versioned MIDORI2 archive.
 HTTP range requests avoid downloading unrelated mitochondrial gene files.
 """
+from datetime import date
 import urllib.request,zipfile,io,json,hashlib,time,struct,zlib
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]/'work/review/midori';ROOT.mkdir(parents=True,exist_ok=True)
@@ -29,6 +30,8 @@ manifest=[]
 for name in members:
  out=ROOT/Path(name).name
  if not out.exists():out.write_bytes(z.read(name))
- manifest.append(dict(archive=url,member=name,bytes=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest(),download_date='2026-11-12'))
+ manifest.append(dict(archive=url,member=name,bytes=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest(),verified_date=date.today().isoformat()))
+ expected=json.loads((ROOT.parents[2]/'results/specificity/manifest.json').read_text())
+ assert manifest[-1]['sha256']==next(m['sha256'] for m in expected if m['member']==name),name
  print(name,out.stat().st_size,flush=True)
 (ROOT/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

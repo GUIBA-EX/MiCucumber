@@ -4,7 +4,7 @@ from datetime import date
 import hashlib,json,re,subprocess
 from pypdf import PdfReader
 root=Path(__file__).resolve().parents[1];p=root/'publications';c=json.loads((p/'release.json').read_text())
-name,title,version=c['project'],c['title'],c['version'];day=date.fromisoformat(c['date']);url=f'https://github.com/GUIBA-EX/{name}/releases/tag/preprint-v{version}'
+name,title,version=c['project'],c['title'],c['version'];day=date.fromisoformat(c['date']);url=f'https://github.com/GUIBA-EX/{name}/blob/preprint-v{version}/publications/{name}_preprint.pdf'
 md=p/f'{name}_preprint.md';paper=md.read_text()
 readme_status=f'Preprint v{version} · {day.day} {day:%B %Y}'
 status=f'{readme_status} · Not peer reviewed'
@@ -13,13 +13,21 @@ files=[root/f for f in c['readmes']]+[md,p/'README.md']
 for f in files:
  s=f.read_text()
  for link in re.findall(r'\]\(([^)]+)\)',s):
-  if not link.startswith(('https://','http://','#','mailto:')):assert (f.parent/link.split('#')[0]).is_file(),(f,link)
+  if link.startswith(('https://','http://','#','mailto:')):continue
+  relative=link.split('#')[0]
+  target=f.parent/relative
+  assert (target.is_dir() if relative.endswith('/') else target.is_file()),(f,link)
  versions=re.findall(r'preprint-v(1\.\d+)',s);assert all(v==version for v in versions),(f,versions)
-for file,lang in c['readmes'].items():
- s=(root/file).read_text();assert '# '+title+'\n' in s and '**Fei Xia**' in s and url in s
- assert f'Computational preprint v{version}.' in s,(file,'citation')
- expected=readme_status if lang=='en' else f'{"預印本" if lang=="zh-Hant" else "预印本"} v{version} · {day.year} 年 {day.month} 月 {day.day} 日'
- assert f'**{expected}**' in s.splitlines(),(file,'version and date')
+# Version metadata belongs to the archived manuscript page. The two top-level
+# READMEs index the current revision and link the complete catalogue.
+archive=(p/'README.md').read_text()
+assert title in archive and url in archive and f'Computational preprint v{version}.' in archive
+assert f'**{readme_status}**' in archive.splitlines()
+for file in c['readmes']:
+ s=(root/file).read_text()
+ assert '# '+name in s and '**Fei Xia**' in s, file
+ for link in ('CITATION.cff','publications/submission/MiCucumber_revision.pdf','sequences/all_testing_primers.fasta'):
+  assert f']({link})' in s, (file,link)
 cff=(root/'CITATION.cff').read_text();bib=(root/'CITATION.bib').read_text()
 assert cff.count(f'title: "{title}"')==2 and f'date-released: "{day}"' in cff
 assert re.findall(r'version: "([^"]+)"',cff)==[version,version]
@@ -35,13 +43,18 @@ for line in (root/c['fasta']).read_text().splitlines():
  elif line.strip():
   assert key is not None;seqs[key]+=line.strip()
 for key,seq in seqs.items():assert seq and seq in flat and seq in paper,(key,'primer missing')
-for file in c['readmes']:
- s=(root/file).read_text()
- for key,seq in seqs.items():assert seq in s,(file,key,'primer missing')
+catalogue={}
+for line in (root/'sequences/all_testing_primers.fasta').read_text().splitlines():
+ if line.startswith('>'):
+  key=line[1:];assert key not in catalogue;catalogue[key]=''
+ elif line.strip():catalogue[key]+=line.strip()
+for key,seq in seqs.items():assert catalogue.get(key)==seq,(key,'archived primer differs from linked catalogue')
 for i,page in enumerate(reader.pages):assert len((page.extract_text() or '').strip())>150 or len(page.images)>0,('near-empty page',i+1)
 # Figure captions must be visible as text, rather than only image alt attributes.
 for num in re.findall(r'\*\*Figure ([\d]+[a-z]?)\.',paper):assert f'Figure{num}.' in flat,num
 sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
-report=dict(project=name,version=version,date=str(day),author='Fei Xia',pages=len(reader.pages),oligos=len(seqs),status='PASS',checks=['README titles, dates and release citations','CFF and BibTeX','local document links','PDF author and title metadata','all released oligos in manuscript and PDF','visible figure captions','nonempty pages'],artifacts={str(f.relative_to(root)):sha(f) for f in [md,pdf,root/c['fasta']]})
-(p/'publication_check.json').write_text(json.dumps(report,indent=2)+'\n')
+report=json.loads((p/'publication_check.json').read_text())
+for key,value in dict(project=name,version=version,date=str(day),author='Fei Xia',pages=len(reader.pages),oligos=len(seqs),status='PASS').items():
+ assert report[key]==value,(key,'archived report differs')
+assert report['artifacts']=={str(f.relative_to(root)):sha(f) for f in [md,pdf,root/c['fasta']]},'archived artifact digest mismatch'
 print(name,version,'PASS:',len(reader.pages),'pages,',len(seqs),'oligos')

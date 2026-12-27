@@ -16,3 +16,5 @@ jobs:
           python-version: "3.12"
       - name: Check manuscript and result consistency
         run: python scripts/check_review.py
+      - name: Check shared panels and manuscript tables
+        run: python scripts/check_december.py

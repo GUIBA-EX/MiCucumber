@@ -1,4 +1,4 @@
-Word count: 2,960 · Methods and Resource Article
+Working preprint · 27 December 2026 · Not peer reviewed
 
 # MiCucumber — in silico design and evaluation of mitochondrial primers for sea cucumber eDNA metabarcoding
 
@@ -10,141 +10,152 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 ## Abstract
 
-Sea cucumber monitoring can be difficult when species are cryptic, locally depleted or poorly represented in surveys. MiCucumber provides 29 mitochondrial primer pairs spanning the 16S and 12S ribosomal ribonucleic acid genes and cytochrome c oxidase subunit I (COI), together with three lineage-specific supplementary oligonucleotides. We evaluated two 16S assays and one COI assay for reference-sequence matching, non-target matching and taxonomic resolution of primer-free inserts, using a published primer pair as a benchmark for the 16S assays. At up to two mismatches per oligonucleotide, the 226- and 302-base-pair 16S assays matched 155 and 99 of 174 reference species, respectively. The 293-base-pair COI assay matched 118 of 274 species. In a mitochondrial screen retaining one sequence per species label, the three assays matched seven, 45 and zero non-target species, respectively, and the published comparator matched 49,352. Neither 16S assay matched the five Apodida representatives, and the COI assay matched one of 19. The complete sequence catalogue and benchmark data support selection of primer sets for experimental comparisons with tissue, mock-community and environmental samples.
+Primer choice affects which sea cucumbers an environmental DNA survey can detect and how well the recovered barcodes distinguish species. We compared a degenerate mitochondrial 16S primer pair (MiCucumber SD) with a five-oligonucleotide pool (SD5) targeting the same insert. With at most one mismatch per primer, SD matched 24 of 174 species and SD5 matched 84. Neither matched any of 118,998 non-target species labels in MIDORI2. Among 166 species with complete binding regions for all comparators, SD5 matched 155 at up to two mismatches per primer and Holo3 matched all 166. At this threshold, SD5 matched three non-target labels and Holo3 matched 34,148. On the 1,351 accessions shared by SD5 and Holo3, the two assays grouped records identically into 490 distinct barcodes. A separate cytochrome c oxidase subunit I assay matched 118 of 274 representatives. The SD5 design used the reference data evaluated here. Experimental comparisons are needed to establish how these differences affect recovery from environmental samples.
 
-**Keywords** Marine biodiversity · Holothuroidea · Environmental DNA · In silico primer evaluation · Metabarcoding
+**Keywords** Holothuroidea · Environmental DNA · Metabarcoding · Primer specificity · Mitochondrial barcodes
 
 ## Introduction
 
 Sea cucumbers contribute to sediment processing and are harvested for food and other products. International trade in several teatfish species, including *Holothuria fuscogilva*, *H. nobilis* and *H. whitmaei*, is regulated under Appendix II of the Convention on International Trade in Endangered Species of Wild Fauna and Flora (CITES 2026). Reference-based primer evaluation can guide the development of surveys of harvested populations and their associated sea cucumber assemblages. Genetic methods support identification in a group with cryptic morphology, variable appearance and difficult-to-observe habitats. Mitochondrial sequences have been used to identify commercial species and investigate the taxonomy of Stichopodidae (Uthicke et al. 2010; Byrne et al. 2010; Wen et al. 2011). Xing et al. (2021) developed a short COI barcode for identifying sea cucumber products.
 
-Environmental DNA can provide a complementary way to characterize assemblages without collecting every organism. A COI TaqMan assay has been applied to monitoring the sea cucumber *Holothuria scabra* in coastal waters (E et al. 2023). Short regions can be useful when template DNA is fragmented, but the chosen primer-binding sites and reference library constrain which taxa can be detected and identified. The MiFish fish 12S primers and Anth-28S anthozoan primers illustrate taxon-focused marker development (Miya et al. 2015; McCartin et al. 2024).
+Environmental DNA can provide a complementary way to characterize assemblages without collecting every organism. A COI TaqMan assay has been applied to monitoring the sea cucumber *Holothuria scabra* in coastal waters (E et al. 2023). Short regions can be useful when template DNA is fragmented, but the chosen primer-binding sites and reference library constrain which taxa can be detected and identified. The MiFish 12S primers for fishes and Anth-28S primers for anthozoans illustrate taxon-focused marker development (Miya et al. 2015; McCartin et al. 2024).
 
-An in silico assessment should distinguish primer compatibility, non-target matching and information within the intervening barcode (Ficetola et al. 2010, 2024). Licuanan and Matias (2022) proposed short mitochondrial candidates for echinoderm classes, including the sea cucumber 16S pair hol.11. We used it as a comparator on the same target references and mismatch rules.
+Licuanan and Matias (2022) proposed short 16S barcodes for echinoderms, including hol.11 for sea cucumbers. The MiCucumber project was presented at the 2024 meeting of the Japanese Coral Reef Society (Xia et al. 2024). A recent preprint describes Holo3 and reports results from tissues, mock communities and field samples (Manuputty et al. 2026). When two assays target overlapping regions of 16S, do they differ mainly in the species they recover or in the ability to distinguish those species?
 
-We assessed three MiCucumber assays in detail using three questions. The full catalogue of 29 baseline pairs and three supplementary 16S oligonucleotides is provided for testing (Online Resources 1 and 2). The original window comparisons (Figs. S1–S3), 16S SD position screening (Fig. S4) and additional primer identity matrices (Fig. S5) are provided in Online Resource 3. First, how many reference species and orders are matched across a mismatch gradient? Second, which other eukaryotic mitochondrial references match? Third, how often is an extracted reference insert unique to one species, genus or family?
+We asked whether adding oligonucleotides to a degenerate pair could increase retrieval without changing the intervening barcode. We then compared target coverage, non-target matching and barcode resolution across assays (Ficetola et al. 2010, 2024). We evaluated three MiCucumber 16S formulations and one cytochrome c oxidase subunit I (COI) pair in detail. The catalogue contains 29 baseline pairs across 16S, 12S and COI (Online Resources 1 and 2).
 
 ## Materials and methods
 
-### Reference sequences and taxonomy
+### Reference panels
 
-The frozen 16S input contained 1,848 sea cucumber records. A curated panel retained one representative of each of 174 named species. The audit classified 1,332 records as additional records from represented species, 253 as unidentified to species, 83 as lacking an evaluable window and six as having unresolved taxonomy. These categories describe the repository audit. Sequence-window completeness influenced selection and favors references that span the evaluated region. The input included records inherited from an earlier MiStar project. Its original 16S search date and full query could not be recovered from the frozen record.
+The 16S collection contained 1,848 records. After excluding 253 without species identifications, 83 without an evaluable window and six with unresolved names, we chose one representative per species by window completeness, sequence quality and reference coverage. This retained 174 species and set aside 1,332 additional records for the representative analysis. We used the archived GBIF and NCBI name audit and retained the original order assignments. Some sequences came from an earlier MiStar collection for which the search date and complete query were unavailable.
 
-The COI collection contained 5,681 eligible sequence records and a 357-record representative panel. For the COI L window, the existing alignment identified 283 representatives spanning both sites. Matching against the World Register of Marine Species (WoRMS) on 12 November 2026 reconciled accepted names and removed redundant representatives. Four names could not be matched exactly and were retained in the audit rather than assigned a new name. The resulting panel contained 274 species. For 16S, the original accepted-name panel and order assignments were retained. Classification followed the revised sea cucumber framework of Miller et al. (2017) and WoRMS records accessed on 12 November 2026 (WoRMS Editorial Board 2026). The COI window-evaluability assessment uses the existing alignment and remains conditional on it.
+For COI, 283 of 357 representatives from 5,681 eligible records spanned both L binding sites in the archived alignment. We reconciled names against WoRMS (WoRMS Editorial Board 2026) using the classification of Miller et al. (2017) as context. Four names lacked an exact species match. Collapsing redundant names left 274 representatives. We retained the original first exact match after removal of subgeneric names, audited the accepted genus and family, and repeated the counts excluding names associated with multiple valid AphiaIDs (Online Resource 3).
 
-Reference records collected after primer design were assessed separately. Their source records were selected by accession and sequence comparison before scoring. They can represent species already present in the design set. The S and L 16S windows each had 28 evaluable external species, and the COI L window had 15.
+### Candidate selection and comparators
 
-### Primer design
+S and L denote short and long windows and D denotes degeneracy. The SD pair targets the short 16S window. SD5 retains both SD primers and adds one forward and two reverse oligonucleotides (Table 1). All six forward–reverse combinations share the same inner binding boundaries. The 16S LD assay includes a forward supplement for Elasipodida. We also evaluated the ordinary S pair and compared the MiCucumber assays with hol.11 and Holo3.
 
-The three detailed assays targeted two 16S windows and one COI window (Table 1). The ordinary 16S S pair was additionally evaluated for target matching and insert similarity. Fig. 1 shows conservation across the 16S binding regions. Length classes are designated XS, S, M, L and XL. A D suffix identifies a degenerate pair in the catalogue nomenclature. Each included standard bases and International Union of Pure and Applied Chemistry (IUPAC) ambiguity codes, with at most eight concrete variants per oligonucleotide. The detailed 16S SD and LD assays each included one additional lineage-focused oligonucleotide at the same site. Homologous reference coordinates were taken from *Apostichopus japonicus* AB525437.1 and are gene-relative, one-based coordinates. The 16S 3′ end had been constrained during candidate design. Primer3 was used to calculate melting-temperature ranges for all concrete oligonucleotide variants at 50 nM per variant, with 50 mM monovalent cations, 1.5 mM divalent cations and 0.6 mM dNTPs (Untergasser et al. 2012). These concentrations define a calculation scenario.
+We selected SD5 using 169 representatives from six orders, excluding the five Apodida from this design step. We examined variation at the SD sites, compatibility at the final three bases and the effect of varying the outer primer boundaries. For each direction, the screen considered up to three oligonucleotides with at most six concrete sequences after expanding degenerate codes. We favoured pools that preserved matches to the earlier three-oligonucleotide formulation, improved exact and one-mismatch retrieval and limited additional non-target matches (Online Resource 3). We returned all five Apodida to the full comparison. The MIDORI2 screen and additional accessions also informed selection.
 
-**Table 1. Primer sequences and calculated melting temperatures.** Sequences are 5′–3′. Reference spans include primers. Tm denotes calculated melting temperature. F and R denote forward and reverse oligonucleotides. The 16S pools comprise the named forward and reverse oligonucleotides plus the indicated supplement.
+Primer3 melting temperatures were computed for each concrete variant at 50 nM, with 50 mM monovalent cations, 1.5 mM divalent cations and 0.6 mM dNTPs (Untergasser et al. 2012). For 16S, we mapped the comparator sites to the same gene-relative coordinates as the MiCucumber windows (Fig. 1). Both sites had to be spanned, contain no ambiguous bases and retain at least 90% of the reference length as nucleotides. We report retrieval on the entire panel and compare assays on the intersection of evaluable records.
 
-| Assay | Primer | Sequence | Variants | Tm range (°C) | Reference span |
+In the final comparison, SD comprised one forward and one reverse primer. We considered all combinations of the four forward and two reverse sequence variants of SD. The SD5 pool contained five forward and four reverse variants. We assessed the contribution of each component by removing one oligonucleotide at a time and repeating the search. For the additional reverse primer R83, we also compared its full sequence with the shorter form used in the earlier formulation.
+
+**Table 1.** Primer sequences (5′–3′), numbers of concrete variants and calculated melting temperatures. Spans include primers on AB525437.1. For SD5 the span depends on the reverse primer. F0 and R0 are the SD pair. F (Elas.) is the Elasipodida supplement. Comparator sequences follow Licuanan and Matias (2022) and Manuputty et al. (2026).
+
+| Assay | Primer | Sequence | Variants | Tm (°C) | Span (bp) |
 |---|---|---|---:|---:|---:|
-| 16S SD | F | TAAGAAAGACGARAAGACCCTRTC | 4 | 56.23–59.78 | 226 bp |
-| 16S SD | R | GAGAAGATGACGCTGTTATCCCTR | 2 | 59.72–61.03 | 226 bp |
-| 16S SD | R supplement | AAGGAGATTACGCTGTTATCCCTG | 1 | 60.20 | 226 bp |
-| 16S LD | F | AGACTTGTATGAAYGGCRAAACMT | 8 | 57.41–62.60 | 302 bp |
-| 16S LD | F supplement | AAACTAGTATGAATGGCTTTTCAT | 1 | 54.82 | 302 bp |
-| 16S LD | R | CGCTGTTATCCCTGCRGT | 2 | 57.06–59.81 | 302 bp |
-| COI LD | F | AAAATGCGAACYCCAGGARTWAC | 8 | 57.69–61.37 | 293 bp |
-| COI LD | R | GGTTCTTGCTTWCCTCTRTARTG | 8 | 54.61–59.25 | 293 bp |
-| hol.11 | F | AGACGAGAAGACCCTGTC | 1 | 55.21 | Published comparator |
-| hol.11 | R | CAATCCAACATCGAGGTC | 1 | 52.80 | Published comparator |
+| 16S SD | F | TAAGAAAGACGARAAGACCCTRTC | 4 | 56.23–59.78 | 226 |
+| 16S SD | R | GAGAAGATGACGCTGTTATCCCTR | 2 | 59.72–61.03 | 226 |
+| 16S SD5 | F0 | TAAGAAAGACGARAAGACCCTRTC | 4 | 56.23–59.78 | 225–229 |
+| 16S SD5 | F29 | TCAGAAAGACGAGAAGACCCTGTC | 1 | 61.82 | 225–229 |
+| 16S SD5 | R0 | GAGAAGATGACGCTGTTATCCCTR | 2 | 59.72–61.03 | 226 |
+| 16S SD5 | R14 | AGGAGATGACGCTGTTATCCCTG | 1 | 61.81 | 225 |
+| 16S SD5 | R83 | TTAAAGGAGATTACGCTGTTATCCCTG | 1 | 60.90 | 229 |
+| 16S LD | F | AGACTTGTATGAAYGGCRAAACMT | 8 | 57.41–62.60 | 302 |
+| 16S LD | F (Elas.) | AAACTAGTATGAATGGCTTTTCAT | 1 | 54.82 | 302 |
+| 16S LD | R | CGCTGTTATCCCTGCRGT | 2 | 57.06–59.81 | 302 |
+| COI LD | F | AAAATGCGAACYCCAGGARTWAC | 8 | 57.69–61.37 | 293 |
+| COI LD | R | GGTTCTTGCTTWCCTCTRTARTG | 8 | 54.61–59.25 | 293 |
+| hol.11 | F | AGACGAGAAGACCCTGTC | 1 | 55.21 | 267 |
+| hol.11 | R | CAATCCAACATCGAGGTC | 1 | 52.80 | 267 |
+| Holo3 | F | GAGAAGACCCTGTCGAGCTT | 1 | 59.11 | 205 |
+| Holo3 | R | GCTGTTATCCCTGCGGTA | 1 | 56.41 | 205 |
+
+### Reference matching
+
+Cutadapt 5.0 (Martin 2011) searched both orientations for a full-length forward primer linked to the reverse complement of the reverse primer. At each threshold we permitted up to zero, one or two mismatches per primer, counted IUPAC-compatible bases as matches and disallowed indels. No additional restriction was applied to the final three bases in this comparison. We required a primer-free insert of at least 50 bp and a product of 150–500 bp for 16S or 100–500 bp for COI. We searched every forward–reverse combination within each formulation and counted each accession once. To test sensitivity to the full-length rule, we repeated the SD and SD5 searches after dropping the first 5′ base of each oligonucleotide. A separate retrieval check used 31 additional 16S accessions screened for overlap with prior project inputs (Online Resource 3).
+
+For MIDORI2 GB273 (Leray et al. 2022), we retained the longest sequence for each species label from each SINTAX unique-sequence file, keeping the first record on ties. We applied the same matching rules and classified hits by the Holothuroidea class label. To examine the influence of short references we repeated the 16S counts for sequences of at least 1,200 bp.
+
+### Reference-insert comparisons
+
+We searched all 1,848 16S and 5,681 COI records at up to two mismatches per primer. We retained unambiguous primer-free inserts with assigned species names and required an exact WoRMS species match for COI. We counted distinct inserts carrying only one label at each taxonomic rank. Each insert counted once, regardless of the number of records. We also counted species sharing at least one insert with another species.
+
+To control for differences in the accessions recovered, we repeated the comparison on records shared across SD, SD5, LD, hol.11 and Holo3. We also compared Holo3 separately with each short degenerate formulation. For each comparison we tested whether the sets of accessions grouped by identical insert were the same in both directions. Identity plots use one matched representative per species, MAFFT alignments (Katoh and Standley 2013) and positions without gaps in either sequence.
 
 ![16S alignment and five primer length classes](figures/Fig1.png){width=174mm}
 
-**Fig. 1** Conservation across the 16S alignment and the XS, S, M, L and XL primer-binding regions, following the visual approach of McCartin et al. (2024). Representatives are selected within each order to include every family present in the reference panel, with a minimum target of four species per order where available. Additional selections favour different genera and are balanced across families. Within each selection tier, sequences with more unambiguous bases in the original representative-selection window (reference positions 830–1200) are preferred; species name and accession resolve ties. Rows are grouped by order and sorted by family, genus and species. Accession numbers appear beneath the species names. For each displayed nucleotide, colour indicates its frequency among all 174 panel sequences at that aligned position, including gaps in the denominator. White denotes gaps or ambiguous bases. Grey header rows separate orders. Dark and light green arrows labelled F and R indicate forward and reverse binding regions, respectively. Lengths denote reference spans including both primer sites. Coordinates are relative to AB525437.1. The representative list and accession numbers accompany the figure
-
-### Matching and classification coverage
-
-Cutadapt 5.0 searched raw reference sequences in both orientations using required, full-length linked forward and reverse-complemented reverse primers (Martin 2011). Each oligonucleotide was allowed zero, at most one or at most two mismatches. IUPAC-compatible bases were counted as matches and insertions and deletions were disabled. Separate searches for supplementary oligonucleotides were combined by accession. The accepted reference product range was 150–500 bp for 16S and 100–500 bp for COI, with an internal insert of at least 50 bp. Species counts refer to the selected evaluable panels. Primer matching was predicted using the same procedure for the candidate assays and hol.11.
-
-### MIDORI2 non-target screening
-
-We downloaded the MIDORI2 GB273 SINTAX unique-sequence 16S (lrRNA) and COI archives on 12 November 2026 (Leray et al. 2022). Checksums matched the release manifest. We retained the longest available sequence for each labelled species in each marker and scanned both target and non-target records with the same Cutadapt settings and product-length limits. Taxonomic labels followed MIDORI2. Results report the number of labelled species with a matched reference, together with the fraction assigned to Holothuroidea among all matched species. The database includes 119,214 16S and 242,979 COI species labels. It comprises eukaryotic mitochondrial references and does not evaluate bacterial ribosomal sequences.
-
-### Reference-insert resolution
-
-All 1,848 frozen 16S records and 5,681 eligible COI records were searched at up to two mismatches per primer. We retained unambiguous primer-free inserts from records with an assignable species name. COI names were reconciled against WoRMS when an exact species-level match was available. Identical inserts were grouped, then classified as unique at species, genus or family rank if all contributing named records had the same label at that rank. Groups with missing labels for a rank were excluded from that rank's denominator. Thus the percentages describe distinct recovered reference inserts, and depend on the sampled species and within-species variation (Ficetola et al. 2024). For visualization, one matched representative per species was aligned with MAFFT 7.525 and pairwise identity was calculated over jointly non-gap columns (Katoh and Standley 2013).
+**Fig. 1** Five 16S primer windows on the *Apostichopus japonicus* reference AB525437.1. Colours show the frequency of each displayed base among all 174 aligned sequences, including gaps in the denominator. White marks gaps or ambiguous bases. Grey rows separate orders. Arrows mark forward and reverse sites. The 31 illustrated species represent 21 families. Selection criteria and accessions are given in Online Resource 3 and the figure source table.
 
 ## Results
 
-### Primer matching
+### Target retrieval
 
-The ordinary 16S S pair (F, CCAGAAAGACGAGAAGACCCTGTC; R, GAGGAGATAACGCTGTTATCCCTG; sequences 5′–3′) matched 5, 26 and 110 of 174 species at zero, at most one and at most two mismatches per primer, respectively. Fig. 2 includes this additional comparison.
+At one mismatch per primer, SD5 retained all 24 SD matches and added 60 species, including 35 Holothuriida, 23 Dendrochirotida and two Synallactida. At two mismatches, SD matched 130 of 174 representatives and SD5 matched 158 (Table 2). LD matched 99, of which 91 also matched SD5. The union of these separate SD5 and LD searches contained 166 of 174 species. Holo3 matched all 174, including the five Apodida missed by all three MiCucumber formulations. The ordinary S pair matched 5, 26 and 110 species across the three thresholds (Fig. S6).
 
-On the 174-species 16S panel, 16S SD matched 1, 46 and 155 species at zero, at most one and at most two mismatches per primer. The corresponding numbers for 16S LD were 29, 66 and 99. Their union at two mismatches contained 165 species. The two assays matched 23/28 and 16/28 evaluable external references, respectively. For COI LD, 10, 58 and 118 of 274 reconciled species matched, as did 13/15 evaluable external species at the two-mismatch threshold. Table 2 and Fig. 2 show coverage by order.
+**Table 2.** Reference retrieval by order. Each cell gives the counts for exact matching, ≤1 and ≤2 mismatches per primer. SD, SD5, LD, hol.11 and Holo3 use the 174-species 16S panel. Eight lack a complete hol.11 window (Table S1). COI uses a separate panel.
 
-The published hol.11 comparator matched 122, 161 and 163 of the 174 16S panel species at the three thresholds. It matched four of five Apodida species at the two-mismatch threshold. In contrast, the 16S candidates matched none, while COI LD matched one of 19 evaluable Apodida species.
+| Order | 16S n | SD | SD5 | LD | hol.11 | Holo3 | COI n | COI LD |
+|---| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Apodida | 5 | 0/0/0 | 0/0/0 | 0/0/0 | 0/2/4 | 1/3/5 | 19 | 0/1/1 |
+| Dendrochirotida | 36 | 0/1/21 | 1/24/35 | 0/4/9 | 19/35/35 | 29/36/36 | 86 | 1/18/30 |
+| Elasipodida | 22 | 0/0/14 | 0/0/14 | 0/6/15 | 4/14/14 | 9/22/22 | 38 | 0/0/2 |
+| Holothuriida | 77 | 0/15/64 | 4/50/76 | 29/56/72 | 68/77/77 | 77/77/77 | 82 | 8/26/58 |
+| Molpadida | 4 | 0/1/4 | 0/1/4 | 0/0/0 | 4/4/4 | 4/4/4 | 8 | 0/4/5 |
+| Persiculida | 4 | 0/0/2 | 0/0/3 | 0/0/0 | 2/4/4 | 4/4/4 | 9 | 0/0/1 |
+| Synallactida | 26 | 0/7/25 | 0/9/26 | 0/0/3 | 25/25/25 | 26/26/26 | 32 | 1/9/21 |
+| Total | 174 | 0/24/130 | 5/84/158 | 29/66/99 | 122/161/163 | 150/172/174 | 274 | 10/58/118 |
 
-**Table 2.** Reference species matched under each mismatch threshold. The detailed 16S SD and LD assays and hol.11 use 174 species. COI LD uses 274 WoRMS-reconciled species. Ordinary 16S S is shown separately in Fig. 2.
+Eight records lacked the full hol.11 reverse site. On the common panel of 166 species, the numbers matched exactly were zero for SD, five for SD5 and 144 for Holo3. At up to two mismatches per primer, SD matched 127, SD5 155, LD 92, hol.11 163 and Holo3 166 (Fig. 2). COI LD matched 118 of 274 representatives, including one of 19 Apodida. Excluding three records with conflicting taxonomic identifiers gave 115 of 271.
 
-| Order | N, 16S | 16S SD 0/1/2 | 16S LD 0/1/2 | hol.11 0/1/2 | N, COI | COI LD 0/1/2 |
-|---|---:|---:|---:|---:|---:|---:|
-| Apodida | 5 | 0/0/0 | 0/0/0 | 0/2/4 | 19 | 0/1/1 |
-| Dendrochirotida | 36 | 1/23/35 | 0/4/9 | 19/35/35 | 86 | 1/18/30 |
-| Elasipodida | 22 | 0/0/14 | 0/6/15 | 4/14/14 | 38 | 0/0/2 |
-| Holothuriida | 77 | 0/15/75 | 29/56/72 | 68/77/77 | 82 | 8/26/58 |
-| Molpadida | 4 | 0/1/4 | 0/0/0 | 4/4/4 | 8 | 0/4/5 |
-| Persiculida | 4 | 0/0/2 | 0/0/0 | 2/4/4 | 9 | 0/0/1 |
-| Synallactida | 26 | 0/7/25 | 0/0/3 | 25/25/25 | 32 | 1/9/21 |
-| Total | 174 | 1/46/155 | 29/66/99 | 122/161/163 | 274 | 10/58/118 |
-| External | 28 | 0/5/23 | 2/5/16 | —^a^ | 15 | 1/5/13 |
+![Target and non-target counts](figures/Fig2.png){width=174mm}
 
-^a^ The external comparison did not evaluate hol.11.
-
-![Species matching by order under three mismatch thresholds](figures/Fig2.png){width=174mm}
-
-**Fig. 2** Percentage of evaluable species matched by order at zero, at most one and at most two mismatches per primer. The two genes use different reference panels. Purple, magenta and yellow bars indicate zero, at most one and at most two mismatches
+**Fig. 2** Counts at three mismatch thresholds. A, common 16S panel after excluding incomplete binding regions. B, MIDORI2 species labels outside Holothuroidea. Points show counts on a linear scale in A and a log-transformed scale in B. Labels give the original counts, including zero.
 
 ### Non-target matching
 
-At two mismatches per primer, 16S SD matched seven non-target species in MIDORI2 and 16S LD matched 45. COI LD matched no non-target species in its MIDORI2 marker file. The 16S comparator hol.11 matched 49,352 non-target species at this threshold. Table 3 reports the full mismatch gradient. The marked increase for hol.11 occurred despite high target coverage on the design panel.
+Neither SD nor SD5 matched a non-target label at up to one mismatch per primer. At two mismatches SD matched *Capitulum mitella* and *Chionopsis intapurpurea*. SD5 also matched *Tapes platyptycha* (Table 3). LD matched 39 arthropod and six chordate labels. Holo3 had 423 exact non-target matches, including 292 other echinoderms, 128 molluscs and three hemichordates. At two mismatches, Holo3 matched 34,148 non-target labels and hol.11 matched 49,352. Restricting the comparison to longer references retained this contrast (Table S2).
 
-**Table 3.** MIDORI2 matched species at zero, at most one and at most two mismatches per primer. The final column gives Holothuroidea matches over all matched species. The reference sets differ between markers.
+Removing F29 or R14 from SD5 reduced retrieval at one mismatch from 84 species to 51 or 57, respectively. Removing R83 reduced it to 83. Replacing R83 with the shorter reverse supplement retained all three target counts but raised the number of non-target labels at two mismatches from three to eight.
 
-| Assay | Mismatches | Target species | Non-target species | Target / total |
-|---|---:|---:|---:|---:|
-| 16S SD | 0 / ≤1 / ≤2 | 1 / 49 / 177 | 0 / 0 / 7 | 1/1 · 49/49 · 177/184 |
-| 16S LD | 0 / ≤1 / ≤2 | 30 / 70 / 115 | 0 / 0 / 45 | 30/30 · 70/70 · 115/160 |
-| COI LD | 0 / ≤1 / ≤2 | 10 / 55 / 121 | 0 / 0 / 0 | 10/10 · 55/55 · 121/121 |
-| hol.11 | 0 / ≤1 / ≤2 | 140 / 190 / 193 | 1 / 1,267 / 49,352 | 140/141 · 190/1,457 · 193/49,545 |
+**Table 3.** MIDORI2 species labels matched at each threshold. Each cell gives target / non-target counts. The lrRNA database included 216 Holothuroidea and 118,998 other labels. COI included 357 and 242,622, respectively.
+
+| Assay | Exact | ≤1 mismatch | ≤2 mismatches |
+|---| ---: | ---: | ---: |
+| 16S SD | 0 / 0 | 26 / 0 | 153 / 2 |
+| 16S SD5 | 6 / 0 | 87 / 0 | 179 / 3 |
+| 16S LD | 30 / 0 | 70 / 0 | 115 / 45 |
+| hol.11 | 140 / 1 | 190 / 1,267 | 193 / 49,352 |
+| Holo3 | 166 / 423 | 199 / 6,370 | 202 / 34,148 |
+| COI LD | 10 / 0 | 55 / 0 | 121 / 0 |
 
 ### Reference-insert resolution
 
-At the species, genus and family levels, respectively, 473/483, 480/483 and 483/483 distinct 16S SD inserts carried one taxonomic label. For 16S LD the corresponding numbers were 338/346, 345/346 and 346/346. COI LD yielded 666/683, 681/683 and 682/683. For hol.11, they were 516/525, 522/525 and 525/525. These inserts came from 1,343, 564, 2,614 and 1,351 matched records, respectively. Matching-reference identities for 16S SD are shown by order in Fig. 3. Matrices for 16S S, 16S LD and COI LD are provided in Online Resource 3, Fig. S5.
+Of 490 distinct SD5 inserts, 480 carried a single species name. Nineteen of the 158 species shared at least one insert with another species. On all 1,351 accessions with unambiguous SD5 and Holo3 inserts, the Holo3 sequence lay inside the SD5 insert. The additional six bases at one end and five at the other did not split any of the 490 groups. Holo3 recovered 47 additional unambiguous records. The separate comparison of SD with Holo3 also yielded identical groups on their 1,255 shared accessions (427 groups).
 
-Shared inserts included records labelled *Protelpidia murrayi* and *Scotoplanes clarki*, and records labelled *Astichopus multifidus* and *Isostichopus macroparentheses*. The complete collision table records all contributing labels.
+Among 455 records shared by all five focal 16S assays, LD distinguished 270 insert sequences, hol.11 distinguished 244 and SD, SD5 and Holo3 each distinguished 230. Despite the greater number of distinct LD sequences, 13 of 75 species shared at least one insert with another species for each of LD, SD, SD5 and Holo3 (Table S3). Figures 3 and S5 show pairwise identities.
 
 ![Pairwise identity matrices for representative matched inserts](figures/Fig3.png){width=174mm}
 
-**Fig. 3** Pairwise identity of primer-free 16S SD inserts, shown separately for each represented order. Species are ordered by family, genus and species. Solid black boxes delineate families and dashed boxes delineate genera, following McCartin et al. (2024). Families represented by at least two species and 8% of a panel are labelled; all families are labelled in panels with four or fewer species. Only unambiguous inserts are included and gap-containing sites are excluded pairwise. All panels share a 50–100% identity scale. Apodida is absent because no representative matched this assay. Other primer matrices are provided in Online Resource 3, Fig. S5
+**Fig. 3** Pairwise identity of primer-free 16S SD5 inserts, shown separately for each represented order. Species are ordered by family, genus and species. Solid black boxes delineate families and dashed boxes delineate genera, following McCartin et al. (2024). Families represented by at least two species and 8% of a panel are labelled. All families are labelled in panels with four or fewer species. Only unambiguous inserts are included and gap-containing sites are excluded pairwise. All panels share a 50–100% identity scale. Apodida is absent because no representative matched this assay. Other primer matrices are provided in Online Resource 3, Fig. S5.
 
 ## Discussion
 
-The candidate assays offer different reference-level choices. 16S SD provided the broadest target coverage of the three on its design panel, while 16S LD matched more references exactly and was concentrated in Holothuriida. COI LD provides a protein-coding comparison and had no non-target matches in this MIDORI2 screen. The 16S SD pool had a single exact paired match and its broader coverage depended substantially on allowing mismatches.
+Changing the primer mixture affected which species were represented even when the sequenced interval was fixed. Adding three oligonucleotides to SD more than tripled retrieval at one mismatch per primer. Yet only five species matched SD5 exactly. Holo3 recovered a broader range of sea cucumbers at every threshold and matched more non-target mitochondrial sequences. On accessions recovered by both SD5 and Holo3, the extra 11 bases of the SD5 insert provided no additional discrimination. This conclusion depends on comparing the same records across assays.
 
-The published hol.11 pair had higher target coverage and exact matching on the shared 16S panel. Its non-target match count rose sharply as mismatches were allowed. Because this comparison uses the same database and computational rules, it identifies a specificity–coverage trade-off to investigate in relevant samples. The low-degeneracy approach also has an echinoderm COI precedent (Hoareau and Boissin 2010).
+The first two positions of the SD forward primer mismatched 138 and 100 representatives, respectively (Fig. S4). When we omitted the first 5′ base of every primer and repeated the searches, the number of non-target labels at two mismatches rose from two to 237 for SD and from three to 261 for SD5. Thus the low counts depend on the full-length criterion. A fixed mismatch limit also allows a larger fraction of differences in shorter primers and gives no weight to mismatch position. Competition among oligonucleotides in SD5 could further affect experimental recovery.
 
-Reference inserts shared by named species may reflect taxonomic changes, misidentification or genuine sharing. Additional material and taxonomic review are needed to distinguish these explanations. The calculated proportions depend on the available records and should be interpreted as reference-library discrimination, with species-rich and densely sampled lineages contributing different numbers of inserts. One representative per species also cannot describe all target variation in the coverage assessment.
+LD recovered eight species missed by SD5 at two mismatches per primer, but its exact matches were confined to Holothuriida. COI LD offers a protein-coding comparison, consistent with earlier efforts to develop COI primers for echinoderms (Hoareau and Boissin 2010). Its zero non-target count applies only to the COI database and filters used here. The two marker databases differ in taxonomic composition and sequence completeness, which limits comparisons across genes.
 
-Neither 16S assay matched the five Apodida representatives, and COI LD matched one of 19. The reference panels were also used during candidate development, so these estimates are not independent evidence of amplification efficiency. MIDORI2 does not cover bacterial rRNA or every possible environmental background. The 16S LD forward oligonucleotide variants differ in calculated Tm, and the supplementary oligonucleotide has a lower calculated Tm than the upper end of the main forward range. Mismatch position, template abundance and primer interactions can influence PCR. These candidates require tissue-DNA PCR, mock-community comparisons and environmental-sample testing before biological use.
+Apodida illustrates the limits of sequence matching. Although Holo3 matched all five Apodida representatives at the most permissive threshold, only one matched exactly. Manuputty et al. (2026) reported no amplification for three tested Apodida taxa. These observations concern different samples. They caution against inferring field detection from reference coverage. The design panel also contributed to candidate selection, MIDORI2 excludes bacterial rRNA, and the relative abundance of environmental templates is unknown. Reference matches cannot predict the fraction of reads assigned to a taxon.
 
 ## Conclusions
 
-The MiCucumber catalogue provides mitochondrial candidate assays for computational assessment of sea cucumber diversity, including the three assays compared in detail here. Their predicted coverage, identity-based discrimination and non-target matching differ among assays and mismatch thresholds. Apodida remains poorly represented by the candidates. Experimental assessment and expanded reference sampling will determine their practical applicability.
+The five-oligonucleotide SD5 pool increased the number of species matched relative to the SD pair without changing the barcode region. SD5 and Holo3 retrieved different sets of references but distinguished the same sequence groups on shared accessions. Comparisons in tissues, mock communities and environmental samples are needed to test the effects of primer composition and mismatch position on recovery.
 
 ## Data availability and declarations
 
-Online Resources 1–3 provide primer sequences, panel summaries and supporting analyses. The project repository is available at https://github.com/GUIBA-EX/MiCucumber. MIDORI2 GB273 files and checksums are available at https://doi.org/10.5281/zenodo.22685701. This working revision retains the project copyright terms in COPYRIGHT.md.
+Online Resources 1–3 contain the catalogue and supplementary analyses. The MiCucumber project is hosted at https://github.com/GUIBA-EX/MiCucumber. The accompanying analysis includes scripts and accession-level results (results/comparison_202612). MIDORI2 GB273 is available at https://doi.org/10.5281/zenodo.22685701.
 
-Generative AI assisted with analysis scripting and manuscript drafting. The author is responsible for verifying the analysis, interpretation and manuscript content.
+**Ethics approval** This computational study used public sequence records and involved no new animal sampling.
+
+**Use of generative AI** Generative AI assisted with scripting and manuscript drafting. The author is responsible for verifying the analyses, interpretation and manuscript.
 
 ## References
 
-Byrne M, Rowe F, Uthicke S (2010) Molecular taxonomy, phylogeny and evolution in the family Stichopodidae based on COI and 16S mitochondrial DNA. Molecular Phylogenetics and Evolution 56:1068–1081. https://doi.org/10.1016/j.ympev.2010.04.013
+Byrne M, Rowe F, Uthicke S (2010) Molecular taxonomy, phylogeny and evolution in the family Stichopodidae (Aspidochirotida: Holothuroidea) based on COI and 16S mitochondrial DNA. Molecular Phylogenetics and Evolution 56:1068–1081. https://doi.org/10.1016/j.ympev.2010.04.013
 
 CITES (2026) Appendices I, II and III. Convention on International Trade in Endangered Species of Wild Fauna and Flora. https://cites.org/eng/app/appendices.php. Accessed 14 Nov 2026
 
@@ -162,13 +173,15 @@ Leray M, Knowlton N, Machida RJ (2022) MIDORI2: a collection of quality controll
 
 Licuanan AM, Matias AMA (2022) In silico evaluation of the taxonomic resolution and coverage of the COI region and alternative barcode markers for echinoderms. Philippine Journal of Science 151:955–968. https://doi.org/10.56899/151.03.14
 
+Manuputty GD, Kanbe T, Araki H, Sakata MK (2026) Development and evaluation of newly designed eDNA metabarcoding primers for Holothuroidea. ARPHA Preprints e227713. https://doi.org/10.3897/arphapreprints.e227713
+
 Martin M (2011) Cutadapt removes adapter sequences from high-throughput sequencing reads. EMBnet.journal 17:10–12. https://doi.org/10.14806/ej.17.1.200
 
 McCartin L, Saso E, Vohsen SA, Pittoors N, Demetriades P, McFadden CS, Quattrini AM, Herrera S (2024) Nuclear eDNA metabarcoding primers for anthozoan coral biodiversity assessment. PeerJ 12:e18607. https://doi.org/10.7717/peerj.18607
 
 Miller AK, Kerr AM, Paulay G, Reich M, Wilson NG, Carvajal JI, Rouse GW (2017) Molecular phylogeny of extant Holothuroidea (Echinodermata). Molecular Phylogenetics and Evolution 111:110–131. https://doi.org/10.1016/j.ympev.2017.02.014
 
-Miya M, Sato Y, Fukunaga T, Sado T, Poulsen JY, Sato K, Minamoto T, Yamamoto S, Yamanaka H, Araki H, Kondoh M, Iwasaki W (2015) MiFish, a set of universal PCR primers for metabarcoding environmental DNA from fishes. Royal Society Open Science 2:150088. https://doi.org/10.1098/rsos.150088
+Miya M, Sato Y, Fukunaga T, Sado T, Poulsen JY, Sato K, Minamoto T, Yamamoto S, Yamanaka H, Araki H, Kondoh M, Iwasaki W (2015) MiFish, a set of universal PCR primers for metabarcoding environmental DNA from fishes: detection of more than 230 subtropical marine species. Royal Society Open Science 2:150088. https://doi.org/10.1098/rsos.150088
 
 Untergasser A, Cutcutache I, Koressaar T, Ye J, Faircloth BC, Remm M, Rozen SG (2012) Primer3—new capabilities and interfaces. Nucleic Acids Research 40:e115. https://doi.org/10.1093/nar/gks596
 
@@ -176,10 +189,8 @@ Uthicke S, Byrne M, Conand C (2010) Genetic barcoding of commercial Bêche-de-me
 
 Wen J, Hu C, Zhang L, Fan S (2011) Genetic identification of global commercial sea cucumber species on the basis of mitochondrial DNA sequences. Food Control 22:72–77. https://doi.org/10.1016/j.foodcont.2010.06.010
 
-WoRMS Editorial Board (2026) World Register of Marine Species. https://www.marinespecies.org. Accessed 12 Nov 2026
+WoRMS Editorial Board (2026) World Register of Marine Species. https://www.marinespecies.org. Accessed 12 Nov and 27 Dec 2026
+
+Xia F et al. (2024) MiCucumber, a set of universal PCR primers for metabarcoding environmental DNA from sea cucumbers. Poster P-45, 27th Annual Meeting of the Japanese Coral Reef Society, Miyazaki. Newsletter of Japanese Coral Reef Society 103:8. https://nissili.co.jp/cms/wp-content/uploads/2024/11/JCRS_NL103.pdf
 
 Xing RR, Hu RR, Wang N, Zhang JK, Ge YQ, Chen Y (2021) Authentication of sea cucumber products using NGS-based DNA mini-barcoding. Food Control 129:108199. https://doi.org/10.1016/j.foodcont.2021.108199
-
-## Statements and Declarations
-
-**Ethics approval** Not applicable. The study used publicly available sequence records.

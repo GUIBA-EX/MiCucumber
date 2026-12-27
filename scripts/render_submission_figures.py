@@ -1,5 +1,5 @@
 from pathlib import Path
-import csv
+import csv,shutil
 from collections import defaultdict
 import matplotlib
 matplotlib.use('Agg')
@@ -13,9 +13,9 @@ root=src/'publications/submission/figures'
 out=root
 arial=Path('/System/Library/Fonts/Supplemental/Arial.ttf')
 if arial.exists(): font_manager.fontManager.addfont(str(arial))
-plt.rcParams.update({'font.family':'Arial','font.size':8.4,'axes.titlesize':9.5,
+plt.rcParams.update({'font.family':('Arial' if arial.exists() else 'DejaVu Sans'),'font.size':8.4,'axes.titlesize':9.5,
                      'axes.labelsize':8.4,'xtick.labelsize':8,'ytick.labelsize':8,
-                     'legend.fontsize':8,'ps.fonttype':42,'hatch.linewidth':0.65})
+                     'legend.fontsize':8,'pdf.fonttype':42,'ps.fonttype':42,'hatch.linewidth':0.65})
 def read(name):
     with (src/'results'/name).open(newline='') as f:
         return list(csv.DictReader(f))
@@ -29,6 +29,8 @@ def export(fig,number,fmt):
             print('TIFF',im.size,im.info['dpi'])
     fig.savefig(root/f'Fig{number}.png',dpi=200)
     plt.close(fig)
+    alias={1:'figure1_positions',2:'figure2_coverage',3:'figure3_identity'}
+    if number in alias: shutil.copyfile(root/f'Fig{number}.png',root/(alias[number]+'.png'))
 
 from matplotlib.colors import ListedColormap
 from matplotlib.patches import Rectangle, Patch
@@ -165,27 +167,58 @@ fig.legend(handles=[Patch(facecolor=c,edgecolor='#aab0b4' if i==4 else 'none',
 fig.savefig(out/'Fig1_A4.pdf',format='pdf')
 export(fig,1,'eps')
 
-orders=read('complementarity/by_order.csv')+list(csv.DictReader((src/'results/visualization/16S_S/by_order.csv').open()))
-coi=read('complementarity/coi_worms_coverage.csv')
-fig,axes=plt.subplots(3,2,figsize=(174/25.4,225/25.4),layout='constrained')
-for panel,(ax,name) in enumerate(zip(axes.flat,['16S S','16S SD','16S LD','COI LD','hol.11'])):
-    data=[r for r in (coi if name=='COI LD' else orders)
-          if (name=='COI LD' or r['assay']==name) and r['order'] not in ('ALL','EXTERNAL')]
-    x=np.arange(len(data))
-    for i,(key,label,color) in enumerate(zip(('e0','e1','e2'),('0','≤1','≤2'),('#5c01a6','#b12a90','#e9c83d'))):
-        ax.barh(x+(i-1)*.25,[100*int(r[key])/int(r['n']) for r in data],.23,
-               label=label,color=color,edgecolor='white',linewidth=.3)
-    ax.set_yticks(x,[r['order'] for r in data],fontsize=7.5)
-    ax.invert_yaxis()
-    ax.set(xlim=(0,103),title=f'{chr(65+panel)}  {name}',xlabel='Species matched (%)')
-    ax.set_xticks([0,25,50,75,100])
-    ax.set_axisbelow(True)
-    ax.grid(axis='x',color='#e3e9ed',linewidth=.5)
-    ax.spines[['top','right','left']].set_visible(False)
-    ax.tick_params(axis='y',length=0)
-axes[-1,-1].axis('off')
-fig.legend(*axes[0,0].get_legend_handles_labels(),title='Mismatches per primer',loc='outside lower center',ncol=3,frameon=False)
-export(fig,2,'eps')
+# Fig. S6. Each marker uses the corresponding full panel, including
+# representatives for which one or both primer sites are incomplete.
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.cm import ScalarMappable
+from matplotlib.colors import Normalize
+import runpy
+
+order_counts={(r['assay'],r['order']):r for r in read('comparison_202612/by_order.csv') if r['panel']=='full'}
+assay_columns=['16S S','16S SD','16S SD5','16S LD','hol.11','Holo3','COI LD']
+for name in assay_columns:
+    for key in ['n','e0','e1','e2']:
+        assert sum(int(order_counts[name,o][key]) for o in order_names)==int(order_counts[name,'ALL'][key])
+    assert int(order_counts[name,'ALL']['n'])==(274 if name=='COI LD' else 174)
+
+fig=plt.figure(figsize=(174/25.4,189/25.4))
+ink='#142a40'; secondary='#536276'
+scale=LinearSegmentedColormap.from_list('match',['#f4f7f9','#b7e0dc','#67b8b8','#247e90','#123b61'])
+fig.text(.025,.963,'Species matched by order',weight='bold',fontsize=13,color=ink)
+legend=fig.add_axes([.616,.966,.351,.013])
+bar=fig.colorbar(ScalarMappable(norm=Normalize(0,100),cmap=scale),cax=legend,orientation='horizontal',ticks=[0,25,50,75,100])
+bar.ax.xaxis.set_major_formatter('{x:.0f}%')
+bar.ax.tick_params(length=0,labelsize=7.5,colors=secondary,pad=2)
+bar.outline.set_visible(False)
+heads=['Order','16S n','S','SD','SD5','LD','hol.11','Holo3','COI n','COI LD']
+centres=[0,2.17,3.16,4.16,5.16,6.16,7.16,8.16,9.31,10.37]
+for k,title in enumerate(['Exact matches','≤1 mismatch per primer','≤2 mismatches per primer']):
+    ax=fig.add_axes([.025,.623-k*.303,.955,.283])
+    ax.set(xlim=(0,10.87),ylim=(8.09,-2.16))
+    ax.set_axis_off()
+    ax.text(0,-1.73,'ABC'[k]+'   '+title,ha='left',va='center',weight='bold',color=ink,fontsize=10)
+    for j,h in enumerate(heads):
+        ax.text(centres[j],-.54,h,va='center',ha='left' if j==0 else 'center',color=secondary if j in (1,8) else ink,
+                fontsize=8.5,weight='bold')
+    for i,order in enumerate([*order_names,'ALL']):
+        weight='bold' if order=='ALL' else 'normal'
+        y=i+.46+(.14 if order=='ALL' else 0)
+        ax.text(0,y,'All orders' if order=='ALL' else order,ha='left',va='center',weight=weight,color=ink,fontsize=8.2)
+        for j,name in [(1,'16S S'),(8,'COI LD')]:
+            ax.text(centres[j],y,order_counts[name,order]['n'],ha='center',va='center',color=secondary,
+                    weight=weight,fontsize=8.2)
+        for j,name in zip([2,3,4,5,6,7,9],assay_columns):
+            r=order_counts[name,order]
+            assert r['n']==order_counts['COI LD' if j==9 else '16S S',order]['n']
+            value=100*int(r[f'e{k}'])/int(r['n'])
+            label=f'{value:.1f}'.removesuffix('.0')
+            ax.add_patch(Rectangle((centres[j]-.485,y-.467),.97,.934,linewidth=0,facecolor=scale(value/100)))
+            ax.text(centres[j],y,label,ha='center',va='center',weight=weight,fontsize=8.35,
+                    color='white' if value>=72 else '#0b2133')
+    ax.axvline(8.76,ymin=.015,ymax=.862,color='#b9c5cf',lw=.65)
+export(fig,'S6','eps')
+with matplotlib.rc_context():
+    runpy.run_path(str(src/'scripts/review/plot_comparison.py'))
 
 def fasta(path):
     records={}
@@ -193,37 +226,64 @@ def fasta(path):
         key,*lines=entry.splitlines()
         records[int(key)]= ''.join(lines).upper()
     return records
-insert=read('resolution/target_inserts.csv')+list(csv.DictReader((src/'results/visualization/16S_S/target_inserts.csv').open()))
+# Use the alignment index to recover each representative. In particular,
+# results/resolution/target_inserts.csv predates the current SD and SD5.
+comparison='comparison_202612/'
+assay_files={'16S SD':'SD','16S SD5':'SD5','hol.11':'hol11','Holo3':'Holo3'}
+insert_sources=read('resolution/target_inserts.csv')
+s_records=read('visualization/16S_S/target_inserts.csv')
+sd_records=read(comparison+'sd_inserts.csv')
+holo_records=read(comparison+'holo3_inserts.csv')
 coipanel={r['accession']:r for r in read('complementarity/coi_worms_panel.csv')}
-fig,axes=plt.subplots(2,2,figsize=(174/25.4,185/25.4))
-fig.subplots_adjust(left=.17,right=.98,top=.94,bottom=.22,hspace=.65,wspace=.65)
-sd_data=None
-for ax,assay in zip(axes.flat,['16S S','16S LD','COI LD','16S SD']):
-    entries=[]
-    for r in insert:
-        if r['assay']!=assay or r['panel']!='1' or set(r['insert'])-set('ACGT'):
-            continue
-        if assay=='COI LD':
-            if r['accession'] not in coipanel:
+
+def identity_data(assay):
+    if assay in assay_files:
+        stem=assay_files[assay]
+        rows=read(comparison+stem.lower()+'_matrix_index.csv')
+        rows.sort(key=lambda r:int(r['index']))
+        assert [int(r['index']) for r in rows]==list(range(len(rows)))
+        seqs=fasta(src/'results'/comparison/(stem+'_matrix_aligned.fasta'))
+        if assay=='Holo3':
+            matches={r['accession']:r['insert'] for r in holo_records if r['panel']=='1'}
+        else:
+            source=sd_records if assay in ('16S SD','16S SD5') else insert_sources
+            matches={r['accession']:r['insert'] for r in source if r['panel']=='1' and r['assay']==assay}
+        entries=[dict(r,insert=matches[r['accession']]) for r in rows]
+    else:
+        entries=[]
+        for r in s_records if assay=='16S S' else insert_sources:
+            if r['assay']!=assay or r['panel']!='1' or set(r['insert'])-set('ACGT'):
                 continue
-            r={**r,**{k:coipanel[r['accession']][k] for k in ('species','order')}}
-        entries.append(r)
-    entries.sort(key=lambda r:(r['order'],r['species'],r['accession']))
-    seqs=fasta(src/('results/visualization/16S_S' if assay=='16S S' else 'results/visualization')/f'{assay}_matrix_aligned.fasta')
-    assert all(seqs[i].replace('-','')==r['insert'].upper() for i,r in enumerate(entries))
+            if assay=='COI LD':
+                if r['accession'] not in coipanel:
+                    continue
+                r={**r,**{k:coipanel[r['accession']][k] for k in ('species','order','genus','family')}}
+            else:
+                r={**r,'family':taxonomy.get(r['species'],{}).get('family') or r['family'],'genus':r['species'].split()[0]}
+            entries.append(r)
+        entries.sort(key=lambda r:(r['order'],r['species'],r['accession']))
+        folder='visualization/16S_S' if assay=='16S S' else 'visualization'
+        seqs=fasta(src/'results'/folder/f'{assay}_matrix_aligned.fasta')
+    assert len(entries)==len(seqs)==len(set(r['species'] for r in entries))
+    assert all(r['family'] and r['genus']==r['species'].split()[0] for r in entries)
+    assert all(seqs[i].replace('-','')==r['insert'].upper() and not set(r['insert'])-set('ACGT') for i,r in enumerate(entries))
     indices=sorted(range(len(entries)),key=lambda i:(entries[i]['order'],entries[i]['family'],entries[i]['genus'],entries[i]['species']))
     arr=np.array([list(seqs[i]) for i in indices])
     entries=[entries[i] for i in indices]
-    rows=[]
+    identity=[]
     for query in arr:
         valid=(arr!='-')&(query!='-')
         denom=valid.sum(axis=1)
-        rows.append(np.divide(((arr==query)&valid).sum(axis=1),denom,out=np.zeros(len(arr)),where=denom>0))
-    if assay=='16S SD':
-        sd_data=(entries,np.array(rows))
-        ax.axis('off')
-        continue
-    img=ax.imshow(rows,vmin=.5,vmax=1,cmap='plasma',interpolation='nearest')
+        assert all(denom>0)
+        identity.append(((arr==query)&valid).sum(axis=1)/denom)
+    print('Identity',assay,len(entries))
+    return entries,np.array(identity)
+
+fig,axes=plt.subplots(3,2,figsize=(174/25.4,196/25.4))
+fig.subplots_adjust(left=.149,right=.99,top=.958,bottom=.168,hspace=.78,wspace=.615)
+for ax,assay in zip(axes.flat,['16S S','16S SD','16S LD','COI LD','hol.11','Holo3']):
+    entries,rows=identity_data(assay)
+    img=ax.imshow(100*rows,vmin=50,vmax=100,cmap='plasma',interpolation='nearest')
     for rank,lw,style in [('family',1,'-'),('genus',.5,'--')]:
         groups=defaultdict(list)
         for i,r in enumerate(entries):
@@ -237,15 +297,15 @@ for ax,assay in zip(axes.flat,['16S S','16S LD','COI LD','16S SD']):
             if rank=='family' and size>=max(3,len(entries)*.05):
                 ticks.append(sum(ids)/len(ids));labels.append(key[-1])
         if rank=='family':
-            ax.set_yticks(ticks,labels,fontsize=8.5)
-            ax.set_xticks(ticks,labels,fontsize=6.8,rotation=90)
-    ax.set_title(f'{assay} · n = {len(entries)}',fontsize=9)
-cax=fig.add_axes([.18,.055,.5,.012])
-fig.colorbar(img,cax=cax,orientation='horizontal',label='Pairwise identity (gap excluded)')
+            ax.set_yticks(ticks,labels,fontsize=7.4)
+            ax.set_xticks(ticks,labels,fontsize=6.6,rotation=90)
+    ax.set_title(f'{assay} (n = {len(entries)})',fontsize=9,color=ink)
+cax=fig.add_axes([.28,.056,.5,.012])
+fig.colorbar(img,cax=cax,orientation='horizontal',label='Pairwise identity (%)')
 fig.savefig(root/'supp_other_identity.png',dpi=300)
 fig.savefig(out/'FigS5.tif',dpi=600,pil_kwargs={'compression':'tiff_lzw'})
 plt.close(fig)
-entries,matrix=sd_data
+entries,matrix=identity_data('16S SD5')
 order_names=sorted({r['order'] for r in entries})
 fig,axes=plt.subplots(3,2,figsize=(174/25.4,228/25.4))
 fig.subplots_adjust(left=.17,right=.98,top=.96,bottom=.19,hspace=.82,wspace=.68)
@@ -266,7 +326,7 @@ for ax,order in zip(axes.flat,order_names):
         if rank=='family':
             ax.set_yticks(ticks,labels,fontsize=6.5)
             ax.set_xticks(ticks,labels,fontsize=6.5,rotation=90)
-    ax.set_title(f'{order} (n = {len(ids)})',fontsize=9)
+    ax.set_title(f'{order} (n = {len(ids)})',fontsize=9,color=ink)
 cax=fig.add_axes([.28,.045,.5,.012])
 fig.colorbar(img,cax=cax,orientation='horizontal',label='Pairwise identity (%)')
 export(fig,3,'tif')

@@ -1,0 +1,1319 @@
+assay,accession,species,order,spans_sites,shared16,e0,e1,e2
+16S S,AB525437.1,Apostichopus japonicus,Synallactida,1,1,0,0,1
+16S S,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,0,0,1
+16S S,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,0,0,1
+16S S,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,0,0,1
+16S S,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,0,0,0
+16S S,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,0,0,0
+16S S,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,0,0,0
+16S S,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,0,0,1
+16S S,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,0,0,1
+16S S,EU220794.1,Actinopyga obesa,Holothuriida,1,1,0,1,1
+16S S,EU220796.1,Holothuria excellens,Holothuriida,1,1,0,0,1
+16S S,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,0,1,1
+16S S,EU220800.1,Holothuria grisea,Holothuriida,1,1,0,0,1
+16S S,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,0,0,1
+16S S,EU220802.1,Holothuria mexicana,Holothuriida,1,1,0,1,1
+16S S,EU220803.1,Holothuria floridana,Holothuriida,1,1,0,1,1
+16S S,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,1,1,1
+16S S,EU220812.1,Holothuria signata,Holothuriida,1,1,0,1,1
+16S S,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,0,1,1
+16S S,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,0,1,1
+16S S,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,0,0,1
+16S S,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,0,0,0
+16S S,EU822441.1,Holothuria nobilis,Holothuriida,1,1,0,0,0
+16S S,EU822447.1,Actinopyga spinea,Holothuriida,1,1,0,1,1
+16S S,EU822450.1,Stichopus hermanni,Synallactida,1,1,0,0,1
+16S S,EU822452.1,Thelenota rubralineata,Synallactida,1,1,0,1,1
+16S S,EU822453.1,Astichopus multifidus,Synallactida,1,1,0,0,1
+16S S,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,0,1,1
+16S S,EU856667.1,Australostichopus mollis,Synallactida,1,1,0,0,0
+16S S,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,0,0,1
+16S S,FJ223866.1,Holothuria coluber,Holothuriida,1,1,0,0,0
+16S S,FN562582.1,Holothuria forskali,Holothuriida,1,1,0,1,1
+16S S,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,0,1,1
+16S S,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,0,0,1
+16S S,HQ000092.1,Stichopus horrens,Synallactida,1,1,0,0,1
+16S S,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,0,1,1
+16S S,JN207497.1,Holothuria lubrica,Holothuriida,1,1,0,0,1
+16S S,JN207498.1,Holothuria inornata,Holothuriida,1,1,0,0,1
+16S S,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,0,0,1
+16S S,JN207508.1,Holothuria erinacea,Holothuriida,1,1,0,0,1
+16S S,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,1,1,1
+16S S,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,0,0,1
+16S S,JN207514.1,Holothuria moebii,Holothuriida,1,1,0,0,0
+16S S,JN207516.1,Holothuria zacae,Holothuriida,1,1,0,0,1
+16S S,JN207520.1,Holothuria theeli,Holothuriida,1,1,0,0,1
+16S S,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,0,0,1
+16S S,JN207529.1,Holothuria languens,Holothuriida,1,1,0,0,0
+16S S,JN207530.1,Holothuria imitans,Holothuriida,1,1,0,0,1
+16S S,JN207535.1,Holothuria arenicola,Holothuriida,1,1,0,1,1
+16S S,JN207548.1,Holothuria carere,Holothuriida,1,1,0,0,1
+16S S,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,0,0,1
+16S S,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,0,1,1
+16S S,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,0,0,1
+16S S,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,0,0,1
+16S S,JN543398.1,Bohadschia atra,Holothuriida,1,1,0,0,0
+16S S,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,0,0,0
+16S S,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,0,0,0
+16S S,JN543430.1,Holothuria difficilis,Holothuriida,1,1,0,0,1
+16S S,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,0,0,1
+16S S,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,0,1,1
+16S S,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,0,0,0
+16S S,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,0,0,1
+16S S,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,0,0,1
+16S S,KC905166.1,Holothuria parva,Holothuriida,1,1,0,1,1
+16S S,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,0,0,0
+16S S,KF479394.1,Holothuria bacilla,Holothuriida,1,1,1,1,1
+16S S,KF479396.1,Holothuria notabilis,Holothuriida,1,1,0,0,0
+16S S,KM048323.1,Parastichopus regalis,Synallactida,1,0,0,0,1
+16S S,KP257577.1,Holothuria scabra,Holothuriida,1,1,0,0,1
+16S S,KP398509.1,Apostichopus californicus,Synallactida,1,1,0,0,1
+16S S,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,0,0,1
+16S S,KX856725.1,Peniagone diaphana,Elasipodida,1,1,0,0,0
+16S S,KX856728.1,Amperima robusta,Elasipodida,1,1,0,0,0
+16S S,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,0,0
+16S S,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,0,0,0
+16S S,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,0,0,0
+16S S,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,0,0,1
+16S S,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,0,0,1
+16S S,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,0,0,1
+16S S,KX856737.1,Paroriza prouhoi,Persiculida,1,1,0,0,0
+16S S,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,0,0,1
+16S S,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,0,0,1
+16S S,KX856741.1,Caudina arenicola,Molpadida,1,1,0,0,0
+16S S,KX856742.1,Paracaudina chilensis,Molpadida,1,1,0,0,0
+16S S,KX856743.1,Acaudina molpadioides,Molpadida,1,1,0,0,0
+16S S,KX856744.1,Deima validum,Synallactida,1,1,0,0,0
+16S S,KX856745.1,Oneirophanta setigera,Synallactida,1,1,0,0,0
+16S S,KX856746.1,Orphnurgus glaber,Synallactida,1,1,0,0,0
+16S S,KX856754.1,Stichopus vastus,Synallactida,1,1,0,0,1
+16S S,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,0,0
+16S S,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,0,0
+16S S,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,0,0,1
+16S S,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,0,0
+16S S,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,0,0,1
+16S S,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,0,0,1
+16S S,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,0,0,1
+16S S,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,0,0,1
+16S S,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,0,1
+16S S,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,0,0,1
+16S S,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,0,0,1
+16S S,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,0,0,1
+16S S,KX856778.1,Massinium magnum,Dendrochirotida,1,1,0,0,0
+16S S,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,0,0,1
+16S S,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,0,0,0
+16S S,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,0,0,1
+16S S,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,0,0,0
+16S S,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,1,1,1
+16S S,LC176883.1,Holothuria sanctori,Holothuriida,1,1,0,1,1
+16S S,LC333903.1,Notostichopus ellipes,Synallactida,1,1,0,0,1
+16S S,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,0,0,1
+16S S,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,0,1
+16S S,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,0
+16S S,LC853288.1,Holothuria impatiens,Holothuriida,1,1,0,0,1
+16S S,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,0,1,1
+16S S,LC853290.1,Holothuria dura,Holothuriida,1,1,0,0,1
+16S S,LR694133.1,Holothuria poli,Holothuriida,1,1,0,0,1
+16S S,MF139544.1,Holothuria lessoni,Holothuriida,1,1,0,0,1
+16S S,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,0,0
+16S S,MK328500.1,Holothuria pervicax,Holothuriida,1,1,0,0,1
+16S S,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,0,0,0
+16S S,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,0,0
+16S S,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,0,0
+16S S,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,0,0
+16S S,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,0,0
+16S S,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,0,0,0
+16S S,MN163001.1,Holothuria hilla,Holothuriida,1,1,0,0,0
+16S S,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,0,0,1
+16S S,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,0,0,1
+16S S,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,0,0,1
+16S S,MN793975.1,Actinopyga echinites,Holothuriida,1,1,0,0,1
+16S S,MN816440.1,Holothuria spinifera,Holothuriida,1,1,0,0,1
+16S S,MT084774.1,Holothuria edulis,Holothuriida,1,1,1,1,1
+16S S,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,0,0,1
+16S S,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,0,0,1
+16S S,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,0,0,1
+16S S,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,0,1,1
+16S S,MW218897.1,Stichopus chloronotus,Synallactida,1,1,0,0,1
+16S S,MW357261.1,Chiridota hydrothermica,Apodida,1,1,0,0,0
+16S S,MW548268.1,Thelenota ananas,Synallactida,1,1,0,0,1
+16S S,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,0,0,1
+16S S,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,0,0,1
+16S S,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,0,0,1
+16S S,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,0,0,1
+16S S,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,0,0,0
+16S S,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,0,0,1
+16S S,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,0,0,1
+16S S,MZ469138.1,Stichopus naso,Synallactida,1,1,0,0,1
+16S S,MZ563445.1,Elpidia kurilensis,Elasipodida,1,0,0,0,0
+16S S,MZ563446.1,Peniagone coccinea,Elasipodida,1,0,0,0,0
+16S S,MZ563447.1,Peniagone mus,Elasipodida,1,0,0,0,0
+16S S,MZ563448.1,Peniagone purpurea,Elasipodida,1,0,0,0,0
+16S S,MZ563451.1,Peniagone azorica,Elasipodida,1,0,0,0,0
+16S S,MZ563452.1,Scotoplanes hanseni,Elasipodida,1,0,0,0,0
+16S S,MZ563456.1,Peniagone islandica,Elasipodida,1,0,0,0,0
+16S S,NC_061402.1,Bohadschia argus,Holothuriida,1,1,0,0,0
+16S S,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,0,0,0
+16S S,ON018239.1,Protankyra verrilli,Apodida,1,1,0,0,0
+16S S,OP895172.1,Holothuria mammata,Holothuriida,1,1,0,1,1
+16S S,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,0,0
+16S S,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,0,0,1
+16S S,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,0,0
+16S S,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,0,0,1
+16S S,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,0
+16S S,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,0,0
+16S S,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,0,0
+16S S,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,0,0,0
+16S S,PV804723.1,Parastichopus tremulus,Synallactida,1,1,0,0,0
+16S S,PV842034.1,Psolus eximius,Dendrochirotida,1,1,0,0,1
+16S S,PV946926.1,Isostichopus fuscus,Synallactida,1,1,0,0,1
+16S S,PV998923.1,Holothuria atra,Holothuriida,1,1,0,0,0
+16S S,PZ510019.1,Thelenota anax,Synallactida,1,1,0,0,1
+16S S,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,0,0,0
+16S S,U15596.1,Chiridota laevis,Apodida,1,1,0,0,0
+16S S,U15597.1,Psolus fabricii,Dendrochirotida,1,1,0,0,1
+16S SD,AB525437.1,Apostichopus japonicus,Synallactida,1,1,0,1,1
+16S SD,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,0,1,1
+16S SD,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,0,0,0
+16S SD,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,0,0,1
+16S SD,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,0,0,1
+16S SD,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,0,1,1
+16S SD,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,0,0,1
+16S SD,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,0,0,1
+16S SD,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,0,1,1
+16S SD,EU220794.1,Actinopyga obesa,Holothuriida,1,1,0,0,1
+16S SD,EU220796.1,Holothuria excellens,Holothuriida,1,1,0,1,1
+16S SD,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,0,0,1
+16S SD,EU220800.1,Holothuria grisea,Holothuriida,1,1,0,0,1
+16S SD,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,0,0,1
+16S SD,EU220802.1,Holothuria mexicana,Holothuriida,1,1,0,1,1
+16S SD,EU220803.1,Holothuria floridana,Holothuriida,1,1,0,1,1
+16S SD,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,0,0,1
+16S SD,EU220812.1,Holothuria signata,Holothuriida,1,1,0,0,1
+16S SD,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,0,0,1
+16S SD,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,0,0,1
+16S SD,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,0,0,1
+16S SD,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,0,0,0
+16S SD,EU822441.1,Holothuria nobilis,Holothuriida,1,1,0,0,1
+16S SD,EU822447.1,Actinopyga spinea,Holothuriida,1,1,0,0,1
+16S SD,EU822450.1,Stichopus hermanni,Synallactida,1,1,0,0,1
+16S SD,EU822452.1,Thelenota rubralineata,Synallactida,1,1,0,0,1
+16S SD,EU822453.1,Astichopus multifidus,Synallactida,1,1,0,0,1
+16S SD,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,0,0,1
+16S SD,EU856667.1,Australostichopus mollis,Synallactida,1,1,0,0,1
+16S SD,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,0,0,1
+16S SD,FJ223866.1,Holothuria coluber,Holothuriida,1,1,0,0,1
+16S SD,FN562582.1,Holothuria forskali,Holothuriida,1,1,0,1,1
+16S SD,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,0,1,1
+16S SD,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,0,0,1
+16S SD,HQ000092.1,Stichopus horrens,Synallactida,1,1,0,0,1
+16S SD,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,0,0,1
+16S SD,JN207497.1,Holothuria lubrica,Holothuriida,1,1,0,0,1
+16S SD,JN207498.1,Holothuria inornata,Holothuriida,1,1,0,0,1
+16S SD,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,0,0,1
+16S SD,JN207508.1,Holothuria erinacea,Holothuriida,1,1,0,1,1
+16S SD,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,0,0,1
+16S SD,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,0,0,1
+16S SD,JN207514.1,Holothuria moebii,Holothuriida,1,1,0,0,0
+16S SD,JN207516.1,Holothuria zacae,Holothuriida,1,1,0,1,1
+16S SD,JN207520.1,Holothuria theeli,Holothuriida,1,1,0,0,1
+16S SD,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,0,0,1
+16S SD,JN207529.1,Holothuria languens,Holothuriida,1,1,0,0,0
+16S SD,JN207530.1,Holothuria imitans,Holothuriida,1,1,0,0,1
+16S SD,JN207535.1,Holothuria arenicola,Holothuriida,1,1,0,0,1
+16S SD,JN207548.1,Holothuria carere,Holothuriida,1,1,0,1,1
+16S SD,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,0,0,0
+16S SD,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,0,0,1
+16S SD,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,0,1,1
+16S SD,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,0,0,0
+16S SD,JN543398.1,Bohadschia atra,Holothuriida,1,1,0,0,1
+16S SD,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,0,0,1
+16S SD,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,0,0,1
+16S SD,JN543430.1,Holothuria difficilis,Holothuriida,1,1,0,1,1
+16S SD,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,0,0,1
+16S SD,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,0,0,0
+16S SD,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,0,0,0
+16S SD,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,0,0,1
+16S SD,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,0,0,0
+16S SD,KC905166.1,Holothuria parva,Holothuriida,1,1,0,0,1
+16S SD,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,0,0,0
+16S SD,KF479394.1,Holothuria bacilla,Holothuriida,1,1,0,0,1
+16S SD,KF479396.1,Holothuria notabilis,Holothuriida,1,1,0,0,0
+16S SD,KM048323.1,Parastichopus regalis,Synallactida,1,0,0,0,1
+16S SD,KP257577.1,Holothuria scabra,Holothuriida,1,1,0,0,1
+16S SD,KP398509.1,Apostichopus californicus,Synallactida,1,1,0,1,1
+16S SD,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,0,1,1
+16S SD,KX856725.1,Peniagone diaphana,Elasipodida,1,1,0,0,0
+16S SD,KX856728.1,Amperima robusta,Elasipodida,1,1,0,0,1
+16S SD,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,0,1
+16S SD,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,0,0,1
+16S SD,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,0,0,1
+16S SD,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,0,0,1
+16S SD,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,0,0,1
+16S SD,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,0,0,1
+16S SD,KX856737.1,Paroriza prouhoi,Persiculida,1,1,0,0,0
+16S SD,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,0,0,0
+16S SD,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,0,1,1
+16S SD,KX856741.1,Caudina arenicola,Molpadida,1,1,0,0,1
+16S SD,KX856742.1,Paracaudina chilensis,Molpadida,1,1,0,0,1
+16S SD,KX856743.1,Acaudina molpadioides,Molpadida,1,1,0,0,1
+16S SD,KX856744.1,Deima validum,Synallactida,1,1,0,0,1
+16S SD,KX856745.1,Oneirophanta setigera,Synallactida,1,1,0,0,1
+16S SD,KX856746.1,Orphnurgus glaber,Synallactida,1,1,0,0,0
+16S SD,KX856754.1,Stichopus vastus,Synallactida,1,1,0,0,1
+16S SD,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,0,1
+16S SD,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,0,1
+16S SD,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,0,0,1
+16S SD,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,0,0
+16S SD,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,0,0,1
+16S SD,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,0,0,0
+16S SD,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,0,0,0
+16S SD,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,0,0,0
+16S SD,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,0,0
+16S SD,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,0,0,1
+16S SD,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,0,0,1
+16S SD,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,0,0,1
+16S SD,KX856778.1,Massinium magnum,Dendrochirotida,1,1,0,1,1
+16S SD,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,0,0,0
+16S SD,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,0,0,1
+16S SD,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,0,0,1
+16S SD,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,0,0,1
+16S SD,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,0,0,1
+16S SD,LC176883.1,Holothuria sanctori,Holothuriida,1,1,0,0,1
+16S SD,LC333903.1,Notostichopus ellipes,Synallactida,1,1,0,1,1
+16S SD,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,0,1,1
+16S SD,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,0,0
+16S SD,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,0
+16S SD,LC853288.1,Holothuria impatiens,Holothuriida,1,1,0,0,1
+16S SD,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,0,0,1
+16S SD,LC853290.1,Holothuria dura,Holothuriida,1,1,0,1,1
+16S SD,LR694133.1,Holothuria poli,Holothuriida,1,1,0,1,1
+16S SD,MF139544.1,Holothuria lessoni,Holothuriida,1,1,0,0,1
+16S SD,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,0,1
+16S SD,MK328500.1,Holothuria pervicax,Holothuriida,1,1,0,0,0
+16S SD,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,0,0,0
+16S SD,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,0,1
+16S SD,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,0,1
+16S SD,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,0,0
+16S SD,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,0,1
+16S SD,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,0,0,0
+16S SD,MN163001.1,Holothuria hilla,Holothuriida,1,1,0,0,0
+16S SD,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,0,0,1
+16S SD,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,0,0,1
+16S SD,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,0,0,0
+16S SD,MN793975.1,Actinopyga echinites,Holothuriida,1,1,0,0,1
+16S SD,MN816440.1,Holothuria spinifera,Holothuriida,1,1,0,0,0
+16S SD,MT084774.1,Holothuria edulis,Holothuriida,1,1,0,0,1
+16S SD,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,0,0,1
+16S SD,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,0,0,1
+16S SD,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,0,0,0
+16S SD,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,0,0,1
+16S SD,MW218897.1,Stichopus chloronotus,Synallactida,1,1,0,0,1
+16S SD,MW357261.1,Chiridota hydrothermica,Apodida,1,1,0,0,0
+16S SD,MW548268.1,Thelenota ananas,Synallactida,1,1,0,0,1
+16S SD,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,0,0,1
+16S SD,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,0,0,1
+16S SD,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,0,0,1
+16S SD,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,0,0,1
+16S SD,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,0,0,1
+16S SD,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,0,0,0
+16S SD,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,0,0,1
+16S SD,MZ469138.1,Stichopus naso,Synallactida,1,1,0,0,1
+16S SD,MZ563445.1,Elpidia kurilensis,Elasipodida,1,0,0,0,1
+16S SD,MZ563446.1,Peniagone coccinea,Elasipodida,1,0,0,0,0
+16S SD,MZ563447.1,Peniagone mus,Elasipodida,1,0,0,0,0
+16S SD,MZ563448.1,Peniagone purpurea,Elasipodida,1,0,0,0,0
+16S SD,MZ563451.1,Peniagone azorica,Elasipodida,1,0,0,0,0
+16S SD,MZ563452.1,Scotoplanes hanseni,Elasipodida,1,0,0,0,1
+16S SD,MZ563456.1,Peniagone islandica,Elasipodida,1,0,0,0,0
+16S SD,NC_061402.1,Bohadschia argus,Holothuriida,1,1,0,0,1
+16S SD,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,0,0,0
+16S SD,ON018239.1,Protankyra verrilli,Apodida,1,1,0,0,0
+16S SD,OP895172.1,Holothuria mammata,Holothuriida,1,1,0,0,1
+16S SD,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,0,1
+16S SD,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,0,1,1
+16S SD,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,0,0
+16S SD,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,0,0,1
+16S SD,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,0
+16S SD,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,0,1
+16S SD,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,0,1
+16S SD,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,0,0,1
+16S SD,PV804723.1,Parastichopus tremulus,Synallactida,1,1,0,1,1
+16S SD,PV842034.1,Psolus eximius,Dendrochirotida,1,1,0,0,0
+16S SD,PV946926.1,Isostichopus fuscus,Synallactida,1,1,0,0,1
+16S SD,PV998923.1,Holothuria atra,Holothuriida,1,1,0,0,1
+16S SD,PZ510019.1,Thelenota anax,Synallactida,1,1,0,0,1
+16S SD,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,0,0,1
+16S SD,U15596.1,Chiridota laevis,Apodida,1,1,0,0,0
+16S SD,U15597.1,Psolus fabricii,Dendrochirotida,1,1,0,0,1
+16S SD5,AB525437.1,Apostichopus japonicus,Synallactida,1,1,0,1,1
+16S SD5,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,0,1,1
+16S SD5,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,0,1,1
+16S SD5,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,0,0,1
+16S SD5,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,0,0,1
+16S SD5,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,0,1,1
+16S SD5,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,0,0,1
+16S SD5,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,0,0,1
+16S SD5,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,0,1,1
+16S SD5,EU220794.1,Actinopyga obesa,Holothuriida,1,1,0,1,1
+16S SD5,EU220796.1,Holothuria excellens,Holothuriida,1,1,0,1,1
+16S SD5,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,0,1,1
+16S SD5,EU220800.1,Holothuria grisea,Holothuriida,1,1,0,1,1
+16S SD5,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,0,1,1
+16S SD5,EU220802.1,Holothuria mexicana,Holothuriida,1,1,1,1,1
+16S SD5,EU220803.1,Holothuria floridana,Holothuriida,1,1,1,1,1
+16S SD5,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,0,1,1
+16S SD5,EU220812.1,Holothuria signata,Holothuriida,1,1,0,1,1
+16S SD5,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,0,1,1
+16S SD5,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,0,1,1
+16S SD5,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,0,0,1
+16S SD5,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,0,1,1
+16S SD5,EU822441.1,Holothuria nobilis,Holothuriida,1,1,0,0,1
+16S SD5,EU822447.1,Actinopyga spinea,Holothuriida,1,1,0,1,1
+16S SD5,EU822450.1,Stichopus hermanni,Synallactida,1,1,0,0,1
+16S SD5,EU822452.1,Thelenota rubralineata,Synallactida,1,1,0,0,1
+16S SD5,EU822453.1,Astichopus multifidus,Synallactida,1,1,0,0,1
+16S SD5,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,0,1,1
+16S SD5,EU856667.1,Australostichopus mollis,Synallactida,1,1,0,0,1
+16S SD5,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,0,1,1
+16S SD5,FJ223866.1,Holothuria coluber,Holothuriida,1,1,0,1,1
+16S SD5,FN562582.1,Holothuria forskali,Holothuriida,1,1,0,1,1
+16S SD5,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,1,1,1
+16S SD5,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,0,1,1
+16S SD5,HQ000092.1,Stichopus horrens,Synallactida,1,1,0,0,1
+16S SD5,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,0,1,1
+16S SD5,JN207497.1,Holothuria lubrica,Holothuriida,1,1,0,1,1
+16S SD5,JN207498.1,Holothuria inornata,Holothuriida,1,1,0,1,1
+16S SD5,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,0,1,1
+16S SD5,JN207508.1,Holothuria erinacea,Holothuriida,1,1,1,1,1
+16S SD5,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,0,1,1
+16S SD5,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,0,1,1
+16S SD5,JN207514.1,Holothuria moebii,Holothuriida,1,1,0,0,0
+16S SD5,JN207516.1,Holothuria zacae,Holothuriida,1,1,0,1,1
+16S SD5,JN207520.1,Holothuria theeli,Holothuriida,1,1,0,1,1
+16S SD5,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,0,0,1
+16S SD5,JN207529.1,Holothuria languens,Holothuriida,1,1,0,0,1
+16S SD5,JN207530.1,Holothuria imitans,Holothuriida,1,1,0,1,1
+16S SD5,JN207535.1,Holothuria arenicola,Holothuriida,1,1,0,1,1
+16S SD5,JN207548.1,Holothuria carere,Holothuriida,1,1,0,1,1
+16S SD5,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,0,0,1
+16S SD5,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,0,1,1
+16S SD5,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,0,1,1
+16S SD5,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,0,0,1
+16S SD5,JN543398.1,Bohadschia atra,Holothuriida,1,1,0,0,1
+16S SD5,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,0,0,1
+16S SD5,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,0,0,1
+16S SD5,JN543430.1,Holothuria difficilis,Holothuriida,1,1,0,1,1
+16S SD5,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,0,1,1
+16S SD5,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,0,1,1
+16S SD5,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,0,1,1
+16S SD5,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,0,1,1
+16S SD5,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,0,1,1
+16S SD5,KC905166.1,Holothuria parva,Holothuriida,1,1,0,1,1
+16S SD5,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,0,1,1
+16S SD5,KF479394.1,Holothuria bacilla,Holothuriida,1,1,0,1,1
+16S SD5,KF479396.1,Holothuria notabilis,Holothuriida,1,1,0,1,1
+16S SD5,KM048323.1,Parastichopus regalis,Synallactida,1,0,0,0,1
+16S SD5,KP257577.1,Holothuria scabra,Holothuriida,1,1,0,0,1
+16S SD5,KP398509.1,Apostichopus californicus,Synallactida,1,1,0,1,1
+16S SD5,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,0,1,1
+16S SD5,KX856725.1,Peniagone diaphana,Elasipodida,1,1,0,0,0
+16S SD5,KX856728.1,Amperima robusta,Elasipodida,1,1,0,0,1
+16S SD5,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,0,1
+16S SD5,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,0,0,1
+16S SD5,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,0,0,1
+16S SD5,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,0,0,1
+16S SD5,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,0,0,1
+16S SD5,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,0,0,1
+16S SD5,KX856737.1,Paroriza prouhoi,Persiculida,1,1,0,0,0
+16S SD5,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,0,0,1
+16S SD5,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,0,1,1
+16S SD5,KX856741.1,Caudina arenicola,Molpadida,1,1,0,0,1
+16S SD5,KX856742.1,Paracaudina chilensis,Molpadida,1,1,0,0,1
+16S SD5,KX856743.1,Acaudina molpadioides,Molpadida,1,1,0,0,1
+16S SD5,KX856744.1,Deima validum,Synallactida,1,1,0,0,1
+16S SD5,KX856745.1,Oneirophanta setigera,Synallactida,1,1,0,0,1
+16S SD5,KX856746.1,Orphnurgus glaber,Synallactida,1,1,0,0,1
+16S SD5,KX856754.1,Stichopus vastus,Synallactida,1,1,0,0,1
+16S SD5,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856778.1,Massinium magnum,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,0,0,1
+16S SD5,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,0,1,1
+16S SD5,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,0,0,1
+16S SD5,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,0,1,1
+16S SD5,LC176883.1,Holothuria sanctori,Holothuriida,1,1,0,1,1
+16S SD5,LC333903.1,Notostichopus ellipes,Synallactida,1,1,0,1,1
+16S SD5,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,0,1,1
+16S SD5,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,1,1
+16S SD5,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,0
+16S SD5,LC853288.1,Holothuria impatiens,Holothuriida,1,1,0,0,1
+16S SD5,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,0,0,1
+16S SD5,LC853290.1,Holothuria dura,Holothuriida,1,1,0,1,1
+16S SD5,LR694133.1,Holothuria poli,Holothuriida,1,1,0,1,1
+16S SD5,MF139544.1,Holothuria lessoni,Holothuriida,1,1,0,0,1
+16S SD5,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,0,1
+16S SD5,MK328500.1,Holothuria pervicax,Holothuriida,1,1,0,0,1
+16S SD5,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,0,1,1
+16S SD5,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,0,1
+16S SD5,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,0,1
+16S SD5,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,0,0
+16S SD5,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,0,1
+16S SD5,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,0,1,1
+16S SD5,MN163001.1,Holothuria hilla,Holothuriida,1,1,0,1,1
+16S SD5,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,0,0,1
+16S SD5,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,0,0,1
+16S SD5,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,0,0,1
+16S SD5,MN793975.1,Actinopyga echinites,Holothuriida,1,1,0,0,1
+16S SD5,MN816440.1,Holothuria spinifera,Holothuriida,1,1,0,0,1
+16S SD5,MT084774.1,Holothuria edulis,Holothuriida,1,1,0,1,1
+16S SD5,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,0,1,1
+16S SD5,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,0,1,1
+16S SD5,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,1,1,1
+16S SD5,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,0,1,1
+16S SD5,MW218897.1,Stichopus chloronotus,Synallactida,1,1,0,0,1
+16S SD5,MW357261.1,Chiridota hydrothermica,Apodida,1,1,0,0,0
+16S SD5,MW548268.1,Thelenota ananas,Synallactida,1,1,0,1,1
+16S SD5,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,0,0,1
+16S SD5,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,0,0,1
+16S SD5,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,0,0,1
+16S SD5,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,0,0,1
+16S SD5,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,0,0,1
+16S SD5,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,0,1,1
+16S SD5,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,0,1,1
+16S SD5,MZ469138.1,Stichopus naso,Synallactida,1,1,0,0,1
+16S SD5,MZ563445.1,Elpidia kurilensis,Elasipodida,1,0,0,0,1
+16S SD5,MZ563446.1,Peniagone coccinea,Elasipodida,1,0,0,0,0
+16S SD5,MZ563447.1,Peniagone mus,Elasipodida,1,0,0,0,0
+16S SD5,MZ563448.1,Peniagone purpurea,Elasipodida,1,0,0,0,0
+16S SD5,MZ563451.1,Peniagone azorica,Elasipodida,1,0,0,0,0
+16S SD5,MZ563452.1,Scotoplanes hanseni,Elasipodida,1,0,0,0,1
+16S SD5,MZ563456.1,Peniagone islandica,Elasipodida,1,0,0,0,0
+16S SD5,NC_061402.1,Bohadschia argus,Holothuriida,1,1,0,0,1
+16S SD5,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,0,0,0
+16S SD5,ON018239.1,Protankyra verrilli,Apodida,1,1,0,0,0
+16S SD5,OP895172.1,Holothuria mammata,Holothuriida,1,1,0,1,1
+16S SD5,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,0,1
+16S SD5,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,0,1,1
+16S SD5,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,0,0
+16S SD5,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,0,0,1
+16S SD5,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,0
+16S SD5,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,0,1
+16S SD5,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,0,1
+16S SD5,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,0,0,1
+16S SD5,PV804723.1,Parastichopus tremulus,Synallactida,1,1,0,1,1
+16S SD5,PV842034.1,Psolus eximius,Dendrochirotida,1,1,0,1,1
+16S SD5,PV946926.1,Isostichopus fuscus,Synallactida,1,1,0,0,1
+16S SD5,PV998923.1,Holothuria atra,Holothuriida,1,1,0,0,1
+16S SD5,PZ510019.1,Thelenota anax,Synallactida,1,1,0,1,1
+16S SD5,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,0,0,1
+16S SD5,U15596.1,Chiridota laevis,Apodida,1,1,0,0,0
+16S SD5,U15597.1,Psolus fabricii,Dendrochirotida,1,1,0,1,1
+16S LD,AB525437.1,Apostichopus japonicus,Synallactida,1,1,0,0,0
+16S LD,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,0,0,0
+16S LD,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,0,0,0
+16S LD,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,0,0,0
+16S LD,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,1,1,1
+16S LD,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,0,1,1
+16S LD,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,1,1,1
+16S LD,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,0,0,0
+16S LD,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,1,1,1
+16S LD,EU220794.1,Actinopyga obesa,Holothuriida,1,1,0,0,0
+16S LD,EU220796.1,Holothuria excellens,Holothuriida,1,1,0,0,1
+16S LD,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,0,0,1
+16S LD,EU220800.1,Holothuria grisea,Holothuriida,1,1,1,1,1
+16S LD,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,0,1,1
+16S LD,EU220802.1,Holothuria mexicana,Holothuriida,1,1,1,1,1
+16S LD,EU220803.1,Holothuria floridana,Holothuriida,1,1,1,1,1
+16S LD,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,1,1,1
+16S LD,EU220812.1,Holothuria signata,Holothuriida,1,1,0,1,1
+16S LD,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,0,0,0
+16S LD,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,0,0,0
+16S LD,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,0,0,0
+16S LD,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,1,1,1
+16S LD,EU822441.1,Holothuria nobilis,Holothuriida,1,1,0,1,1
+16S LD,EU822447.1,Actinopyga spinea,Holothuriida,1,1,0,0,1
+16S LD,EU822450.1,Stichopus hermanni,Synallactida,1,1,0,0,0
+16S LD,EU822452.1,Thelenota rubralineata,Synallactida,1,1,0,0,0
+16S LD,EU822453.1,Astichopus multifidus,Synallactida,1,1,0,0,0
+16S LD,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,0,0,0
+16S LD,EU856667.1,Australostichopus mollis,Synallactida,1,1,0,0,0
+16S LD,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,1,1,1
+16S LD,FJ223866.1,Holothuria coluber,Holothuriida,1,1,1,1,1
+16S LD,FN562582.1,Holothuria forskali,Holothuriida,1,1,0,1,1
+16S LD,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,1,1,1
+16S LD,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,0,0,0
+16S LD,HQ000092.1,Stichopus horrens,Synallactida,1,1,0,0,0
+16S LD,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,0,0,1
+16S LD,JN207497.1,Holothuria lubrica,Holothuriida,1,1,0,1,1
+16S LD,JN207498.1,Holothuria inornata,Holothuriida,1,1,0,1,1
+16S LD,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,1,1,1
+16S LD,JN207508.1,Holothuria erinacea,Holothuriida,1,1,0,1,1
+16S LD,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,0,0,1
+16S LD,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,0,1,1
+16S LD,JN207514.1,Holothuria moebii,Holothuriida,1,1,1,1,1
+16S LD,JN207516.1,Holothuria zacae,Holothuriida,1,1,1,1,1
+16S LD,JN207520.1,Holothuria theeli,Holothuriida,1,1,0,1,1
+16S LD,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,1,1,1
+16S LD,JN207529.1,Holothuria languens,Holothuriida,1,1,1,1,1
+16S LD,JN207530.1,Holothuria imitans,Holothuriida,1,1,1,1,1
+16S LD,JN207535.1,Holothuria arenicola,Holothuriida,1,1,0,1,1
+16S LD,JN207548.1,Holothuria carere,Holothuriida,1,1,0,0,1
+16S LD,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,0,0,1
+16S LD,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,1,1,1
+16S LD,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,1,1,1
+16S LD,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,0,1,1
+16S LD,JN543398.1,Bohadschia atra,Holothuriida,1,1,0,1,1
+16S LD,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,0,1,1
+16S LD,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,0,0,1
+16S LD,JN543430.1,Holothuria difficilis,Holothuriida,1,1,0,1,1
+16S LD,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,0,0,0
+16S LD,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,0,0,1
+16S LD,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,0,1,1
+16S LD,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,0,0,0
+16S LD,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,0,1,1
+16S LD,KC905166.1,Holothuria parva,Holothuriida,1,1,0,0,1
+16S LD,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,0,1,1
+16S LD,KF479394.1,Holothuria bacilla,Holothuriida,1,1,0,0,1
+16S LD,KF479396.1,Holothuria notabilis,Holothuriida,1,1,0,0,1
+16S LD,KM048323.1,Parastichopus regalis,Synallactida,1,0,0,0,0
+16S LD,KP257577.1,Holothuria scabra,Holothuriida,1,1,0,1,1
+16S LD,KP398509.1,Apostichopus californicus,Synallactida,1,1,0,0,0
+16S LD,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,0,0,0
+16S LD,KX856725.1,Peniagone diaphana,Elasipodida,1,1,0,0,0
+16S LD,KX856728.1,Amperima robusta,Elasipodida,1,1,0,1,1
+16S LD,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,1,1
+16S LD,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,0,0,0
+16S LD,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,0,0,0
+16S LD,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,0,0,1
+16S LD,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,0,0,1
+16S LD,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,0,0,0
+16S LD,KX856737.1,Paroriza prouhoi,Persiculida,1,1,0,0,0
+16S LD,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,0,0,0
+16S LD,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,0,0,0
+16S LD,KX856741.1,Caudina arenicola,Molpadida,1,1,0,0,0
+16S LD,KX856742.1,Paracaudina chilensis,Molpadida,1,1,0,0,0
+16S LD,KX856743.1,Acaudina molpadioides,Molpadida,1,1,0,0,0
+16S LD,KX856744.1,Deima validum,Synallactida,1,1,0,0,1
+16S LD,KX856745.1,Oneirophanta setigera,Synallactida,1,1,0,0,1
+16S LD,KX856746.1,Orphnurgus glaber,Synallactida,1,1,0,0,1
+16S LD,KX856754.1,Stichopus vastus,Synallactida,1,1,0,0,0
+16S LD,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,0,0
+16S LD,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,0,1
+16S LD,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,0,0,0
+16S LD,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,0,1
+16S LD,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,0,0,0
+16S LD,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,0,0,0
+16S LD,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,0,0,0
+16S LD,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,0,0,0
+16S LD,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,0,0
+16S LD,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,0,0,0
+16S LD,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,0,0,1
+16S LD,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,0,0,0
+16S LD,KX856778.1,Massinium magnum,Dendrochirotida,1,1,0,0,0
+16S LD,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,0,0,1
+16S LD,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,0,0,0
+16S LD,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,0,1,1
+16S LD,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,0,1,1
+16S LD,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,0,0,1
+16S LD,LC176883.1,Holothuria sanctori,Holothuriida,1,1,0,1,1
+16S LD,LC333903.1,Notostichopus ellipes,Synallactida,1,1,0,0,0
+16S LD,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,0,0,0
+16S LD,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,0,0
+16S LD,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,0
+16S LD,LC853288.1,Holothuria impatiens,Holothuriida,1,1,0,1,1
+16S LD,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,0,1,1
+16S LD,LC853290.1,Holothuria dura,Holothuriida,1,1,1,1,1
+16S LD,LR694133.1,Holothuria poli,Holothuriida,1,1,0,1,1
+16S LD,MF139544.1,Holothuria lessoni,Holothuriida,1,1,0,1,1
+16S LD,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,0,1
+16S LD,MK328500.1,Holothuria pervicax,Holothuriida,1,1,1,1,1
+16S LD,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,1,1,1
+16S LD,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,0,0
+16S LD,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,0,0
+16S LD,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,0,1
+16S LD,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,0,1
+16S LD,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,0,1,1
+16S LD,MN163001.1,Holothuria hilla,Holothuriida,1,1,1,1,1
+16S LD,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,0,0,0
+16S LD,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,0,0,0
+16S LD,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,1,1,1
+16S LD,MN793975.1,Actinopyga echinites,Holothuriida,1,1,0,0,0
+16S LD,MN816440.1,Holothuria spinifera,Holothuriida,1,1,1,1,1
+16S LD,MT084774.1,Holothuria edulis,Holothuriida,1,1,1,1,1
+16S LD,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,0,1,1
+16S LD,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,0,0,0
+16S LD,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,0,0,0
+16S LD,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,0,0,1
+16S LD,MW218897.1,Stichopus chloronotus,Synallactida,1,1,0,0,0
+16S LD,MW357261.1,Chiridota hydrothermica,Apodida,1,1,0,0,0
+16S LD,MW548268.1,Thelenota ananas,Synallactida,1,1,0,0,0
+16S LD,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,0,0,0
+16S LD,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,0,0,0
+16S LD,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,0,0,0
+16S LD,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,0,0,0
+16S LD,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,0,1,1
+16S LD,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,0,0,0
+16S LD,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,0,0,0
+16S LD,MZ469138.1,Stichopus naso,Synallactida,1,1,0,0,0
+16S LD,MZ563445.1,Elpidia kurilensis,Elasipodida,1,0,0,1,1
+16S LD,MZ563446.1,Peniagone coccinea,Elasipodida,1,0,0,0,1
+16S LD,MZ563447.1,Peniagone mus,Elasipodida,1,0,0,0,1
+16S LD,MZ563448.1,Peniagone purpurea,Elasipodida,1,0,0,0,1
+16S LD,MZ563451.1,Peniagone azorica,Elasipodida,1,0,0,0,1
+16S LD,MZ563452.1,Scotoplanes hanseni,Elasipodida,1,0,0,1,1
+16S LD,MZ563456.1,Peniagone islandica,Elasipodida,1,0,0,0,1
+16S LD,NC_061402.1,Bohadschia argus,Holothuriida,1,1,0,1,1
+16S LD,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,0,0,0
+16S LD,ON018239.1,Protankyra verrilli,Apodida,1,1,0,0,0
+16S LD,OP895172.1,Holothuria mammata,Holothuriida,1,1,1,1,1
+16S LD,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,0,0
+16S LD,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,1,1,1
+16S LD,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,0,1
+16S LD,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,0,0,1
+16S LD,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,0
+16S LD,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,1,1
+16S LD,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,1,1
+16S LD,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,0,0,0
+16S LD,PV804723.1,Parastichopus tremulus,Synallactida,1,1,0,0,0
+16S LD,PV842034.1,Psolus eximius,Dendrochirotida,1,1,0,0,0
+16S LD,PV946926.1,Isostichopus fuscus,Synallactida,1,1,0,0,0
+16S LD,PV998923.1,Holothuria atra,Holothuriida,1,1,1,1,1
+16S LD,PZ510019.1,Thelenota anax,Synallactida,1,1,0,0,0
+16S LD,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,0,1,1
+16S LD,U15596.1,Chiridota laevis,Apodida,1,1,0,0,0
+16S LD,U15597.1,Psolus fabricii,Dendrochirotida,1,1,0,0,0
+COI LD,AF486430.1,Pseudostichopus aemulatus,Persiculida,1,,0,0,0
+COI LD,AF486434.1,Molpadiodemas villosus,Persiculida,1,,0,0,0
+COI LD,AY574879.1,Bohadschia vitiensis,Holothuriida,1,,0,0,1
+COI LD,AY574882.1,Bohadschia marmorata,Holothuriida,1,,0,0,1
+COI LD,AY700773.1,Actinopyga miliaris,Holothuriida,1,,0,0,0
+COI LD,EU220818.1,Holothuria austrinabassa,Holothuriida,1,,0,0,1
+COI LD,EU220822.1,Holothuria floridana,Holothuriida,1,,0,0,1
+COI LD,EU220823.1,Holothuria nigralutea,Holothuriida,1,,0,1,1
+COI LD,EU220831.1,Holothuria signata,Holothuriida,1,,0,0,1
+COI LD,EU848219.1,Actinopyga caerulea,Holothuriida,1,,0,0,1
+COI LD,EU848220.1,Actinopyga palauensis,Holothuriida,1,,0,0,1
+COI LD,EU848221.1,Actinopyga spinea,Holothuriida,1,,0,0,0
+COI LD,EU848226.1,Athyonidium chilensis,Dendrochirotida,1,,0,0,0
+COI LD,EU848228.1,Actinopyga agassizii,Holothuriida,1,,0,0,0
+COI LD,EU848231.1,Actinopyga mauritiana,Holothuriida,1,,0,0,0
+COI LD,EU848260.1,Thelenota rubralineata,Synallactida,1,,0,0,0
+COI LD,EU848272.1,Holothuria fuscopunctata,Holothuriida,1,,0,0,1
+COI LD,EU848293.1,Astichopus multifidus,Synallactida,1,,0,0,0
+COI LD,EU848297.1,Holothuria coluber,Holothuriida,1,,0,0,1
+COI LD,EU870030.1,Australostichopus mollis,Synallactida,1,,0,1,1
+COI LD,GQ214752.1,Holothuria dakarensis,Holothuriida,1,,1,1,1
+COI LD,GQ214763.1,Holothuria sanctori,Holothuriida,1,,0,0,1
+COI LD,GU480571.1,Holothuria isuga,Holothuriida,1,,0,1,1
+COI LD,HM196382.1,Peniagone vignoni,Elasipodida,1,,0,0,0
+COI LD,HM196400.1,Peniagone incerta,Elasipodida,1,,0,0,0
+COI LD,HM196413.1,Elpidia glacialis,Elasipodida,1,,0,0,0
+COI LD,HM196438.1,Echinopsolus mollis,Dendrochirotida,1,,0,0,0
+COI LD,HM196458.1,Cucumaria georgiana,Dendrochirotida,1,,0,0,0
+COI LD,HM196463.1,Molpadia musculus,Molpadida,1,,0,0,0
+COI LD,HM196484.1,Mesothuria bifurcata,Holothuriida,1,,0,0,0
+COI LD,HM196525.1,Molpadiodemas morbillus,Persiculida,1,,0,0,0
+COI LD,HM196530.1,Molpadiodemas involutus,Persiculida,1,,0,0,0
+COI LD,HM196535.1,Molpadiodemas crinitus,Persiculida,1,,0,0,0
+COI LD,HM196540.1,Bathyplotes bongraini,Synallactida,1,,0,0,1
+COI LD,HM196568.1,Psolicrux coatsi,Dendrochirotida,1,,0,0,0
+COI LD,HM196616.1,Heterocucumis steineni,Dendrochirotida,1,,0,0,0
+COI LD,HM196631.1,Echinopsolus koehleri,Dendrochirotida,1,,0,0,0
+COI LD,HM196640.1,Echinopsolus charcoti,Dendrochirotida,1,,0,0,0
+COI LD,HM196660.1,Staurocucumis liouvillei,Dendrochirotida,1,,0,0,0
+COI LD,HM196682.1,Cucamba psolidiformis,Dendrochirotida,1,,0,0,0
+COI LD,HM196684.1,Trachythyone bouvetensis,Dendrochirotida,1,,0,0,0
+COI LD,HM196706.1,Cucumaria dudexa,Dendrochirotida,1,,0,0,0
+COI LD,HM196710.1,Crucella hystrix,Dendrochirotida,1,,0,0,0
+COI LD,HM196724.1,Psolidium gaini,Dendrochirotida,1,,0,1,1
+COI LD,HM542252.1,Leptosynapta clarki,Apodida,1,,0,0,0
+COI LD,HM542276.1,Molpadia intermedia,Molpadida,1,,0,1,1
+COI LD,HM542326.1,Pentamera pediparva,Dendrochirotida,1,,0,0,0
+COI LD,HM542349.1,Psolus fabricii,Dendrochirotida,1,,0,0,1
+COI LD,HM542350.1,Psolus phantapus,Dendrochirotida,1,,0,0,1
+COI LD,HM542958.1,Pannychia moseleyi,Elasipodida,1,,0,0,0
+COI LD,HM542969.1,Pseudostichopus tuberosus,Persiculida,1,,0,0,1
+COI LD,HM543053.1,Pentamera calcigera,Dendrochirotida,1,,0,0,0
+COI LD,JN207566.1,Holothuria lubrica,Holothuriida,1,,1,1,1
+COI LD,JN207569.1,Holothuria theeli,Holothuriida,1,,0,1,1
+COI LD,JN207571.1,Holothuria portovallartensis,Holothuriida,1,,1,1,1
+COI LD,JN207575.1,Holothuria glaberrima,Holothuriida,1,,0,0,1
+COI LD,JN207587.1,Holothuria parva,Holothuriida,1,,0,0,0
+COI LD,JN207590.1,Holothuria bacilla,Holothuriida,1,,0,0,1
+COI LD,JN207591.1,Holothuria mactanensis,Holothuriida,1,,0,0,1
+COI LD,JN207599.1,Holothuria moebii,Holothuriida,1,,0,0,1
+COI LD,JN207600.1,Holothuria zacae,Holothuriida,1,,1,1,1
+COI LD,JN207602.1,Holothuria tubulosa,Holothuriida,1,,0,1,1
+COI LD,JN207604.1,Holothuria erinacea,Holothuriida,1,,0,0,1
+COI LD,JN207611.1,Holothuria carere,Holothuriida,1,,0,1,1
+COI LD,JN207620.1,Holothuria surinamensis,Holothuriida,1,,0,0,0
+COI LD,JN207621.1,Holothuria imitans,Holothuriida,1,,0,0,1
+COI LD,JN207624.1,Holothuria languens,Holothuriida,1,,0,0,0
+COI LD,JN543444.1,Bohadschia atra,Holothuriida,1,,0,0,1
+COI LD,JN543450.1,Bohadschia cousteaui,Holothuriida,1,,0,0,1
+COI LD,JN543465.1,Bohadschia paradoxa,Holothuriida,1,,0,0,1
+COI LD,JN543503.1,Pearsonothuria graeffei,Holothuriida,1,,0,0,0
+COI LD,JN543506.1,Holothuria excellens,Holothuriida,1,,0,1,1
+COI LD,JX544961.1,Lipotrapeza vestiens,Dendrochirotida,1,,0,0,0
+COI LD,JX683884.1,Bohadschia koellikeri,Holothuriida,1,,0,0,1
+COI LD,KC626165.1,Euapta lappa,Apodida,1,,0,0,0
+COI LD,KF142162.1,Massinium magnum,Dendrochirotida,1,,0,0,0
+COI LD,KF142163.1,Thyone nigra,Dendrochirotida,1,,0,0,0
+COI LD,KF142164.1,Thyone flindersi,Dendrochirotida,1,,0,1,1
+COI LD,KF142165.1,Thyone pedata,Dendrochirotida,1,,0,1,1
+COI LD,KF142168.1,Lipotrapeza eichleri,Dendrochirotida,1,,0,0,0
+COI LD,KF142175.1,Hemithyone semperi,Dendrochirotida,1,,0,0,0
+COI LD,KF142184.1,Phyllophorella kohkutiensis,Dendrochirotida,1,,0,0,1
+COI LD,KF142188.1,Phyllophorus brocki,Dendrochirotida,1,,0,0,0
+COI LD,KJ801945.1,Holothuria notabilis,Holothuriida,1,,0,1,1
+COI LD,KM048347.1,Parastichopus regalis,Synallactida,1,,0,0,0
+COI LD,KP165445.1,Cladodactyla crocea,Dendrochirotida,1,,0,1,1
+COI LD,KP165450.1,Cladodactyla sicinski,Dendrochirotida,1,,0,1,1
+COI LD,KP165452.1,Crucella susannae,Dendrochirotida,1,,0,1,1
+COI LD,KP165455.1,Heterocucumis denticulata,Dendrochirotida,1,,0,1,1
+COI LD,KP165463.1,Pentactella katrinae,Dendrochirotida,1,,0,0,0
+COI LD,KP165467.1,Pentactella leachmani,Dendrochirotida,1,,0,0,0
+COI LD,KP165478.1,Staurocucumis krzysztofi,Dendrochirotida,1,,0,1,1
+COI LD,KP165482.1,Psolicucumis nocturna,Dendrochirotida,1,,0,0,0
+COI LD,KP780306.1,Aslia forbesi,Dendrochirotida,1,,0,0,0
+COI LD,KP780308.1,Phyllophorus cebuensis,Dendrochirotida,1,,0,0,0
+COI LD,KR527263.1,Leptopentacta imbricata,Dendrochirotida,1,,0,0,0
+COI LD,KU317732.1,Holothuria mexicana,Holothuriida,1,,0,1,1
+COI LD,KX384729.1,Oestergrenia digitata,Apodida,1,,0,1,1
+COI LD,KX844570.1,Plesiocolochirus challengeri,Dendrochirotida,1,,0,0,0
+COI LD,KX844588.1,Plesiocolochirus ignavus,Dendrochirotida,1,,0,0,0
+COI LD,KX844590.1,Plesiocolochirus tessellarus,Dendrochirotida,1,,0,0,0
+COI LD,KX844602.1,Plesiocolochirus minaeus,Dendrochirotida,1,,0,0,0
+COI LD,KX874335.1,Abyssocucumis abyssorum,Dendrochirotida,1,,0,0,0
+COI LD,KX874339.1,Aslia pygmaea,Dendrochirotida,1,,0,0,1
+COI LD,KX874341.1,Lissothuria nutriens,Dendrochirotida,1,,0,0,0
+COI LD,KX874342.1,Sclerodactyla briareus,Dendrochirotida,1,,0,0,0
+COI LD,KX874343.1,Paracaudina chilensis,Molpadida,1,,0,0,1
+COI LD,KX874344.1,Caudina arenicola,Molpadida,1,,0,0,0
+COI LD,KX874345.1,Actinopyga varians,Holothuriida,1,,0,0,0
+COI LD,KX874346.1,Phyrella mookiei,Dendrochirotida,1,,0,0,0
+COI LD,KX874347.1,Colochirus robustus,Dendrochirotida,1,,0,0,0
+COI LD,KX874348.1,Afrocucumis africana,Dendrochirotida,1,,0,0,0
+COI LD,KX874349.1,Psolidium whittakeri,Dendrochirotida,1,,1,1,1
+COI LD,KX874350.1,Psolidium dorsipes,Dendrochirotida,1,,0,0,0
+COI LD,KX874353.1,Stichopus vastus,Synallactida,1,,0,0,0
+COI LD,KX874362.1,Heteromolpadia tridens,Molpadida,1,,0,1,1
+COI LD,KX874363.1,Oneirophanta setigera,Synallactida,1,,0,0,0
+COI LD,KX874364.1,Deima validum validum,Synallactida,1,,0,0,0
+COI LD,KX874367.1,Crucella scotiae,Dendrochirotida,1,,0,1,1
+COI LD,KX874368.1,Paracucumis turricata,Dendrochirotida,1,,0,0,0
+COI LD,KX874369.1,Pentactella leonina,Dendrochirotida,1,,0,0,0
+COI LD,KX874371.1,Euthyonidiella huwi,Dendrochirotida,1,,0,0,0
+COI LD,KX874374.1,Benthogone abstrusa,Elasipodida,1,,0,0,0
+COI LD,KX874377.1,Gephyrothuria alcocki,Persiculida,1,,0,0,0
+COI LD,KX874378.1,Paroriza prouhoi,Persiculida,1,,0,0,0
+COI LD,KX874381.1,Amperima robusta,Elasipodida,1,,0,0,0
+COI LD,KX874384.1,Peniagone diaphana,Elasipodida,1,,0,0,0
+COI LD,KX874387.1,Pachythyone rubra,Dendrochirotida,1,,0,0,1
+COI LD,KX874390.1,Heterothyone alba,Dendrochirotida,1,,0,0,1
+COI LD,KX874392.1,Psycheotrephes exigua,Elasipodida,1,,0,0,0
+COI LD,KX874393.1,Zygothuria oxysclera,Holothuriida,1,,0,0,0
+COI LD,KX874394.1,Mesothuria oktaknemus,Holothuriida,1,,0,0,0
+COI LD,KX874399.1,Chiridota laevis,Apodida,1,,0,0,0
+COI LD,KX874402.1,Euapta tahitiensis,Apodida,1,,0,0,0
+COI LD,KY321309.1,Holothuria kefersteini,Holothuriida,1,,1,1,1
+COI LD,KY321310.1,Holothuria inornata,Holothuriida,1,,1,1,1
+COI LD,LC203483.1,Taeniogyrus verruculosus,Apodida,1,,0,0,0
+COI LD,LC203485.1,Scoliorhapis sesokoensis,Apodida,1,,0,0,0
+COI LD,LC271193.1,Chiridota rigida,Apodida,1,,0,0,0
+COI LD,LC271194.1,Chiridota impatiens,Apodida,1,,0,0,0
+COI LD,LC334345.1,Notostichopus ellipes,Synallactida,1,,0,1,1
+COI LD,LC334346.1,Notostichopus ludwigi,Synallactida,1,,0,0,1
+COI LD,LC528682.1,Elpidia soyoae,Elasipodida,1,,0,0,0
+COI LD,LC528687.1,Massinium toyoshiomaruae,Dendrochirotida,1,,0,0,0
+COI LD,LC536631.1,Taeniogyrus japonicus,Apodida,1,,0,0,0
+COI LD,LC547978.1,Thyone liaoi,Dendrochirotida,1,,0,0,0
+COI LD,LC655786.1,Taeniogyrus rubrus,Apodida,1,,0,0,0
+COI LD,LC655788.1,Taeniogyrus albulus,Apodida,1,,0,0,0
+COI LD,LC664717.1,Pannychia henrici,Elasipodida,1,,0,0,0
+COI LD,LC664737.1,Pannychia virgulifera,Elasipodida,1,,0,0,0
+COI LD,LC704718.1,Euapta godeffroyi,Apodida,1,,0,0,0
+COI LD,LC750303.1,Pannychia nagasakimaruae,Elasipodida,1,,0,0,0
+COI LD,LC750307.1,Pannychia rinkaimaruae,Elasipodida,1,,0,0,0
+COI LD,LC853286.1,Holothuria inhabilis,Holothuriida,1,,0,1,1
+COI LD,LC853287.1,Holothuria dura,Holothuriida,1,,0,1,1
+COI LD,LR694133.1,Holothuria poli,Holothuriida,1,,1,1,1
+COI LD,MF787795.1,Holothuria lessoni,Holothuriida,1,,0,0,1
+COI LD,MH627222.1,Benthodytes manusensis,Elasipodida,1,,0,0,0
+COI LD,MK050109.1,Acaudina molpadioides,Molpadida,1,,0,0,0
+COI LD,MK477997.1,Holothuria viridiaurantia,Holothuriida,1,,0,0,1
+COI LD,MK562383.1,Sclerothyone multipes,Dendrochirotida,1,,0,0,0
+COI LD,MK617312.1,Psychropotes longicauda,Elasipodida,1,,0,0,0
+COI LD,MK617313.1,Enypniastes eximia,Elasipodida,1,,0,0,0
+COI LD,MK617314.1,Laetmogone violacea,Elasipodida,1,,0,0,0
+COI LD,MK617317.1,Benthodytes gosarsi,Elasipodida,1,,0,0,0
+COI LD,MN163001.1,Holothuria hilla,Holothuriida,1,,0,0,1
+COI LD,MN313652.1,Psychropotes moskalevi,Elasipodida,1,,0,0,0
+COI LD,MN313656.1,Psychropotes raripes,Elasipodida,1,,0,0,0
+COI LD,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,,0,0,0
+COI LD,MN793975.1,Actinopyga echinites,Holothuriida,1,,0,0,1
+COI LD,MW990357.1,Benthodytes jiaolongi,Elasipodida,1,,0,0,0
+COI LD,MZ188901.1,Isostichopus badionotus,Synallactida,1,,0,1,1
+COI LD,MZ305458.1,Phyllophorus proteus,Dendrochirotida,1,,0,0,0
+COI LD,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,,0,0,0
+COI LD,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,,0,1,1
+COI LD,MZ469138.1,Stichopus naso,Synallactida,1,,0,1,1
+COI LD,MZ563467.1,Peniagone coccinea,Elasipodida,1,,0,0,0
+COI LD,MZ563469.1,Peniagone purpurea,Elasipodida,1,,0,0,0
+COI LD,MZ563470.1,Peniagone islandica,Elasipodida,1,,0,0,0
+COI LD,MZ563473.1,Peniagone mus,Elasipodida,1,,0,0,0
+COI LD,MZ570476.1,Benthodytes sibogae,Elasipodida,1,,0,0,0
+COI LD,MZ891643.1,Benthodytes tetrapapillata,Elasipodida,1,,0,0,0
+COI LD,NC_005929.1,Cucumaria miniata,Dendrochirotida,1,,0,0,1
+COI LD,NC_012616.1,Apostichopus japonicus,Synallactida,1,,0,0,0
+COI LD,NC_013432.1,Apostichopus nigripunctatus,Synallactida,1,,0,0,0
+COI LD,NC_013884.1,Holothuria forskali,Holothuriida,1,,0,0,1
+COI LD,NC_014454.1,Stichopus horrens,Synallactida,1,,0,0,1
+COI LD,NC_026727.1,Apostichopus californicus,Synallactida,1,,0,0,1
+COI LD,NC_027086.1,Holothuria scabra,Holothuriida,1,,0,1,1
+COI LD,NC_029699.1,Apostichopus parvimensis,Synallactida,1,,0,0,1
+COI LD,NC_040968.1,Benthodytes marianensis,Elasipodida,1,,0,0,0
+COI LD,NC_045853.1,Holothuria pervicax,Holothuriida,1,,0,0,1
+COI LD,NC_046508.1,Holothuria spinifera,Holothuriida,1,,0,0,0
+COI LD,NC_046849.1,Holothuria leucospilota,Holothuriida,1,,0,1,1
+COI LD,NC_051928.1,Holothuria edulis,Holothuriida,1,,0,1,1
+COI LD,NC_051929.1,Colochirus quadrangularis,Dendrochirotida,1,,0,0,0
+COI LD,NC_051967.1,Pseudocolochirus violaceus,Dendrochirotida,1,,0,1,1
+COI LD,NC_052743.1,Stichopus monotuberculatus,Synallactida,1,,0,0,1
+COI LD,NC_054245.1,Cercodemas anceps,Dendrochirotida,1,,0,0,1
+COI LD,NC_056131.1,Stichopus chloronotus,Synallactida,1,,0,0,1
+COI LD,NC_057223.1,Actinopyga lecanora,Holothuriida,1,,0,0,1
+COI LD,NC_057437.1,Phyllophorella liuwutiensis,Dendrochirotida,1,,0,0,0
+COI LD,NC_058250.1,Chiridota hydrothermica,Apodida,1,,0,0,0
+COI LD,NC_058589.1,Thyonella gemmata,Dendrochirotida,1,,0,0,0
+COI LD,NC_059759.1,Thelenota ananas,Synallactida,1,,0,1,1
+COI LD,NC_061402.1,Bohadschia argus,Holothuriida,1,,0,0,1
+COI LD,NC_062943.1,Stichopus ocellatus,Synallactida,1,,0,0,0
+COI LD,NC_065088.1,Cucumaria frondosa,Dendrochirotida,1,,0,0,0
+COI LD,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,,0,0,0
+COI LD,ON018239.1,Protankyra verrilli,Apodida,1,,0,0,0
+COI LD,OP158704.1,Holothuria mammata,Holothuriida,1,,0,1,1
+COI LD,OP897950.1,Actinopyga obesa,Holothuriida,1,,0,0,0
+COI LD,OP897975.1,Bohadschia subrubra,Holothuriida,1,,0,0,1
+COI LD,OP898083.1,Holothuria lineata,Holothuriida,1,,0,0,0
+COI LD,OP898095.1,Holothuria rigida,Holothuriida,1,,0,0,1
+COI LD,OP898101.1,Holothuria turriscelsa,Holothuriida,1,,0,0,1
+COI LD,OP898102.1,Labidodemas pertinax,Holothuriida,1,,0,0,0
+COI LD,OP898111.1,Massinium arthroprocessum,Dendrochirotida,1,,0,0,1
+COI LD,OP898112.1,Massinium maculosum,Dendrochirotida,1,,0,0,0
+COI LD,OP898237.1,Pseudocnella sykion,Dendrochirotida,1,,0,0,1
+COI LD,OP898241.1,Stolus buccalis,Dendrochirotida,1,,0,1,1
+COI LD,OP898248.1,Trachasina crucifera,Dendrochirotida,1,,0,1,1
+COI LD,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,,0,0,0
+COI LD,OQ731944.1,Bohadschia ocellata,Holothuriida,1,,0,1,1
+COI LD,OR082744.1,Molpadia granulata,Molpadida,1,,0,1,1
+COI LD,OR082753.1,Molpadia amorpha,Molpadida,1,,0,1,1
+COI LD,OR082756.1,Benthodytes sanguinolenta,Elasipodida,1,,0,0,0
+COI LD,OR145351.1,Synapta maculata,Apodida,1,,0,0,0
+COI LD,OR413733.1,Oneirophanta brunneannulata,Synallactida,1,,0,0,1
+COI LD,OR413737.1,Oneirophanta idsseica,Synallactida,1,,0,0,1
+COI LD,OR413738.1,Oneirophanta lucerna,Synallactida,1,,0,1,1
+COI LD,OR640978.1,Stichopus pseudohorrens,Synallactida,1,,0,1,1
+COI LD,OR883549.1,Benthodytes incerta,Elasipodida,1,,0,0,0
+COI LD,PP735436.1,Labidodemas semperianum,Holothuriida,1,,0,0,0
+COI LD,PP735437.1,Opheodesoma grisea,Apodida,1,,0,0,0
+COI LD,PP778423.1,Psychropotes depressa,Elasipodida,1,,0,0,0
+COI LD,PP778425.1,Benthogone rosea,Elasipodida,1,,0,0,1
+COI LD,PP778431.1,Mesothuria cathedralis,Holothuriida,1,,0,0,0
+COI LD,PP778435.1,Mesothuria gargantua,Holothuriida,1,,0,0,0
+COI LD,PP778437.1,Zygothuria thomsoni,Holothuriida,1,,0,0,0
+COI LD,PP778457.1,Scotothuria herringi,Synallactida,1,,0,0,0
+COI LD,PP778465.1,Oneirophanta mutabilis mutabilis,Synallactida,1,,0,0,0
+COI LD,PP778468.1,Orphnurgus glaber,Synallactida,1,,0,0,1
+COI LD,PP778474.1,Orphnurgus insignis,Synallactida,1,,0,0,1
+COI LD,PP778477.1,Psychroplanes convexa,Elasipodida,1,,0,0,0
+COI LD,PP778493.1,Mesothuria murrayi,Holothuriida,1,,0,0,0
+COI LD,PP817260.1,Laetmogone multiradiolus,Elasipodida,1,,0,0,0
+COI LD,PP853087.1,Protankyra bidentata,Apodida,1,,0,0,0
+COI LD,PQ010491.1,Scotoplanes clarki,Elasipodida,1,,0,0,0
+COI LD,PQ010492.1,Protelpidia murrayi,Elasipodida,1,,0,0,0
+COI LD,PQ281806.1,Actinopyga bannwarthi,Holothuriida,1,,0,0,0
+COI LD,PQ299070.1,Pelagothuria natatrix,Elasipodida,1,,0,0,1
+COI LD,PQ468000.1,Holothuria grisea,Holothuriida,1,,0,1,1
+COI LD,PQ739907.1,Paraleptopentacta elongata,Dendrochirotida,1,,0,0,0
+COI LD,PQ878524.1,Parastichopus tremulus,Synallactida,1,,0,0,1
+COI LD,PV841907.1,Psolus eximius,Dendrochirotida,1,,0,1,1
+COI LD,PV946926.1,Isostichopus fuscus,Synallactida,1,,1,1,1
+COI LD,PV998923.1,Holothuria atra,Holothuriida,1,,1,1,1
+COI LD,PX442646.1,Holothuria impatiens,Holothuriida,1,,0,0,0
+COI LD,PX699956.1,Synaptula reciprocans,Apodida,1,,0,0,0
+COI LD,PX795765.1,Holothuria cinerascens,Holothuriida,1,,0,1,1
+COI LD,PZ510019.1,Thelenota anax,Synallactida,1,,0,1,1
+COI LD,PZ522129.1,Holothuria whitmaei,Holothuriida,1,,0,0,1
+COI LD,U31901.1,Pseudocnus curatus,Dendrochirotida,1,,0,0,1
+COI LD,U32209.1,Cucumaria vegae,Dendrochirotida,1,,0,1,1
+COI LD,U32210.1,Cucumaria pallida,Dendrochirotida,1,,0,1,1
+COI LD,U32211.1,Cucumaria piperata,Dendrochirotida,1,,0,0,1
+COI LD,U32212.1,Cucumaria pseudocurata,Dendrochirotida,1,,0,1,1
+COI LD,U32213.1,Pseudocnus lubricus,Dendrochirotida,1,,0,0,0
+COI LD,U32217.1,Pseudocnus californicus,Dendrochirotida,1,,0,1,1
+COI LD,U32218.1,Eupentacta quinquesemita,Dendrochirotida,1,,0,0,0
+COI LD,U32219.1,Pentamera lissoplaca,Dendrochirotida,1,,0,0,0
+COI LD,U32220.1,Psolus chitonoides,Dendrochirotida,1,,0,0,0
+COI LD,U32221.1,Pseudostichopus mollis,Persiculida,1,,0,0,0
+hol.11,AB525437.1,Apostichopus japonicus,Synallactida,1,1,1,1,1
+hol.11,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,1,1,1
+hol.11,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,1,1,1
+hol.11,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,1,1,1
+hol.11,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,1,1,1
+hol.11,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,1,1,1
+hol.11,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,1,1,1
+hol.11,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,1,1,1
+hol.11,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,1,1,1
+hol.11,EU220794.1,Actinopyga obesa,Holothuriida,1,1,1,1,1
+hol.11,EU220796.1,Holothuria excellens,Holothuriida,1,1,0,1,1
+hol.11,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,1,1,1
+hol.11,EU220800.1,Holothuria grisea,Holothuriida,1,1,1,1,1
+hol.11,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,1,1,1
+hol.11,EU220802.1,Holothuria mexicana,Holothuriida,1,1,1,1,1
+hol.11,EU220803.1,Holothuria floridana,Holothuriida,1,1,1,1,1
+hol.11,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,1,1,1
+hol.11,EU220812.1,Holothuria signata,Holothuriida,1,1,1,1,1
+hol.11,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,1,1,1
+hol.11,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,1,1,1
+hol.11,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,1,1,1
+hol.11,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,0,1,1
+hol.11,EU822441.1,Holothuria nobilis,Holothuriida,1,1,1,1,1
+hol.11,EU822447.1,Actinopyga spinea,Holothuriida,1,1,1,1,1
+hol.11,EU822450.1,Stichopus hermanni,Synallactida,1,1,1,1,1
+hol.11,EU822452.1,Thelenota rubralineata,Synallactida,1,1,1,1,1
+hol.11,EU822453.1,Astichopus multifidus,Synallactida,1,1,1,1,1
+hol.11,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,1,1,1
+hol.11,EU856667.1,Australostichopus mollis,Synallactida,1,1,1,1,1
+hol.11,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,0,1,1
+hol.11,FJ223866.1,Holothuria coluber,Holothuriida,1,1,0,1,1
+hol.11,FN562582.1,Holothuria forskali,Holothuriida,1,1,1,1,1
+hol.11,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,1,1,1
+hol.11,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,0,1,1
+hol.11,HQ000092.1,Stichopus horrens,Synallactida,1,1,1,1,1
+hol.11,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,1,1,1
+hol.11,JN207497.1,Holothuria lubrica,Holothuriida,1,1,1,1,1
+hol.11,JN207498.1,Holothuria inornata,Holothuriida,1,1,1,1,1
+hol.11,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,1,1,1
+hol.11,JN207508.1,Holothuria erinacea,Holothuriida,1,1,1,1,1
+hol.11,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,1,1,1
+hol.11,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,1,1,1
+hol.11,JN207514.1,Holothuria moebii,Holothuriida,1,1,1,1,1
+hol.11,JN207516.1,Holothuria zacae,Holothuriida,1,1,1,1,1
+hol.11,JN207520.1,Holothuria theeli,Holothuriida,1,1,1,1,1
+hol.11,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,1,1,1
+hol.11,JN207529.1,Holothuria languens,Holothuriida,1,1,1,1,1
+hol.11,JN207530.1,Holothuria imitans,Holothuriida,1,1,1,1,1
+hol.11,JN207535.1,Holothuria arenicola,Holothuriida,1,1,0,1,1
+hol.11,JN207548.1,Holothuria carere,Holothuriida,1,1,1,1,1
+hol.11,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,1,1,1
+hol.11,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,1,1,1
+hol.11,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,1,1,1
+hol.11,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,1,1,1
+hol.11,JN543398.1,Bohadschia atra,Holothuriida,1,1,1,1,1
+hol.11,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,1,1,1
+hol.11,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,1,1,1
+hol.11,JN543430.1,Holothuria difficilis,Holothuriida,1,1,0,1,1
+hol.11,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,1,1,1
+hol.11,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,1,1,1
+hol.11,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,1,1,1
+hol.11,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,1,1,1
+hol.11,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,1,1,1
+hol.11,KC905166.1,Holothuria parva,Holothuriida,1,1,1,1,1
+hol.11,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,0,1,1
+hol.11,KF479394.1,Holothuria bacilla,Holothuriida,1,1,1,1,1
+hol.11,KF479396.1,Holothuria notabilis,Holothuriida,1,1,1,1,1
+hol.11,KM048323.1,Parastichopus regalis,Synallactida,0,0,0,0,0
+hol.11,KP257577.1,Holothuria scabra,Holothuriida,1,1,1,1,1
+hol.11,KP398509.1,Apostichopus californicus,Synallactida,1,1,1,1,1
+hol.11,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,1,1,1
+hol.11,KX856725.1,Peniagone diaphana,Elasipodida,1,1,1,1,1
+hol.11,KX856728.1,Amperima robusta,Elasipodida,1,1,0,1,1
+hol.11,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,1,1
+hol.11,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,1,1,1
+hol.11,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,1,1,1
+hol.11,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,1,1,1
+hol.11,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,1,1,1
+hol.11,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,1,1,1
+hol.11,KX856737.1,Paroriza prouhoi,Persiculida,1,1,0,1,1
+hol.11,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,0,1,1
+hol.11,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,1,1,1
+hol.11,KX856741.1,Caudina arenicola,Molpadida,1,1,1,1,1
+hol.11,KX856742.1,Paracaudina chilensis,Molpadida,1,1,1,1,1
+hol.11,KX856743.1,Acaudina molpadioides,Molpadida,1,1,1,1,1
+hol.11,KX856744.1,Deima validum,Synallactida,1,1,1,1,1
+hol.11,KX856745.1,Oneirophanta setigera,Synallactida,1,1,1,1,1
+hol.11,KX856746.1,Orphnurgus glaber,Synallactida,1,1,1,1,1
+hol.11,KX856754.1,Stichopus vastus,Synallactida,1,1,1,1,1
+hol.11,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,1,1
+hol.11,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,1,1
+hol.11,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,1,1,1
+hol.11,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,1,1
+hol.11,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,1,1,1
+hol.11,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,0,1,1
+hol.11,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,0,1,1
+hol.11,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,1,1,1
+hol.11,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,1,1
+hol.11,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,0,1,1
+hol.11,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,1,1,1
+hol.11,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,0,1,1
+hol.11,KX856778.1,Massinium magnum,Dendrochirotida,1,1,0,1,1
+hol.11,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,1,1,1
+hol.11,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,1,1,1
+hol.11,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,0,1,1
+hol.11,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,1,1,1
+hol.11,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,1,1,1
+hol.11,LC176883.1,Holothuria sanctori,Holothuriida,1,1,0,1,1
+hol.11,LC333903.1,Notostichopus ellipes,Synallactida,1,1,1,1,1
+hol.11,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,1,1,1
+hol.11,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,1,1
+hol.11,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,1
+hol.11,LC853288.1,Holothuria impatiens,Holothuriida,1,1,1,1,1
+hol.11,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,1,1,1
+hol.11,LC853290.1,Holothuria dura,Holothuriida,1,1,1,1,1
+hol.11,LR694133.1,Holothuria poli,Holothuriida,1,1,1,1,1
+hol.11,MF139544.1,Holothuria lessoni,Holothuriida,1,1,1,1,1
+hol.11,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,1,1
+hol.11,MK328500.1,Holothuria pervicax,Holothuriida,1,1,1,1,1
+hol.11,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,1,1,1
+hol.11,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,0,0
+hol.11,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,1,1
+hol.11,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,1,1
+hol.11,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,1,1
+hol.11,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,1,1,1
+hol.11,MN163001.1,Holothuria hilla,Holothuriida,1,1,1,1,1
+hol.11,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,1,1,1
+hol.11,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,1,1,1
+hol.11,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,1,1,1
+hol.11,MN793975.1,Actinopyga echinites,Holothuriida,1,1,1,1,1
+hol.11,MN816440.1,Holothuria spinifera,Holothuriida,1,1,1,1,1
+hol.11,MT084774.1,Holothuria edulis,Holothuriida,1,1,1,1,1
+hol.11,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,0,1,1
+hol.11,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,0,1,1
+hol.11,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,0,1,1
+hol.11,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,1,1,1
+hol.11,MW218897.1,Stichopus chloronotus,Synallactida,1,1,1,1,1
+hol.11,MW357261.1,Chiridota hydrothermica,Apodida,1,1,0,1,1
+hol.11,MW548268.1,Thelenota ananas,Synallactida,1,1,1,1,1
+hol.11,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,1,1,1
+hol.11,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,1,1,1
+hol.11,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,1,1,1
+hol.11,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,0,1,1
+hol.11,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,1,1,1
+hol.11,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,1,1,1
+hol.11,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,1,1,1
+hol.11,MZ469138.1,Stichopus naso,Synallactida,1,1,1,1,1
+hol.11,MZ563445.1,Elpidia kurilensis,Elasipodida,0,0,0,0,0
+hol.11,MZ563446.1,Peniagone coccinea,Elasipodida,0,0,0,0,0
+hol.11,MZ563447.1,Peniagone mus,Elasipodida,0,0,0,0,0
+hol.11,MZ563448.1,Peniagone purpurea,Elasipodida,0,0,0,0,0
+hol.11,MZ563451.1,Peniagone azorica,Elasipodida,0,0,0,0,0
+hol.11,MZ563452.1,Scotoplanes hanseni,Elasipodida,0,0,0,0,0
+hol.11,MZ563456.1,Peniagone islandica,Elasipodida,0,0,0,0,0
+hol.11,NC_061402.1,Bohadschia argus,Holothuriida,1,1,1,1,1
+hol.11,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,1,1,1
+hol.11,ON018239.1,Protankyra verrilli,Apodida,1,1,0,0,1
+hol.11,OP895172.1,Holothuria mammata,Holothuriida,1,1,1,1,1
+hol.11,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,1,1
+hol.11,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,0,1,1
+hol.11,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,1,1
+hol.11,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,1,1,1
+hol.11,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,0
+hol.11,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,1,1
+hol.11,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,1,1
+hol.11,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,1,1,1
+hol.11,PV804723.1,Parastichopus tremulus,Synallactida,1,1,1,1,1
+hol.11,PV842034.1,Psolus eximius,Dendrochirotida,1,1,1,1,1
+hol.11,PV946926.1,Isostichopus fuscus,Synallactida,1,1,1,1,1
+hol.11,PV998923.1,Holothuria atra,Holothuriida,1,1,1,1,1
+hol.11,PZ510019.1,Thelenota anax,Synallactida,1,1,1,1,1
+hol.11,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,1,1,1
+hol.11,U15596.1,Chiridota laevis,Apodida,1,1,0,1,1
+hol.11,U15597.1,Psolus fabricii,Dendrochirotida,1,1,0,0,0
+Holo3,AB525437.1,Apostichopus japonicus,Synallactida,1,1,1,1,1
+Holo3,AB525762.1,Parastichopus nigripunctatus,Synallactida,1,1,1,1,1
+Holo3,AY182376.1,Cucumaria miniata,Dendrochirotida,1,1,1,1,1
+Holo3,AY338415.1,Isostichopus macroparentheses,Synallactida,1,1,1,1,1
+Holo3,AY338417.1,Bohadschia marmorata,Holothuriida,1,1,1,1,1
+Holo3,AY338420.1,Labidodemas semperianum,Holothuriida,1,1,1,1,1
+Holo3,AY574872.1,Bohadschia vitiensis,Holothuriida,1,1,1,1,1
+Holo3,DQ777098.1,Molpadiodemas villosus,Persiculida,1,1,1,1,1
+Holo3,EU191979.1,Holothuria dakarensis,Holothuriida,1,1,1,1,1
+Holo3,EU220794.1,Actinopyga obesa,Holothuriida,1,1,1,1,1
+Holo3,EU220796.1,Holothuria excellens,Holothuriida,1,1,1,1,1
+Holo3,EU220797.1,Holothuria austrinabassa,Holothuriida,1,1,1,1,1
+Holo3,EU220800.1,Holothuria grisea,Holothuriida,1,1,1,1,1
+Holo3,EU220801.1,Holothuria kefersteini,Holothuriida,1,1,1,1,1
+Holo3,EU220802.1,Holothuria mexicana,Holothuriida,1,1,1,1,1
+Holo3,EU220803.1,Holothuria floridana,Holothuriida,1,1,1,1,1
+Holo3,EU220805.1,Holothuria nigralutea,Holothuriida,1,1,1,1,1
+Holo3,EU220812.1,Holothuria signata,Holothuriida,1,1,1,1,1
+Holo3,EU822430.1,Actinopyga caerulea,Holothuriida,1,1,1,1,1
+Holo3,EU822432.1,Actinopyga palauensis,Holothuriida,1,1,1,1,1
+Holo3,EU822438.1,Athyonidium chilensis,Dendrochirotida,1,1,1,1,1
+Holo3,EU822440.1,Pearsonothuria graeffei,Holothuriida,1,1,1,1,1
+Holo3,EU822441.1,Holothuria nobilis,Holothuriida,1,1,1,1,1
+Holo3,EU822447.1,Actinopyga spinea,Holothuriida,1,1,1,1,1
+Holo3,EU822450.1,Stichopus hermanni,Synallactida,1,1,1,1,1
+Holo3,EU822452.1,Thelenota rubralineata,Synallactida,1,1,1,1,1
+Holo3,EU822453.1,Astichopus multifidus,Synallactida,1,1,1,1,1
+Holo3,EU822466.1,Actinopyga miliaris,Holothuriida,1,1,1,1,1
+Holo3,EU856667.1,Australostichopus mollis,Synallactida,1,1,1,1,1
+Holo3,FJ223861.1,Holothuria pardalis,Holothuriida,1,1,1,1,1
+Holo3,FJ223866.1,Holothuria coluber,Holothuriida,1,1,1,1,1
+Holo3,FN562582.1,Holothuria forskali,Holothuriida,1,1,1,1,1
+Holo3,GU797647.1,Holothuria arguinensis,Holothuriida,1,1,1,1,1
+Holo3,HM543159.1,Psolus phantapus,Dendrochirotida,1,1,1,1,1
+Holo3,HQ000092.1,Stichopus horrens,Synallactida,1,1,1,1,1
+Holo3,JN207496.1,Actinopyga agassizii,Holothuriida,1,1,1,1,1
+Holo3,JN207497.1,Holothuria lubrica,Holothuriida,1,1,1,1,1
+Holo3,JN207498.1,Holothuria inornata,Holothuriida,1,1,1,1,1
+Holo3,JN207501.1,Holothuria surinamensis,Holothuriida,1,1,1,1,1
+Holo3,JN207508.1,Holothuria erinacea,Holothuriida,1,1,1,1,1
+Holo3,JN207510.1,Holothuria mactanensis,Holothuriida,1,1,1,1,1
+Holo3,JN207513.1,Holothuria portovallartensis,Holothuriida,1,1,1,1,1
+Holo3,JN207514.1,Holothuria moebii,Holothuriida,1,1,1,1,1
+Holo3,JN207516.1,Holothuria zacae,Holothuriida,1,1,1,1,1
+Holo3,JN207520.1,Holothuria theeli,Holothuriida,1,1,1,1,1
+Holo3,JN207524.1,Holothuria glaberrima,Holothuriida,1,1,1,1,1
+Holo3,JN207529.1,Holothuria languens,Holothuriida,1,1,1,1,1
+Holo3,JN207530.1,Holothuria imitans,Holothuriida,1,1,1,1,1
+Holo3,JN207535.1,Holothuria arenicola,Holothuriida,1,1,1,1,1
+Holo3,JN207548.1,Holothuria carere,Holothuriida,1,1,1,1,1
+Holo3,JN207552.1,Holothuria cinerascens,Holothuriida,1,1,1,1,1
+Holo3,JN207555.1,Holothuria tubulosa,Holothuriida,1,1,1,1,1
+Holo3,JN207557.1,Holothuria lentiginosa,Holothuriida,1,1,1,1,1
+Holo3,JN207559.1,Holothuria pluricuriosa,Holothuriida,1,1,1,1,1
+Holo3,JN543398.1,Bohadschia atra,Holothuriida,1,1,1,1,1
+Holo3,JN543401.1,Bohadschia cousteaui,Holothuriida,1,1,1,1,1
+Holo3,JN543409.1,Bohadschia paradoxa,Holothuriida,1,1,1,1,1
+Holo3,JN543430.1,Holothuria difficilis,Holothuriida,1,1,1,1,1
+Holo3,JX133920.1,Staurocucumis liouvillei,Dendrochirotida,1,1,1,1,1
+Holo3,JX133921.1,Cucumaria georgiana,Dendrochirotida,1,1,1,1,1
+Holo3,JX133922.1,Echinopsolus charcoti,Dendrochirotida,1,1,1,1,1
+Holo3,JX133923.1,Heterocucumis steineni,Dendrochirotida,1,1,1,1,1
+Holo3,JX133924.1,Cucamba psolidiformis,Dendrochirotida,1,1,1,1,1
+Holo3,KC905166.1,Holothuria parva,Holothuriida,1,1,1,1,1
+Holo3,KF479392.1,Holothuria flavomaculata,Holothuriida,1,1,1,1,1
+Holo3,KF479394.1,Holothuria bacilla,Holothuriida,1,1,1,1,1
+Holo3,KF479396.1,Holothuria notabilis,Holothuriida,1,1,1,1,1
+Holo3,KM048323.1,Parastichopus regalis,Synallactida,1,0,1,1,1
+Holo3,KP257577.1,Holothuria scabra,Holothuriida,1,1,1,1,1
+Holo3,KP398509.1,Apostichopus californicus,Synallactida,1,1,1,1,1
+Holo3,KU168761.1,Apostichopus parvimensis,Synallactida,1,1,1,1,1
+Holo3,KX856725.1,Peniagone diaphana,Elasipodida,1,1,1,1,1
+Holo3,KX856728.1,Amperima robusta,Elasipodida,1,1,0,1,1
+Holo3,KX856729.1,Rhipidothuria racovitzai,Elasipodida,1,1,0,1,1
+Holo3,KX856731.1,Pannychia moseleyi,Elasipodida,1,1,1,1,1
+Holo3,KX856733.1,Benthogone abstrusa,Elasipodida,1,1,1,1,1
+Holo3,KX856734.1,Mesothuria oktaknemus,Holothuriida,1,1,1,1,1
+Holo3,KX856735.1,Zygothuria oxysclera,Holothuriida,1,1,1,1,1
+Holo3,KX856736.1,Molpadiodemas involutus,Persiculida,1,1,1,1,1
+Holo3,KX856737.1,Paroriza prouhoi,Persiculida,1,1,1,1,1
+Holo3,KX856738.1,Gephyrothuria alcocki,Persiculida,1,1,1,1,1
+Holo3,KX856740.1,Heteromolpadia tridens,Molpadida,1,1,1,1,1
+Holo3,KX856741.1,Caudina arenicola,Molpadida,1,1,1,1,1
+Holo3,KX856742.1,Paracaudina chilensis,Molpadida,1,1,1,1,1
+Holo3,KX856743.1,Acaudina molpadioides,Molpadida,1,1,1,1,1
+Holo3,KX856744.1,Deima validum,Synallactida,1,1,1,1,1
+Holo3,KX856745.1,Oneirophanta setigera,Synallactida,1,1,1,1,1
+Holo3,KX856746.1,Orphnurgus glaber,Synallactida,1,1,1,1,1
+Holo3,KX856754.1,Stichopus vastus,Synallactida,1,1,1,1,1
+Holo3,KX856760.1,Crucella scotiae,Dendrochirotida,1,1,0,1,1
+Holo3,KX856762.1,Paracucumis turricata,Dendrochirotida,1,1,0,1,1
+Holo3,KX856765.1,Heterothyone alba,Dendrochirotida,1,1,0,1,1
+Holo3,KX856766.1,Psolidium dorsipes,Dendrochirotida,1,1,0,1,1
+Holo3,KX856767.1,Abyssocucumis abyssorum,Dendrochirotida,1,1,1,1,1
+Holo3,KX856768.1,Pentactella leonina,Dendrochirotida,1,1,1,1,1
+Holo3,KX856770.1,Pachythyone rubra,Dendrochirotida,1,1,1,1,1
+Holo3,KX856771.1,Sclerodactyla briareus,Dendrochirotida,1,1,1,1,1
+Holo3,KX856773.1,Pentamera calcigera,Dendrochirotida,1,1,0,1,1
+Holo3,KX856774.1,Aslia pygmaea,Dendrochirotida,1,1,1,1,1
+Holo3,KX856775.1,Lissothuria nutriens,Dendrochirotida,1,1,1,1,1
+Holo3,KX856777.1,Phyrella mookiei,Dendrochirotida,1,1,1,1,1
+Holo3,KX856778.1,Massinium magnum,Dendrochirotida,1,1,1,1,1
+Holo3,KX856779.1,Echinocucumis hispida,Dendrochirotida,1,1,0,1,1
+Holo3,KX856780.1,Afrocucumis africana,Dendrochirotida,1,1,1,1,1
+Holo3,KX856781.1,Colochirus robustus,Dendrochirotida,1,1,1,1,1
+Holo3,KX856785.1,Bohadschia koellikeri,Holothuriida,1,1,1,1,1
+Holo3,KX856787.1,Actinopyga mauritiana,Holothuriida,1,1,1,1,1
+Holo3,LC176883.1,Holothuria sanctori,Holothuriida,1,1,1,1,1
+Holo3,LC333903.1,Notostichopus ellipes,Synallactida,1,1,1,1,1
+Holo3,LC333904.1,Notostichopus ludwigi,Synallactida,1,1,1,1,1
+Holo3,LC577887.1,Sclerodactyla multipes,Dendrochirotida,1,1,0,1,1
+Holo3,LC704718.1,Euapta godeffroyi,Apodida,1,1,0,0,1
+Holo3,LC853288.1,Holothuria impatiens,Holothuriida,1,1,1,1,1
+Holo3,LC853289.1,Holothuria inhabilis,Holothuriida,1,1,1,1,1
+Holo3,LC853290.1,Holothuria dura,Holothuriida,1,1,1,1,1
+Holo3,LR694133.1,Holothuria poli,Holothuriida,1,1,1,1,1
+Holo3,MF139544.1,Holothuria lessoni,Holothuriida,1,1,1,1,1
+Holo3,MH208310.1,Benthodytes marianensis,Elasipodida,1,1,0,1,1
+Holo3,MK328500.1,Holothuria pervicax,Holothuriida,1,1,1,1,1
+Holo3,MK477991.1,Holothuria viridiaurantia,Holothuriida,1,1,1,1,1
+Holo3,MK617312.1,Psychropotes longicauda,Elasipodida,1,1,0,1,1
+Holo3,MK617313.1,Enypniastes eximia,Elasipodida,1,1,0,1,1
+Holo3,MK617314.1,Laetmogone violacea,Elasipodida,1,1,0,1,1
+Holo3,MK617317.1,Benthodytes gosarsi,Elasipodida,1,1,0,1,1
+Holo3,MK940237.1,Holothuria leucospilota,Holothuriida,1,1,1,1,1
+Holo3,MN163001.1,Holothuria hilla,Holothuriida,1,1,1,1,1
+Holo3,MN198190.1,Phyllophorella liuwutiensis,Dendrochirotida,1,1,1,1,1
+Holo3,MN276189.1,Stichopus monotuberculatus,Synallactida,1,1,1,1,1
+Holo3,MN542416.1,Holothuria fuscocinerea,Holothuriida,1,1,1,1,1
+Holo3,MN793975.1,Actinopyga echinites,Holothuriida,1,1,1,1,1
+Holo3,MN816440.1,Holothuria spinifera,Holothuriida,1,1,1,1,1
+Holo3,MT084774.1,Holothuria edulis,Holothuriida,1,1,1,1,1
+Holo3,MT108721.1,Colochirus quadrangularis,Dendrochirotida,1,1,1,1,1
+Holo3,MT587564.1,Pseudocolochirus violaceus,Dendrochirotida,1,1,1,1,1
+Holo3,MW044622.1,Cercodemas anceps,Dendrochirotida,1,1,1,1,1
+Holo3,MW218894.1,Actinopyga lecanora,Holothuriida,1,1,1,1,1
+Holo3,MW218897.1,Stichopus chloronotus,Synallactida,1,1,1,1,1
+Holo3,MW357261.1,Chiridota hydrothermica,Apodida,1,1,1,1,1
+Holo3,MW548268.1,Thelenota ananas,Synallactida,1,1,1,1,1
+Holo3,MZ188901.1,Isostichopus badionotus,Synallactida,1,1,1,1,1
+Holo3,MZ292734.1,Stichopus ocellatus,Synallactida,1,1,1,1,1
+Holo3,MZ305458.1,Neocucumis proteus,Dendrochirotida,1,1,1,1,1
+Holo3,MZ305459.1,Phyrella fragilis,Dendrochirotida,1,1,1,1,1
+Holo3,MZ305460.1,Holothuria fuscogilva,Holothuriida,1,1,1,1,1
+Holo3,MZ321055.1,Cucumaria frondosa,Dendrochirotida,1,1,1,1,1
+Holo3,MZ463652.1,Thyonella gemmata,Dendrochirotida,1,1,1,1,1
+Holo3,MZ469138.1,Stichopus naso,Synallactida,1,1,1,1,1
+Holo3,MZ563445.1,Elpidia kurilensis,Elasipodida,1,0,0,1,1
+Holo3,MZ563446.1,Peniagone coccinea,Elasipodida,1,0,1,1,1
+Holo3,MZ563447.1,Peniagone mus,Elasipodida,1,0,1,1,1
+Holo3,MZ563448.1,Peniagone purpurea,Elasipodida,1,0,1,1,1
+Holo3,MZ563451.1,Peniagone azorica,Elasipodida,1,0,1,1,1
+Holo3,MZ563452.1,Scotoplanes hanseni,Elasipodida,1,0,0,1,1
+Holo3,MZ563456.1,Peniagone islandica,Elasipodida,1,0,1,1,1
+Holo3,NC_061402.1,Bohadschia argus,Holothuriida,1,1,1,1,1
+Holo3,NC_082941.1,Ocnus glacialis,Dendrochirotida,1,1,1,1,1
+Holo3,ON018239.1,Protankyra verrilli,Apodida,1,1,0,1,1
+Holo3,OP895172.1,Holothuria mammata,Holothuriida,1,1,1,1,1
+Holo3,OQ564504.1,Psychropotes verrucicaudatus,Elasipodida,1,1,0,1,1
+Holo3,OQ731944.1,Bohadschia ocellata,Holothuriida,1,1,1,1,1
+Holo3,PP835353.1,Laetmogone wyvillethomsoni,Elasipodida,1,1,0,1,1
+Holo3,PP835372.1,Mesothuria carnosa,Holothuriida,1,1,1,1,1
+Holo3,PP853087.1,Protankyra bidentata,Apodida,1,1,0,0,1
+Holo3,PQ010491.1,Scotoplanes clarki,Elasipodida,1,1,0,1,1
+Holo3,PQ010492.1,Protelpidia murrayi,Elasipodida,1,1,0,1,1
+Holo3,PQ299060.1,Pelagothuria natatrix,Elasipodida,1,1,1,1,1
+Holo3,PV804723.1,Parastichopus tremulus,Synallactida,1,1,1,1,1
+Holo3,PV842034.1,Psolus eximius,Dendrochirotida,1,1,1,1,1
+Holo3,PV946926.1,Isostichopus fuscus,Synallactida,1,1,1,1,1
+Holo3,PV998923.1,Holothuria atra,Holothuriida,1,1,1,1,1
+Holo3,PZ510019.1,Thelenota anax,Synallactida,1,1,1,1,1
+Holo3,PZ522129.1,Holothuria whitmaei,Holothuriida,1,1,1,1,1
+Holo3,U15596.1,Chiridota laevis,Apodida,1,1,0,1,1
+Holo3,U15597.1,Psolus fabricii,Dendrochirotida,1,1,1,1,1
