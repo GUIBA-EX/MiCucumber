@@ -22,15 +22,15 @@
 
 ## 1 引言
 
-亲缘关系较近的海参往往外形相似，同一物种内的体色和体形也会变化。线粒体条形码有助于厘清刺参科物种的分类身份，区分具有重要经济价值的海参（Byrne et al. 2010, Uthicke et al. 2010, Wen et al. 2011）。短条形码还可用于鉴定加工制品中的海参（Xing et al. 2021）。
+糙海参（*Holothuria scabra*）会潜入泥沙，潜水调查时很容易漏掉。E et al.（2023）在中国涠洲岛周边海域利用环境 DNA（eDNA）调查糙海参的分布，并评估幼参增殖放流的效果。把调查对象从一个物种扩展到整个海参群落，难点也随之改变。调查者往往事先并不知道当地有哪些海参，却需要从同一份水样中辨认出多个物种。
 
-研究者已利用环境 DNA（eDNA）在近岸水域监测 *Holothuria scabra*（E et al. 2023）。在多类群调查中，海参的检出既受引物影响，也取决于参考数据库。东爪哇三个沿海样点检出的棘皮动物均以海胆为主（Nugroho et al. 2026）。Helgoland Roads 调查所用的参考库则缺少海参序列（Ohnesorge et al. 2023）。面向整个海参纲的调查需要考虑七个目之间的序列变异（Miller et al. 2017）。
+Martino et al.（2025）在威尼斯潟湖开展 eDNA 调查，检出了当地已知 15 种棘皮动物中的 8 种。未检出的 7 种中有 3 种是海参，当时 GenBank 中还没有这 3 种海参的 16S 参考序列。即使有了参考材料，近缘海参的鉴定有时仍然很困难（Uthicke et al. 2010, Lizano et al. 2024）。
 
-类群特异性引物已应用于鱼类和珊瑚虫类的 eDNA 调查（Miya et al. 2015, McCartin et al. 2024）。德国和瑞士的水生昆虫调查使用了同一对引物 fwhF2/EPTDr2n（Leese et al. 2021, Brantschen et al. 2022）。
+哪些物种会出现在 eDNA 调查名录上，也取决于引物的选择（Chen et al. 2025）。海水中混有多种生物的 DNA，针对鱼类、珊瑚或鲸类开发的引物有助于从中检出各自的目标类群（Miya et al. 2015, McCartin et al. 2024, Ushio et al. 2025）。已有研究比较了棘皮动物的条形码，提出了几个适用于海参的候选区段（Licuanan and Matias 2022）。在同一区段内，引物设计还需兼顾七个目之间的序列差异（Miller et al. 2017）。如果将引物移至更保守的位置，条形码所包含的变异位点也可能随之改变（Ficetola et al. 2010）。
 
-改变引物结合位置可能同时影响物种覆盖范围和条形码包含的变异位点（Ficetola et al. 2010, Doorenspleet et al. 2025）。我们针对线粒体 16S 和 12S 设计了 MiCucumber 引物（表 1、表 2），先在固定的 16S 短片段上比较目标和非目标匹配，再考察一个更长、部分重叠的区间能否提高覆盖率或物种分辨率。
+我们据此开发了 MiCucumber 线粒体 16S 和 12S 引物组（表 1、2）。我们利用 174 种海参的参考序列，比较了界定同一段 16S 短条形码的三组引物，考察在条形码不变的情况下，选择不同引物会在多大程度上改变物种覆盖范围。我们还评估了引物与其他动物序列的匹配情况，并比较了一段较长、与短条形码部分重叠的序列能否区分更多物种。
 
-我们邀请世界各地的研究团队在不同海洋生境中测试 MiCucumber 并分享结果。通过跨地区比较，我们可以找出反复漏检的海参类群，据此持续优化引物。
+我们邀请世界各地的研究者结合当地海参区系测试 MiCucumber，并根据各地的检验结果持续改进这套引物。
 
 **表 1.** 按基因和长度分组列出的 MiCucumber 引物对。产物长度包含两端引物，以 *Apostichopus japonicus* 线粒体基因组 AB525437.1 为参考。
 
@@ -157,29 +157,29 @@ S、SD 和 SD5 分别产生 379、427 和 490 种不同的条形码（表 S6）�
 
 ## 4 讨论
 
-### 4.1 全球协作测试与持续优化 MiCucumber
+### 4.1 SD5 多匹配了哪些物种？
 
-我们邀请各大洋的实验室在同一批样品中优先分别测试 S、SD 和 SD5。每条引物最多 1 个错配时，S 和 SD 匹配的物种总数接近，但仅 4 种重合。SD5 覆盖 SD 的全部匹配物种，也覆盖了 S 匹配物种中除 2 种以外的所有物种。平行比较三组引物，有助于判断这种差异是否在不同地区都存在。建议三组统一采用 KOD One PCR Master Mix（TOYOBO），Kogayu et al.（2023）曾将其用于 MiFish 引物。
+S 和 SD 这两对短片段引物匹配的物种数相近，物种名单却相差很大。每条引物最多允许 1 个错配时，S 匹配 26 种，SD 匹配 24 种，两者仅有 4 种重合。由于两对引物界定的是同一段条形码，仅结合位点的差异就足以解释这个结果。SD5 匹配的 84 种海参中，有 40 种是 S 和 SD 均未匹配到的（Data S1）。与 SD 相比，SD5 新增的物种主要来自 Holothuriida 和 Dendrochirotida。
 
-当地分类学家可以协助构建物种组成已知的模拟群落。我们鼓励各团队分享完整物种清单，分别报告每组引物检出和漏检的物种。对于海水样品，报告采样地点、生境、参考数据库和非目标序列读数占比，有助于其他团队理解地区间的差异。
+长片段的价值取决于调查地区的海参组成。每条引物最多允许 2 个错配时，在 SD5 基础上，LD 额外匹配了 8 种，其中 7 种属于 Elasipodida。该目 22 种海参中，匹配物种数由 14 种增加到 21 种。对于天皇海山链这样的海域，这一差异可能尤其重要，因为 Elasipodida 是当地采获物种最丰富的目之一（Kremenetskaia et al. 2026）。参考数据中的 5 种无足目海参则均未与这两组引物匹配。
 
-多项独立研究中反复漏检的类群，可为 MiCucumber 的后续修订指明方向。建议各实验室用新样品平行比较每一版引物和上一版，公开结果时注明所测版本。这样，各地团队就能持续评估物种检出率的变化，以及非目标扩增是否随之增加。
+在相同的错配阈值下，比较共同参考集时，两对已发表的引物比 SD5 匹配了更多海参，但也分别匹配了数百种其他棘皮动物。即使是 SD5，在计分时忽略每条引物 5′ 端的第一个碱基，也会增加 258 个非目标标签，而海参仅增加 2 种。水生无脊椎动物的实地调查表明，水样中目标类群的序列读数占比可能低于数据库检索所提示的比例（Chen et al. 2025）。
 
-### 4.2 目标覆盖与非目标匹配
+### 4.2 从一段序列到一个种名
 
-最多 1 个错配时，LD 新增的物种主要属于 Holothuriida，最多 2 个错配时则主要属于 Elasipodida。后一阈值下，加入 LD 使 Elasipodida 的覆盖从 22 种中的 14 种升至 21 种，同时增加 45 个非目标标签。在共同面板上，两对文献引物各自覆盖的物种都多于图 2 中任一 MiCucumber 方案，也都匹配了数百个其他棘皮动物标签（表 S4）。分类覆盖范围的差异会影响海洋无脊椎动物调查所检出的群落组成（Chen et al. 2025, Murray et al. 2026）。
+在鱼类中，较长的条形码有助于区分近缘物种（Doorenspleet et al. 2025）。比较相同的 455 条海参序列记录时，LD 比 SD5 多区分出 40 种条形码，但共享条形码的仍是同样的 7 对物种。两个区段的起止位置都不同，因此不能将新增的变异完全归因于长度。
 
-SD5 的筛查结果对 5′ 端计分方式尤其敏感。每条引物少计一个碱基，非目标匹配增加 258 个标签，目标匹配仅增加 2 种。引物长度也影响比较，因为相同数量的错配在较短引物中所占比例更高。
+水族馆研究展示了这种歧义如何影响水样中的物种鉴定。Ushio et al.（2025）在开发 μCeta 时发现，4 组候选引物都能扩增鲸类组织 DNA。但在水族馆水样中，因条形码的种间差异过小，其中 3 组各自至少有 1 种未能正确鉴定。SD5 的 490 种不同条形码中，只有 10 种对应多个种名，却涉及近八分之一的海参物种。
 
-### 4.3 条形码共享与分类学家的作用
+其中一种条形码出现在 55 条 *Isostichopus badionotus* 记录和 1 条标为 *Stichopus horrens* 的记录（MN128376.1）中。两篇文献对后一条记录使用了不同的种名（Yang et al. 2019, Drake et al. 2021）。重新检查凭证标本有助于厘清这两个属的海参是否确实共享这一条形码（S4 节）。
 
-在共同匹配的 455 条记录中，LD 多区分出 40 种序列变体，但仍无法区分相同的 7 对物种。两个区间的两端位置均不同，比较结果同时反映了长度和位置的影响。鱼类研究也表明，测序区间和参考序列的分组方式都会影响物种分辨率的估计（Doorenspleet et al. 2025, Ruiz et al. 2026）。
+SD5 参考库中有 65 个物种各自仅有 1 条记录。海洋腹足类的 Gastro16 研究表明，博物馆藏品有助于填补这类空缺（Torres et al. 2026）。与分类学家合作，将不同地点的参考序列与凭证标本、照片和骨片装片关联起来，也便于日后复核鉴定结果（Watts et al. 2026）。
 
-共享条形码只占 SD5 不同序列类型的 2%，却涉及近八分之一的物种。一种条形码同时出现在 55 条 *Isostichopus badionotus* 记录和 1 条 *Stichopus horrens* 记录（MN128376.1）中。后者在文献中曾以两个种名出现（Yang et al. 2019, Drake et al. 2021）。重新检查凭证标本有助于厘清这两个属是否确实共享该条形码（S4 节）。
+### 4.3 在不同海域测试 MiCucumber
 
-与海参分类学家和博物馆馆藏管理人员合作，是扩充区域参考库的关键（Uthicke et al. 2010, Watts et al. 2026）。应优先补充库中缺失的物种及仅有一条 SD5 记录的 65 个物种。采集多个地点的标本有助于记录种内变异。
+本次评估中的多数物种也参与了 SD5 的筛选。要独立检验 SD5 在当地海参群落中能否保持这一优势，我们建议优先在相同样品上平行测试 S、SD 和 SD5。参考 Kogayu et al.（2023）使用 MiFish 的研究，我们建议在比较时采用 KOD One PCR Master Mix（TOYOBO）。
 
-分类学家可结合野外照片和采集地点，检查外部形态和骨片特征（Mongiardino Koch et al. 2023）。每份凭证标本的记录应包含馆藏编号、鉴定人、原始与修订种名，以及带版本号的 16S 和 12S 登录号。加拿大无脊椎动物和澳大利亚鱼类参考库展示了此类合作可达到的规模（deWaard et al. 2019, Appleyard et al. 2025）。
+水生昆虫引物 fwhF2/EPTDr2n 在瑞士 92 条河流中的评估，为跨地区比较提供了先例（Leese et al. 2021, Brantschen et al. 2022）。我们邀请各大洋的研究团队共同报告每组引物在组成已知的模拟群落中检出和漏检的物种。海水样品中非目标序列的读数占比，也有助于理解不同站点之间的差异。对于各地反复出现的漏检，可用新样品比较 MiCucumber 的前后版本，检验在一个海域取得的改进能否惠及其他海域。
 
 ## 5 结论
 
@@ -187,7 +187,7 @@ SD5 的筛查结果对 5′ 端计分方式尤其敏感。每条引物少计一�
 
 ## 数据可用性
 
-Data S1 提供引物目录、各登录号的结果、脚本及数据校验信息。记录将登录号版本与分类名称及筛选决定关联（Takahashi et al. 2025）。原始数据见 [MiCucumber 仓库](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52)和 [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701)。
+Data S1 提供引物目录、各登录号的结果和分析脚本。记录将登录号版本与分类名称及筛选决定关联（Takahashi et al. 2025）。原始数据见 [MiCucumber 仓库](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52)和 [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701)。
 
 ## 声明
 
@@ -197,15 +197,9 @@ Data S1 提供引物目录、各登录号的结果、脚本及数据校验信息
 
 ## 参考文献
 
-Appleyard, S. A., R. D. Ward, J. J. Pogonoski, et al. 2025. “Australia’s Marine Fishes DNA Barcode Reference Library for Integrated Taxonomy, Metabarcoding & eDNA Research.” *Scientific Data* 12: 21. <https://doi.org/10.1038/s41597-025-04375-4>
-
 Brantschen, J., L. Pellissier, J.-C. Walser, and F. Altermatt. 2022. “Evaluation of Primer Pairs for eDNA-Based Assessment of Ephemeroptera, Plecoptera, and Trichoptera Across a Biogeographically Diverse Region.” *Environmental DNA* 4: 1356–1368. <https://doi.org/10.1002/edn3.342>
 
-Byrne, M., F. Rowe, and S. Uthicke. 2010. *Molecular Phylogenetics and Evolution* 56: 1068–1081. <https://doi.org/10.1016/j.ympev.2010.04.013>
-
 Chen, X., Z. Yan, S. Li, and M. Yao. 2025. “Advancing Aquatic Biodiversity Assessments of Invertebrates Using eDNA Metabarcoding: A Systematic Evaluation of Primers for Marine and Freshwater Communities.” *Methods in Ecology and Evolution* 16: 2408–2430. <https://doi.org/10.1111/2041-210X.70152>
-
-deWaard, J. R., S. Ratnasingham, E. V. Zakharov, et al. 2019. “A Reference Library for Canadian Invertebrates with 1.5 Million Barcodes, Voucher Specimens, and DNA Samples.” *Scientific Data* 6: 308. <https://doi.org/10.1038/s41597-019-0320-2>
 
 Doorenspleet, K., L. Jansen, S. Oosterbroek, et al. 2025. “The Long and the Short of It: Nanopore-Based eDNA Metabarcoding of Marine Vertebrates Works; Sensitivity and Species-Level Assignment Depend on Amplicon Lengths.” *Molecular Ecology Resources* 25: e14079. <https://doi.org/10.1111/1755-0998.14079>
 
@@ -219,13 +213,19 @@ Katoh, K., and D. M. Standley. 2013. “MAFFT Multiple Sequence Alignment Softwa
 
 Kogayu, A., T. Yatsuyanagi, T. Kanbe, S. Inoue, and H. Araki. 2023. “Ecological Effects of Invasive Fishes in Northern Japanese Holding Ponds Based on eDNA Metabarcoding.” *Japanese Journal of Conservation Ecology* 28: 333–345. <https://doi.org/10.18960/2216>
 
+Kremenetskaia, A., Z. I. Dudnik, and A. V. Gebruk. 2026. “Holothuroidea of the Emperor Seamount Chain: Taxonomy, Morphology and Molecular Data.” *Zoological Studies* 65: 15. <https://doi.org/10.6620/ZS.2026.65-15>
+
 Leese, F., M. Sander, D. Buchner, V. Elbrecht, P. Haase, and V. M. A. Zizka. 2021. “Improved Freshwater Macroinvertebrate Detection from Environmental DNA Through Minimized Nontarget Amplification.” *Environmental DNA* 3: 261–276. <https://doi.org/10.1002/edn3.177>
 
 Leray, M., N. Knowlton, and R. J. Machida. 2022. “MIDORI2: A Collection of Quality Controlled, Preformatted, and Regularly Updated Reference Databases for Taxonomic Assignment of Eukaryotic Mitochondrial Sequences.” *Environmental DNA* 4: 894–907. <https://doi.org/10.1002/edn3.303>
 
 Licuanan, A. M., and A. M. A. Matias. 2022. *Philippine Journal of Science* 151: 955–968. <https://doi.org/10.56899/151.03.14>
 
+Lizano, A. M. D., K. M. Kim, M. A. Juinio-Meñez, and R. Ravago-Gotanco. 2024. “Pseudocryptic Diversity and Species Boundaries in the Sea Cucumber *Stichopus* cf. *horrens* (Echinodermata: Stichopodidae) Revealed by Mitochondrial and Microsatellite Markers.” *Scientific Reports* 14: 4886. <https://doi.org/10.1038/s41598-024-54987-w>
+
 Martin, M. 2011. “Cutadapt Removes Adapter Sequences from High-Throughput Sequencing Reads.” *EMBnet.journal* 17: 10–12. <https://doi.org/10.14806/ej.17.1.200>
+
+Martino, F., G. Cananzi, I. Gregori, et al. 2025. “Linking Water to the Bottom: eDNA Study of Benthic Invertebrates and Invasive Species in the Venice Lagoon.” *Environmental DNA* 7: e70093. <https://doi.org/10.1002/edn3.70093>
 
 McCartin, L., E. Saso, S. A. Vohsen, et al. 2024. “Nuclear eDNA Metabarcoding Primers for Anthozoan Coral Biodiversity Assessment.” *PeerJ* 12: e18607. <https://doi.org/10.7717/peerj.18607>
 
@@ -233,27 +233,17 @@ Miller, A. K., A. M. Kerr, G. Paulay, et al. 2017. “Molecular Phylogeny of Ext
 
 Miya, M., Y. Sato, T. Fukunaga, et al. 2015. “MiFish, a Set of Universal PCR Primers for Metabarcoding Environmental DNA From Fishes: Detection of More Than 230 Subtropical Marine Species.” *Royal Society Open Science* 2: 150088. <https://doi.org/10.1098/rsos.150088>
 
-Mongiardino Koch, N., E. Tilic, A. K. Miller, J. Stiller, and G. W. Rouse. 2023. “Confusion Will Be My Epitaph: Genome-Scale Discordance Stifles Phylogenetic Resolution of Holothuroidea.” *Proceedings of the Royal Society B: Biological Sciences* 290: 20230988. <https://doi.org/10.1098/rspb.2023.0988>
-
-Murray, A., A. Dischereit, and C. Havermans. 2026. “On the Effectiveness of Two Universal Metabarcoding Primer Pairs in Amplifying Arctic Gelatinous Zooplankton DNA From Tissue and Environmental Samples.” *Frontiers in Marine Science* 13: 1875281. <https://doi.org/10.3389/fmars.2026.1875281>
-
-Nugroho, E. D., R. Ainiyah, R. Ardiansyah, D. A. Rahayu, A. M. Sururi, and A. Setyastuti. 2026. “eDNA Metabarcoding Revealing Echinoderms Diversity in East Java, Indonesia.” *Regional Studies in Marine Science* 100: 105170. <https://doi.org/10.1016/j.rsma.2026.105170>
-
-Ohnesorge, A., U. John, S. Taudien, S. Neuhaus, L. Kuczynski, and S. Laakmann. 2023. “Capturing Drifting Species and Molecules—Lessons Learned from Integrated Approaches to Assess Marine Metazoan Diversity in Highly Dynamic Waters.” *Environmental DNA* 5: 1541–1556. <https://doi.org/10.1002/edn3.478>
-
-Ruiz, E., T. Lamy, D. Mouillot, and J.-D. Durand. 2026. *Molecular Ecology Resources* 26: e70069. <https://doi.org/10.1111/1755-0998.70069>
-
 Takahashi, M., T. G. Frøslev, J. Paupério, et al. 2025. “A Metadata Checklist and Data Formatting Guidelines to Make eDNA FAIR (Findable, Accessible, Interoperable, and Reusable).” *Environmental DNA* 7: e70100. <https://doi.org/10.1002/edn3.70100>
 
+Torres, A. F., J. Moles, N. Puillandre, et al. 2026. “Gastro16: A Novel eDNA Metabarcoding Marker for Detecting Gastropod Diversity in Marine Environments.” *Molecular Ecology Resources* 26: e70233. <https://doi.org/10.1111/1755-0998.70233>
+
 Untergasser, A., I. Cutcutache, T. Koressaar, et al. 2012. “Primer3—New Capabilities and Interfaces.” *Nucleic Acids Research* 40: e115. <https://doi.org/10.1093/nar/gks596>
+
+Ushio, M., S. Ozawa, S.-I. Oka, et al. 2025. “μCeta: A Set of Cetacean-Specific Primers for Environmental DNA Metabarcoding With Minimal Amplification of Non-Target Vertebrates.” *Environmental DNA* 7: e70193. <https://doi.org/10.1002/edn3.70193>
 
 Uthicke, S., M. Byrne, and C. Conand. 2010. “Genetic Barcoding of Commercial Bêche-de-mer Species (Echinodermata: Holothuroidea).” *Molecular Ecology Resources* 10: 634–646. <https://doi.org/10.1111/j.1755-0998.2009.02826.x>
 
 Watts, A. W., Z. Gold, N. V. Patin, et al. 2026. “Guidance and Best Practices for Species Identification Using eDNA Metabarcoding – When Do You Call a Cod a Cod?” *Metabarcoding and Metagenomics* 10: e174450. <https://doi.org/10.3897/mbmg.10.174450>
-
-Wen, J., C. Hu, L. Zhang, and S. Fan. 2011. “Genetic Identification of Global Commercial Sea Cucumber Species on the Basis of Mitochondrial DNA Sequences.” *Food Control* 22: 72–77. <https://doi.org/10.1016/j.foodcont.2010.06.010>
-
-Xing, R. R., R. R. Hu, N. Wang, J. K. Zhang, Y. Q. Ge, and Y. Chen. 2021. “Authentication of Sea Cucumber Products Using NGS-Based DNA Mini-Barcoding.” *Food Control* 129: 108199. <https://doi.org/10.1016/j.foodcont.2021.108199>
 
 Yang, Q., Q. Lin, J. Wu, et al. 2019. “The Complete Mitochondrial Genome Sequence of *Stichopus variegatus* (Echinodermata: Holothuroidea) and Phylogenetic Studies of Echinodermata.” *Mitochondrial DNA Part B* 4: 3244–3245. <https://doi.org/10.1080/23802359.2019.1669502>
 

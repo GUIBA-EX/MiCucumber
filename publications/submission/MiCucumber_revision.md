@@ -16,15 +16,15 @@ We developed MiCucumber, a set of 17 mitochondrial 16S and 12S primer pairs for 
 
 ## 1 Introduction
 
-Closely related sea cucumbers can look alike, and both colour and body shape vary within species. Mitochondrial barcodes have helped resolve species identities in Stichopodidae and distinguish commercially important species (Byrne et al. 2010, Uthicke et al. 2010, Wen et al. 2011). Even short barcodes can identify sea cucumbers in processed products (Xing et al. 2021).
+The sandfish *Holothuria scabra* burrows into sediment and can easily escape a diver’s notice. Around Weizhou Island, China, E et al. (2023) used environmental DNA (eDNA) to map its distribution and assess the effects of releasing juveniles. To extend this approach to whole assemblages, we need to recognise many species in the same sample, often without knowing in advance which ones live there.
 
-Environmental DNA (eDNA) surveys have tracked the sandfish *Holothuria scabra* in coastal waters (E et al. 2023). Detecting sea cucumbers in broader surveys depends on both the primers and the reference library. In East Java, sea urchins dominated the echinoderms detected at all three coastal sites surveyed (Nugroho et al. 2026). At Helgoland Roads, the reference library lacked sea cucumber sequences altogether (Ohnesorge et al. 2023). A survey targeting Holothuroidea must account for sequence variation across seven orders (Miller et al. 2017).
+In an eDNA survey of the Venice Lagoon, Martino et al. (2025) detected eight of the 15 echinoderm species known to occur there. Three of the seven missing species were sea cucumbers for which GenBank held no 16S reference sequence at the time. Even where reference material is available, closely related sea cucumbers can be difficult to distinguish (Uthicke et al. 2010, Lizano et al. 2024).
 
-Taxon-specific primers have enabled eDNA surveys of fishes and anthozoans (Miya et al. 2015, McCartin et al. 2024). Aquatic insect surveys in Germany and Switzerland used the same primer pair, fwhF2/EPTDr2n (Leese et al. 2021, Brantschen et al. 2022).
+Primer choice also shapes the species list (Chen et al. 2025). Taxon-specific primers help recover DNA from fishes, corals or cetaceans amid DNA from other organisms (Miya et al. 2015, McCartin et al. 2024, Ushio et al. 2025). Previous comparisons of echinoderm barcodes identified several candidate regions for sea cucumbers (Licuanan and Matias 2022). Within each region, primers must accommodate sequence variation across seven orders (Miller et al. 2017). Moving the primers to more conserved sites can also change which variable sites lie within the barcode (Ficetola et al. 2010).
 
-Moving primer sites can change both taxonomic coverage and the variable sites within a barcode (Ficetola et al. 2010, Doorenspleet et al. 2025). We designed MiCucumber primers for mitochondrial 16S and 12S (Tables 1 and 2). We compared target and non-target matches at a fixed short 16S interval, then asked whether a longer, overlapping region improved coverage or species resolution.
+Here we introduce MiCucumber, a set of mitochondrial 16S and 12S primers (Tables 1 and 2). We compared three primer sets flanking the same short 16S barcode in reference sequences from 174 species. This comparison allowed us to ask how much coverage could change without altering the barcode itself. We also assessed matches to other animals and the ability of a longer, overlapping region to distinguish species.
 
-We invite researchers worldwide to test MiCucumber across marine habitats and share their findings. By comparing results across regions, we can identify sea cucumber lineages that the primers consistently miss and use that evidence to refine MiCucumber.
+We invite researchers worldwide to test MiCucumber against their local faunas and use the results to guide further revisions.
 
 **Table 1.** MiCucumber primer pairs by gene and size class. Product lengths include both primers and refer to the mitochondrial genome of *Apostichopus japonicus* (AB525437.1).
 
@@ -151,29 +151,29 @@ All five primer sets in Fig. 2 matched a common set of 455 accessions from 75 sp
 
 ## 4 Discussion
 
-### 4.1 International collaboration to test and refine MiCucumber
+### 4.1 Which species does SD5 add?
 
-We invite laboratories across ocean basins to begin by testing S, SD and SD5 in separate reactions on the same samples. At the one-mismatch limit, S and SD matched similar numbers of species but had only four in common. SD5 covered every species matched by SD and all but two matched by S. Testing all three sets would reveal whether these differences persist across regions. We suggest KOD One PCR Master Mix (TOYOBO) for all three sets, as used with MiFish primers by Kogayu et al. (2023).
+The two short primer pairs, S and SD, gave similar species counts but quite different species lists. With up to one mismatch per primer, S matched 26 species and SD matched 24, with only four in common. Both flank the same barcode, so variation at the binding sites alone accounts for this difference. Of the 84 species matched by SD5, 40 were absent from both lists (Data S1). Most of the gain over SD came from Holothuriida and Dendrochirotida.
 
-Local taxonomists can help assemble mock communities of known composition. We encourage teams to share the full species list and report which species each primer set detects or misses. For seawater samples, sharing the sampling locality, habitat, reference library and proportion of non-target reads would help other teams interpret differences among regions.
+For some assemblages, the longer region may be especially useful. At the two-mismatch limit, seven of the eight species that LD added to SD5 belonged to Elasipodida. This brought coverage of the order from 14 to 21 of 22 species. On the Emperor Seamount Chain, for example, Elasipodida was one of the two most diverse orders collected (Kremenetskaia et al. 2026). Neither set matched any of the five Apodida in our panel.
 
-Repeated gaps in coverage across independent studies would guide successive revisions of MiCucumber. We propose that participating laboratories compare each revision with its predecessor on new samples and publish the results alongside the primer versions tested. This would allow teams to track gains in species recovery and any increase in non-target amplification across regions.
+At the same threshold, both published primer pairs covered more sea cucumbers than SD5 on the common panel, but each also matched hundreds of other echinoderms. Even for SD5, ignoring the first base at each primer’s 5′ end added 258 non-target labels and just two sea cucumbers. In surveys of aquatic invertebrates, target sequences can account for a smaller fraction of reads than database searches suggest (Chen et al. 2025).
 
-### 4.2 Target coverage and non-target matches
+### 4.2 From a sequence to a species name
 
-LD added mainly Holothuriida at the one-mismatch limit and mainly Elasipodida at the two-mismatch limit. At the latter threshold, adding LD extended coverage of Elasipodida from 14 to 21 of 22 species and added 45 non-target labels. The two published pairs each covered more species on the common panel than any single MiCucumber set in Fig. 2. Both also matched hundreds of other echinoderm labels (Table S4). Such differences in taxonomic breadth shape the assemblages recovered in marine invertebrate surveys (Chen et al. 2025, Murray et al. 2026).
+Longer barcodes can help distinguish closely related fishes (Doorenspleet et al. 2025). Among the same 455 sea cucumber accessions, LD yielded 40 more distinct barcodes than SD5, yet the same seven species pairs still shared barcodes. Because the two regions differ at both ends, we cannot attribute the additional variation to length alone.
 
-The SD5 screen was particularly sensitive to scoring at the 5′ end. Omitting one base per primer added 258 non-target labels and just two sea cucumber species. Primer length also matters because a fixed mismatch allowance represents a larger fraction of a shorter primer.
+Aquarium studies show how such ambiguity affects species identification in water samples. In developing μCeta, Ushio et al. (2025) found that all four candidate primer sets amplified cetacean DNA from tissue. In aquarium water, three of the four failed to identify at least one species correctly because the barcode varied too little among species. For SD5, just ten of 490 distinct barcodes occurred under multiple names, but those ten involved nearly one in eight sea cucumber species.
 
-### 4.3 Barcode sharing and the role of taxonomists
+One such barcode occurred in 55 records of *Isostichopus badionotus* and one labelled *Stichopus horrens* (MN128376.1). Two studies used different names for this accession (Yang et al. 2019, Drake et al. 2021). Re-examining the voucher could clarify whether the two genera genuinely share this barcode (Section S4).
 
-Among the 455 shared accessions, LD distinguished 40 additional sequence variants but left the same seven species pairs unresolved. The short and long regions differ at both ends, so the comparison reflects both length and position. In fishes, the region sequenced and the grouping of reference sequences likewise affect estimates of species resolution (Doorenspleet et al. 2025, Ruiz et al. 2026).
+For 65 species, only one SD5 record was available. Museum collections offer a way to expand this library, as Torres et al. (2026) showed for marine gastropods with Gastro16. Working with taxonomists to link sequences from several localities to vouchers, photographs and ossicle preparations would allow future researchers to revisit identifications (Watts et al. 2026).
 
-Shared barcodes accounted for 2% of distinct SD5 sequences but involved nearly one in eight species. One barcode occurred in 55 records of *Isostichopus badionotus* and a single record of *Stichopus horrens* (MN128376.1). This last accession appears under two names in the literature (Yang et al. 2019, Drake et al. 2021). Re-examining its voucher could clarify whether the two genera share this barcode (Section S4).
+### 4.3 Testing MiCucumber across regions
 
-Collaboration with sea cucumber taxonomists and museum curators is central to expanding regional reference libraries (Uthicke et al. 2010, Watts et al. 2026). Priorities include species missing from the library and the 65 species represented by a single SD5 record. Specimens from several localities would help document variation within species.
+Most species in our evaluation also contributed to the selection of SD5. An independent test would ask whether SD5 retains its advantage in local assemblages. We recommend testing S, SD and SD5 in parallel on the same samples. We suggest KOD One PCR Master Mix (TOYOBO) for this comparison, following its use with MiFish (Kogayu et al. 2023).
 
-Taxonomists can examine external morphology and ossicles alongside field photographs and locality data (Mongiardino Koch et al. 2023). Each voucher record should include the catalogue number, identifying taxonomist, original and revised names, and versioned accessions for both 16S and 12S. Canadian invertebrate and Australian fish collections illustrate the scale of reference libraries that such partnerships can build (deWaard et al. 2019, Appleyard et al. 2025).
+The evaluation of the aquatic insect primers fwhF2/EPTDr2n across 92 Swiss rivers offers a precedent for regional comparisons (Leese et al. 2021, Brantschen et al. 2022). We invite colleagues across ocean basins to report which species each set detects or misses in mock communities of known composition. In seawater, the proportion of non-target reads would help us interpret differences among sites. Where gaps recur, comparing successive versions of MiCucumber on new samples would show whether gains in one region extend to others.
 
 ## 5 Conclusions
 
@@ -181,7 +181,7 @@ SD5 more than tripled the coverage of SD at the one-mismatch limit while preserv
 
 ## Data availability
 
-Data S1 includes the primer catalogue, results for each accession, scripts and checksums. Each record links the accession version to a taxonomic name and the selection decision (Takahashi et al. 2025). Source data are available from the [MiCucumber repository](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52) and [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701).
+Data S1 includes the primer catalogue, results for each accession and analysis scripts. Each record links the accession version to a taxonomic name and the selection decision (Takahashi et al. 2025). Source data are available from the [MiCucumber repository](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52) and [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701).
 
 ## Declarations
 
@@ -193,15 +193,9 @@ Data S1 includes the primer catalogue, results for each accession, scripts and c
 
 ## References
 
-Appleyard, S. A., R. D. Ward, J. J. Pogonoski, et al. 2025. “Australia’s Marine Fishes DNA Barcode Reference Library for Integrated Taxonomy, Metabarcoding & eDNA Research.” *Scientific Data* 12: 21. <https://doi.org/10.1038/s41597-025-04375-4>
-
 Brantschen, J., L. Pellissier, J.-C. Walser, and F. Altermatt. 2022. “Evaluation of Primer Pairs for eDNA-Based Assessment of Ephemeroptera, Plecoptera, and Trichoptera Across a Biogeographically Diverse Region.” *Environmental DNA* 4: 1356–1368. <https://doi.org/10.1002/edn3.342>
 
-Byrne, M., F. Rowe, and S. Uthicke. 2010. *Molecular Phylogenetics and Evolution* 56: 1068–1081. <https://doi.org/10.1016/j.ympev.2010.04.013>
-
 Chen, X., Z. Yan, S. Li, and M. Yao. 2025. “Advancing Aquatic Biodiversity Assessments of Invertebrates Using eDNA Metabarcoding: A Systematic Evaluation of Primers for Marine and Freshwater Communities.” *Methods in Ecology and Evolution* 16: 2408–2430. <https://doi.org/10.1111/2041-210X.70152>
-
-deWaard, J. R., S. Ratnasingham, E. V. Zakharov, et al. 2019. “A Reference Library for Canadian Invertebrates with 1.5 Million Barcodes, Voucher Specimens, and DNA Samples.” *Scientific Data* 6: 308. <https://doi.org/10.1038/s41597-019-0320-2>
 
 Doorenspleet, K., L. Jansen, S. Oosterbroek, et al. 2025. “The Long and the Short of It: Nanopore-Based eDNA Metabarcoding of Marine Vertebrates Works; Sensitivity and Species-Level Assignment Depend on Amplicon Lengths.” *Molecular Ecology Resources* 25: e14079. <https://doi.org/10.1111/1755-0998.14079>
 
@@ -215,13 +209,19 @@ Katoh, K., and D. M. Standley. 2013. “MAFFT Multiple Sequence Alignment Softwa
 
 Kogayu, A., T. Yatsuyanagi, T. Kanbe, S. Inoue, and H. Araki. 2023. “Ecological Effects of Invasive Fishes in Northern Japanese Holding Ponds Based on eDNA Metabarcoding.” *Japanese Journal of Conservation Ecology* 28: 333–345. <https://doi.org/10.18960/2216>
 
+Kremenetskaia, A., Z. I. Dudnik, and A. V. Gebruk. 2026. “Holothuroidea of the Emperor Seamount Chain: Taxonomy, Morphology and Molecular Data.” *Zoological Studies* 65: 15. <https://doi.org/10.6620/ZS.2026.65-15>
+
 Leese, F., M. Sander, D. Buchner, V. Elbrecht, P. Haase, and V. M. A. Zizka. 2021. “Improved Freshwater Macroinvertebrate Detection from Environmental DNA Through Minimized Nontarget Amplification.” *Environmental DNA* 3: 261–276. <https://doi.org/10.1002/edn3.177>
 
 Leray, M., N. Knowlton, and R. J. Machida. 2022. “MIDORI2: A Collection of Quality Controlled, Preformatted, and Regularly Updated Reference Databases for Taxonomic Assignment of Eukaryotic Mitochondrial Sequences.” *Environmental DNA* 4: 894–907. <https://doi.org/10.1002/edn3.303>
 
 Licuanan, A. M., and A. M. A. Matias. 2022. *Philippine Journal of Science* 151: 955–968. <https://doi.org/10.56899/151.03.14>
 
+Lizano, A. M. D., K. M. Kim, M. A. Juinio-Meñez, and R. Ravago-Gotanco. 2024. “Pseudocryptic Diversity and Species Boundaries in the Sea Cucumber *Stichopus* cf. *horrens* (Echinodermata: Stichopodidae) Revealed by Mitochondrial and Microsatellite Markers.” *Scientific Reports* 14: 4886. <https://doi.org/10.1038/s41598-024-54987-w>
+
 Martin, M. 2011. “Cutadapt Removes Adapter Sequences from High-Throughput Sequencing Reads.” *EMBnet.journal* 17: 10–12. <https://doi.org/10.14806/ej.17.1.200>
+
+Martino, F., G. Cananzi, I. Gregori, et al. 2025. “Linking Water to the Bottom: eDNA Study of Benthic Invertebrates and Invasive Species in the Venice Lagoon.” *Environmental DNA* 7: e70093. <https://doi.org/10.1002/edn3.70093>
 
 McCartin, L., E. Saso, S. A. Vohsen, et al. 2024. “Nuclear eDNA Metabarcoding Primers for Anthozoan Coral Biodiversity Assessment.” *PeerJ* 12: e18607. <https://doi.org/10.7717/peerj.18607>
 
@@ -229,26 +229,16 @@ Miller, A. K., A. M. Kerr, G. Paulay, et al. 2017. “Molecular Phylogeny of Ext
 
 Miya, M., Y. Sato, T. Fukunaga, et al. 2015. “MiFish, a Set of Universal PCR Primers for Metabarcoding Environmental DNA From Fishes: Detection of More Than 230 Subtropical Marine Species.” *Royal Society Open Science* 2: 150088. <https://doi.org/10.1098/rsos.150088>
 
-Mongiardino Koch, N., E. Tilic, A. K. Miller, J. Stiller, and G. W. Rouse. 2023. “Confusion Will Be My Epitaph: Genome-Scale Discordance Stifles Phylogenetic Resolution of Holothuroidea.” *Proceedings of the Royal Society B: Biological Sciences* 290: 20230988. <https://doi.org/10.1098/rspb.2023.0988>
-
-Murray, A., A. Dischereit, and C. Havermans. 2026. “On the Effectiveness of Two Universal Metabarcoding Primer Pairs in Amplifying Arctic Gelatinous Zooplankton DNA From Tissue and Environmental Samples.” *Frontiers in Marine Science* 13: 1875281. <https://doi.org/10.3389/fmars.2026.1875281>
-
-Nugroho, E. D., R. Ainiyah, R. Ardiansyah, D. A. Rahayu, A. M. Sururi, and A. Setyastuti. 2026. “eDNA Metabarcoding Revealing Echinoderms Diversity in East Java, Indonesia.” *Regional Studies in Marine Science* 100: 105170. <https://doi.org/10.1016/j.rsma.2026.105170>
-
-Ohnesorge, A., U. John, S. Taudien, S. Neuhaus, L. Kuczynski, and S. Laakmann. 2023. “Capturing Drifting Species and Molecules—Lessons Learned from Integrated Approaches to Assess Marine Metazoan Diversity in Highly Dynamic Waters.” *Environmental DNA* 5: 1541–1556. <https://doi.org/10.1002/edn3.478>
-
-Ruiz, E., T. Lamy, D. Mouillot, and J.-D. Durand. 2026. *Molecular Ecology Resources* 26: e70069. <https://doi.org/10.1111/1755-0998.70069>
-
 Takahashi, M., T. G. Frøslev, J. Paupério, et al. 2025. “A Metadata Checklist and Data Formatting Guidelines to Make eDNA FAIR (Findable, Accessible, Interoperable, and Reusable).” *Environmental DNA* 7: e70100. <https://doi.org/10.1002/edn3.70100>
 
+Torres, A. F., J. Moles, N. Puillandre, et al. 2026. “Gastro16: A Novel eDNA Metabarcoding Marker for Detecting Gastropod Diversity in Marine Environments.” *Molecular Ecology Resources* 26: e70233. <https://doi.org/10.1111/1755-0998.70233>
+
 Untergasser, A., I. Cutcutache, T. Koressaar, et al. 2012. “Primer3—New Capabilities and Interfaces.” *Nucleic Acids Research* 40: e115. <https://doi.org/10.1093/nar/gks596>
+
+Ushio, M., S. Ozawa, S.-I. Oka, et al. 2025. “μCeta: A Set of Cetacean-Specific Primers for Environmental DNA Metabarcoding With Minimal Amplification of Non-Target Vertebrates.” *Environmental DNA* 7: e70193. <https://doi.org/10.1002/edn3.70193>
 
 Uthicke, S., M. Byrne, and C. Conand. 2010. “Genetic Barcoding of Commercial Bêche-de-mer Species (Echinodermata: Holothuroidea).” *Molecular Ecology Resources* 10: 634–646. <https://doi.org/10.1111/j.1755-0998.2009.02826.x>
 
 Watts, A. W., Z. Gold, N. V. Patin, et al. 2026. “Guidance and Best Practices for Species Identification Using eDNA Metabarcoding – When Do You Call a Cod a Cod?” *Metabarcoding and Metagenomics* 10: e174450. <https://doi.org/10.3897/mbmg.10.174450>
-
-Wen, J., C. Hu, L. Zhang, and S. Fan. 2011. “Genetic Identification of Global Commercial Sea Cucumber Species on the Basis of Mitochondrial DNA Sequences.” *Food Control* 22: 72–77. <https://doi.org/10.1016/j.foodcont.2010.06.010>
-
-Xing, R. R., R. R. Hu, N. Wang, J. K. Zhang, Y. Q. Ge, and Y. Chen. 2021. “Authentication of Sea Cucumber Products Using NGS-Based DNA Mini-Barcoding.” *Food Control* 129: 108199. <https://doi.org/10.1016/j.foodcont.2021.108199>
 
 Yang, Q., Q. Lin, J. Wu, et al. 2019. “The Complete Mitochondrial Genome Sequence of *Stichopus variegatus* (Echinodermata: Holothuroidea) and Phylogenetic Studies of Echinodermata.” *Mitochondrial DNA Part B* 4: 3244–3245. <https://doi.org/10.1080/23802359.2019.1669502>
