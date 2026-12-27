@@ -1,10 +1,8 @@
 # MiCucumber
 
-## Current working preprint · 27 December 2026
-
 **MiCucumber, a set of mitochondrial PCR primers for metabarcoding environmental DNA from sea cucumbers: in silico coverage of 166 species across six orders**
 
-Fei Xia · The University of Tokyo · [Working preprint citation](submission/MiCucumber.bib)
+Fei Xia · The University of Tokyo · [Citation](submission/MiCucumber.bib)
 
 | Document | PDF | Word | Source |
 |---|---|---|---|
@@ -13,9 +11,7 @@ Fei Xia · The University of Tokyo · [Working preprint citation](submission/MiC
 
 [Data S1](../Data_S1/) · [Primer pairs](../Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [All figures](submission/figures/) · [16S and 12S maps, A3](submission/MiCucumber_positions_A3.pdf) · [Order-level heatmaps](submission/figures/Fig3_by_order.pdf)
 
-This preprint uses a journal-style layout. The article combines a full-width abstract, justified columns and full-width tables. The large maps and heatmaps retain A3 pages. The preprint has not been peer reviewed.
-
-### Rebuilding the working documents
+## Rebuilding the documents
 
 Run the following from `publications/submission/` with Pandoc, Python 3, python-docx, Pillow, pypdf, LibreOffice and Times New Roman installed. The build directories are ignored. Inspect pagination and the positions of the five figures before replacing a checked copy. Page breaks can vary with the installed fonts.
 
@@ -25,11 +21,9 @@ soffice -env:UserInstallation="file://$PWD/profile" --headless --convert-to 'pdf
 python3 build_pdf.py
 ```
 
-The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place of the embedded previews. From the repository root run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to verify the working revision.
+The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place of the embedded previews. From the repository root run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to verify the files.
 
 ## Archived preprint
-
-**Preprint v1.8 · 11 November 2026**
 
 Xia, F. (2026). *MiCucumber: in silico design and evaluation of mitochondrial primers for sea cucumber (Holothuroidea) eDNA metabarcoding*. Computational preprint v1.8. [Tagged PDF](https://github.com/GUIBA-EX/MiCucumber/blob/preprint-v1.8/publications/MiCucumber_preprint.pdf).
 

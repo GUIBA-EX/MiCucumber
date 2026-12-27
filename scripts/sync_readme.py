@@ -8,16 +8,12 @@ SUB = ROOT / "publications/submission"
 def render():
     source = (SUB / "MiCucumber_revision.md").read_text()
     header, article = source.split("## Abstract\n", 1)
-    header = "\n\n".join(
-        block for block in header.split("\n\n")
-        if not block.strip("* ").casefold().startswith("working preprint,")
-    )
     article = article.replace("](figures/", "](publications/submission/figures/")
     article = "\n\n".join(
         block for block in article.split("\n\n")
         if not (block.startswith("**Previous presentation.**") and "P-45" in block)
     )
-    return "**English** · [简体中文](README.zh-CN.md)\n\n" + header + """[PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite this revision](publications/submission/MiCucumber.bib)
+    return "**English** · [简体中文](README.zh-CN.md)\n\n" + header + """[PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite](publications/submission/MiCucumber.bib)
 
 **Primers** · [Pairs and lengths](Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [SD](Data_S1/sequences/SD.fasta) · [SD5](Data_S1/sequences/SD5.fasta)
 

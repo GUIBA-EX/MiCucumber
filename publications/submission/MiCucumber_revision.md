@@ -6,8 +6,6 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 *Correspondence* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-*Working preprint, 27 December 2026. Not peer reviewed.*
-
 ## Abstract
 
 Sea cucumbers that burrow in sediment can escape visual surveys, and closely related species are often difficult to distinguish. We developed MiCucumber, a set of 17 mitochondrial 16S and 12S primer pairs for environmental DNA (eDNA) metabarcoding of sea cucumbers (Holothuroidea). Our in silico comparison of three primer sets flanking the same short 16S barcode included 174 species. With up to one mismatch per primer, the non-degenerate pair S and the degenerate pair SD matched 26 and 24 species, respectively, with only four in common. Adding three primers to SD increased coverage to 84 species, mainly in Holothuriida and Dendrochirotida. The resulting five-primer pool (SD5) matched none of the 118,998 non-target species labels in MIDORI2 at this threshold. With up to two mismatches per primer, SD5 matched 158 sea cucumber species and three non-target labels. A separate search with the longer 16S primer set LD added eight species, seven of them in Elasipodida. Together, SD5 and LD matched 166 of 174 species (95.4%) across six orders and 48 non-target labels. Among 455 accessions compared directly, LD distinguished more sequence variants than SD5, but the same seven species pairs shared barcodes with both sets. We recommend field comparisons of S, SD and SD5 in collaboration with taxonomists who can verify species identifications and expand regional reference libraries.

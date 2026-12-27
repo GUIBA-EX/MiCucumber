@@ -4,14 +4,14 @@
 
 The active preprint, figures and supporting information live in `publications/`. Data S1 is the single source for sequence downloads, analysis inputs and results. [Previous layout and retired files](https://github.com/GUIBA-EX/MiCucumber/tree/02e3190f7fe85433d445d22d1d20807a41b6d479).
 
-## Working revision · 27 December 2026
+## 16S and 12S manuscript
 
 - Integrate the 16S and 12S preprint, editable supporting information, full-size maps and identity matrices. Preserve the archived v1.8 publication.
 - Align the 17 baseline pairs, 42 identifiers and 39 unique sequences with Tables 1 and 2. Retire the superseded working tables and letter from the preprint directory.
 - Add Data S1, panel-specific summaries, barcode sharing checks and a reproducible document build.
 - Invite international comparisons of S, SD and SD5 with taxonomists and collections.
 
-[Previous working revision](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52)
+[Previous revision](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52)
 
 ## Preprint v1.8
 

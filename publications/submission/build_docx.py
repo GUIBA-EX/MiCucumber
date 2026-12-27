@@ -67,7 +67,6 @@ def build(stem,supp):
     elem(ft.add_run()._r,'fldChar',fldCharType='separate')
     ft.add_run('1')
     elem(ft.add_run()._r,'fldChar',fldCharType='end')
-    typ(ft,9.5)
     assert len(imgs)==len(d.inline_shapes)
     for i,sh in enumerate(d.inline_shapes):
         w,h=Image.open(imgs[i]).size
@@ -108,7 +107,7 @@ def build(stem,supp):
             typ(p,10.0,1.07,0,4)
             f.keep_together=True
             f.left_indent=Mm(4);f.first_line_indent=Mm(-4)
-        elif (supp and i<3) or (not supp and i<5):
+        elif (supp and i<3) or (not supp and i<4):
             if supp and i==1:f.right_indent=Mm(15)
             typ(p,11.5 if i==1 else 10,1.,0,4)
             f.keep_together=True
@@ -166,13 +165,9 @@ def build(stem,supp):
     from copy import deepcopy
     from docx.section import Section
     from docx.enum.section import WD_SECTION_START as Start
-    from docx.enum.text import WD_TAB_ALIGNMENT
     def rule(p,side='bottom',size='7'):
         bd=elem(p._p.get_or_add_pPr(),'pBdr')
         elem(bd,side,val='single',sz=size,space='5',color='394B54')
-    ft.alignment=A.LEFT
-    ft.paragraph_format.tab_stops.add_tab_stop(Mm(173),WD_TAB_ALIGNMENT.RIGHT)
-    ft._p.insert(1,ft.add_run('MiCucumber   |   '+('Supporting Information' if supp else 'Working preprint   ·   27 December 2026')+'\t')._r)
     typ(ft,9.0)
     rule(ft,'top','5')
     ps=d.paragraphs
@@ -195,16 +190,16 @@ def build(stem,supp):
                 typ(p,19,1.02,0,8,True)
             continue
         if p._p.xpath('.//w:drawing'):continue
-        if not supp and i in (1,2,3,4):
-            typ(p,{1:12,2:9.5,3:9.5,4:9.5}[i],1.0,0,3)
+        if not supp and i in (1,2,3):
+            typ(p,12 if i==1 else 9.5,1.0,0,3)
             continue
         if not supp and t.startswith('Keywords'):
             p._p.getparent().remove(p._p)
-            ps[5]._p.addprevious(p._p)
+            tags["Abstract"]._p.addprevious(p._p)
             for run in p.runs:run.text=run.text.replace(' · ',' | ')
             typ(p,9.2,1.0,1,5)
             continue
-        if not supp and i==6:
+        if not supp and i==5:
             typ(p,10.55,1.08,0,9)
             rule(p)
         if (supp and i<3) or not t.strip():continue
@@ -219,11 +214,11 @@ def build(stem,supp):
             if label.text.endswith('.'):
                 label.text=label.text[:-1].replace('Fig.','FIGURE').replace('Table','TABLE')+'  | '
             continue
-        if not supp and i>6:
-            if i<14:typ(p,10.35,1.085,0,5)
-            elif i<=17:typ(p,9.6,1.04,4,6)
-            elif i<30:typ(p,11.25,1.2,0,8)
-            elif i<52:typ(p,11.05,1.17,0,7)
+        if not supp and i>5:
+            if i<13:typ(p,10.35,1.085,0,5)
+            elif i<=16:typ(p,9.6,1.04,4,6)
+            elif i<29:typ(p,11.25,1.2,0,8)
+            elif i<51:typ(p,11.05,1.17,0,7)
             else:typ(p,10.9,1.13,0,6)
     elem(d.settings.element,'autoHyphenation',val='true')
     elem(d.settings.element,'consecutiveHyphenLimit',val='2')
@@ -291,14 +286,6 @@ def build(stem,supp):
         last.paragraph_format.line_spacing=Pt(1)
         last.paragraph_format.space_after=Pt(0)
         section_end(None,1,True)
-    for idx,item in enumerate(d.sections):
-        if idx and item.start_type==Start.NEW_PAGE:
-            item.footer.is_linked_to_previous=False
-            footer=item.footer.paragraphs[0]
-            footer._p.getparent().replace(footer._p,deepcopy(ft._p))
-            stops=item.footer.paragraphs[0].paragraph_format.tab_stops
-            stops.clear_all()
-            stops.add_tab_stop(Mm(268 if item.page_width>Mm(250) else 173),WD_TAB_ALIGNMENT.RIGHT)
     elem(d.settings.element,'doNotAutoCompressPictures')
     d.save('docs/'+stem+'.docx')
 for name in ['MiCucumber_revision','Supplementary']:build(name,name.startswith('Sup'))

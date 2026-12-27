@@ -8,7 +8,7 @@
 
 *通讯作者* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [稿件源文件](publications/submission/MiCucumber_revision.md) · [补充材料](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [引用此版本](publications/submission/MiCucumber.bib)
+[PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [稿件源文件](publications/submission/MiCucumber_revision.md) · [补充材料](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [引用](publications/submission/MiCucumber.bib)
 
 **引物** · [引物对及片段长度](Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [SD](Data_S1/sequences/SD.fasta) · [SD5](Data_S1/sequences/SD5.fasta)
 

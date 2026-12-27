@@ -1,6 +1,8 @@
 # MiCucumber project files
 
-The [current preprint](publications/submission/MiCucumber_revision.pdf) and [Supporting Information S1](publications/submission/Supplementary.pdf) are the December working revision. See [publications](publications/) for editable files, references, figure sources and rendering instructions.
+[Manuscript](publications/submission/MiCucumber_revision.pdf) · [Supporting Information S1](publications/submission/Supplementary.pdf)
+
+See [publications](publications/) for editable files, references, figure sources and rendering instructions.
 
 | Material | Location |
 |---|---|
