@@ -1,0 +1,97 @@
+panel,assay,order,n,e0,e1,e2
+full,16S S,ALL,174,5,26,110
+full,16S S,Apodida,5,0,0,0
+full,16S S,Dendrochirotida,36,0,1,29
+full,16S S,Elasipodida,22,0,0,0
+full,16S S,Holothuriida,77,5,24,56
+full,16S S,Molpadida,4,0,0,1
+full,16S S,Persiculida,4,0,0,3
+full,16S S,Synallactida,26,0,1,21
+common,16S S,ALL,166,5,26,109
+common,16S S,Apodida,5,0,0,0
+common,16S S,Dendrochirotida,36,0,1,29
+common,16S S,Elasipodida,15,0,0,0
+common,16S S,Holothuriida,77,5,24,56
+common,16S S,Molpadida,4,0,0,1
+common,16S S,Persiculida,4,0,0,3
+common,16S S,Synallactida,25,0,1,20
+full,16S SD,ALL,174,0,24,130
+full,16S SD,Apodida,5,0,0,0
+full,16S SD,Dendrochirotida,36,0,1,21
+full,16S SD,Elasipodida,22,0,0,14
+full,16S SD,Holothuriida,77,0,15,64
+full,16S SD,Molpadida,4,0,1,4
+full,16S SD,Persiculida,4,0,0,2
+full,16S SD,Synallactida,26,0,7,25
+common,16S SD,ALL,166,0,24,127
+common,16S SD,Apodida,5,0,0,0
+common,16S SD,Dendrochirotida,36,0,1,21
+common,16S SD,Elasipodida,15,0,0,12
+common,16S SD,Holothuriida,77,0,15,64
+common,16S SD,Molpadida,4,0,1,4
+common,16S SD,Persiculida,4,0,0,2
+common,16S SD,Synallactida,25,0,7,24
+full,16S SD5,ALL,174,5,84,158
+full,16S SD5,Apodida,5,0,0,0
+full,16S SD5,Dendrochirotida,36,1,24,35
+full,16S SD5,Elasipodida,22,0,0,14
+full,16S SD5,Holothuriida,77,4,50,76
+full,16S SD5,Molpadida,4,0,1,4
+full,16S SD5,Persiculida,4,0,0,3
+full,16S SD5,Synallactida,26,0,9,26
+common,16S SD5,ALL,166,5,84,155
+common,16S SD5,Apodida,5,0,0,0
+common,16S SD5,Dendrochirotida,36,1,24,35
+common,16S SD5,Elasipodida,15,0,0,12
+common,16S SD5,Holothuriida,77,4,50,76
+common,16S SD5,Molpadida,4,0,1,4
+common,16S SD5,Persiculida,4,0,0,3
+common,16S SD5,Synallactida,25,0,9,25
+full,16S LD,ALL,174,29,66,99
+full,16S LD,Apodida,5,0,0,0
+full,16S LD,Dendrochirotida,36,0,4,9
+full,16S LD,Elasipodida,22,0,6,15
+full,16S LD,Holothuriida,77,29,56,72
+full,16S LD,Molpadida,4,0,0,0
+full,16S LD,Persiculida,4,0,0,0
+full,16S LD,Synallactida,26,0,0,3
+common,16S LD,ALL,166,29,64,92
+common,16S LD,Apodida,5,0,0,0
+common,16S LD,Dendrochirotida,36,0,4,9
+common,16S LD,Elasipodida,15,0,4,8
+common,16S LD,Holothuriida,77,29,56,72
+common,16S LD,Molpadida,4,0,0,0
+common,16S LD,Persiculida,4,0,0,0
+common,16S LD,Synallactida,25,0,0,3
+full,hol.11,ALL,174,122,161,163
+full,hol.11,Apodida,5,0,2,4
+full,hol.11,Dendrochirotida,36,19,35,35
+full,hol.11,Elasipodida,22,4,14,14
+full,hol.11,Holothuriida,77,68,77,77
+full,hol.11,Molpadida,4,4,4,4
+full,hol.11,Persiculida,4,2,4,4
+full,hol.11,Synallactida,26,25,25,25
+common,hol.11,ALL,166,122,161,163
+common,hol.11,Apodida,5,0,2,4
+common,hol.11,Dendrochirotida,36,19,35,35
+common,hol.11,Elasipodida,15,4,14,14
+common,hol.11,Holothuriida,77,68,77,77
+common,hol.11,Molpadida,4,4,4,4
+common,hol.11,Persiculida,4,2,4,4
+common,hol.11,Synallactida,25,25,25,25
+full,Holo3,ALL,174,150,172,174
+full,Holo3,Apodida,5,1,3,5
+full,Holo3,Dendrochirotida,36,29,36,36
+full,Holo3,Elasipodida,22,9,22,22
+full,Holo3,Holothuriida,77,77,77,77
+full,Holo3,Molpadida,4,4,4,4
+full,Holo3,Persiculida,4,4,4,4
+full,Holo3,Synallactida,26,26,26,26
+common,Holo3,ALL,166,144,164,166
+common,Holo3,Apodida,5,1,3,5
+common,Holo3,Dendrochirotida,36,29,36,36
+common,Holo3,Elasipodida,15,4,15,15
+common,Holo3,Holothuriida,77,77,77,77
+common,Holo3,Molpadida,4,4,4,4
+common,Holo3,Persiculida,4,4,4,4
+common,Holo3,Synallactida,25,25,25,25

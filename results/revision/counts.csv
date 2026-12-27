@@ -1,0 +1,7 @@
+panel_n,limit,S,SD,SD5,LD,overlap_SD5_LD,LD_only,union_SD5_LD,added_Holothuriida,added_Elasipodida,background_S,background_SD,background_SD5,background_LD,background_union_SD5_LD
+174,0,5,0,5,29,3,26,31,26,0,NA,0,0,0,0
+174,1,26,24,84,66,39,27,111,21,6,NA,0,0,0,0
+174,2,110,130,158,99,91,8,166,1,7,NA,2,3,45,48
+166,0,5,0,5,29,3,26,31,26,0,NA,0,0,0,0
+166,1,26,24,84,64,39,25,109,21,4,NA,0,0,0,0
+166,2,109,127,155,92,89,3,158,1,2,NA,2,3,45,48

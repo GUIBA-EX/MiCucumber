@@ -20,12 +20,6 @@ all,16S SD5,family,490,490,1351
 same_accessions,16S SD5,species,223,230,455
 same_accessions,16S SD5,genus,229,230,455
 same_accessions,16S SD5,family,230,230,455
-all,COI LD,species,666,683,2614
-all,COI LD,genus,681,683,2614
-all,COI LD,family,682,683,2614
-one_valid_id,COI LD,species,655,672,2600
-one_valid_id,COI LD,genus,670,672,2600
-one_valid_id,COI LD,family,671,672,2600
 all,Holo3,species,507,518,1398
 all,Holo3,genus,515,518,1398
 all,Holo3,family,518,518,1398

@@ -1,157 +1,304 @@
 from pathlib import Path
+import subprocess, re, sys
 from docx import Document
+from docx.shared import Pt, Mm, RGBColor
 from docx.enum.style import WD_STYLE_TYPE
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH as A
+from docx.enum.table import WD_TABLE_ALIGNMENT,WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
-from docx.shared import Mm, Pt, RGBColor
+from docx.text.run import Run
+from PIL import Image
 
-work=Path(__file__).resolve().parent
-out=work
-import subprocess,tempfile
-raw=Path(tempfile.mkdtemp(prefix='micucumber-docx-'))
-for key,name in [('manuscript','MiCucumber_revision.md'),('letter','Cover_letter.md'),('esm','Supplementary.md')]:
-    subprocess.run(['pandoc','-f','markdown-implicit_figures','-t','docx','--resource-path='+str(work),str(work/name),'-o',str(raw/f'{key}_raw.docx')],check=True)
-for key,filename in [('manuscript','MiCucumber_revision.docx'),('letter','Cover_letter.docx'),('esm','Supplementary.docx')]:
-    doc=Document(raw/f'{key}_raw.docx')
-    doc.core_properties.author='Fei Xia'
-    doc.core_properties.title=next(p.text for p in doc.paragraphs if p.style.name=='Heading 1')
-    for s in doc.styles:
-        if s.type not in (WD_STYLE_TYPE.PARAGRAPH,WD_STYLE_TYPE.CHARACTER):
-            continue
+def elem(parent,key,**attrs):
+    x=OxmlElement('w:'+key)
+    for k,v in attrs.items(): x.set(qn('w:'+k),str(v))
+    parent.append(x)
+    return x
+def typ(p,size,sp=1.0,bef=0,aft=4,bold=None,ital=None):
+    pf=p.paragraph_format
+    pf.line_spacing=sp
+    pf.space_before=Pt(bef)
+    pf.space_after=Pt(aft)
+    pf.widow_control=True
+    pf.first_line_indent=Mm(0)
+    for rr in p._p.xpath('.//w:r'):
+        r=Run(rr,p)
+        r.font.name="Times New Roman"
+        r.font.size=Pt(size)
+        r.font.color.rgb=RGBColor(0,0,0)
+        if bold!=None:r.bold=bold
+        if ital!=None:r.italic=ital
+        if rr.xpath('ancestor::w:hyperlink'):r.underline=False
+
+def build(stem,supp):
+    Path('docs').mkdir(exist_ok=True)
+    Path('render').mkdir(exist_ok=True)
+    raw=Path('render')/(stem+'-raw.docx')
+    md=Path(stem+'.md').read_text()
+    imgs=re.findall(r'!\[.*?\]\((figures/.*?)\)',md)
+    subprocess.run(['pandoc','-f','markdown-implicit_figures','-t','docx','--resource-path=.',stem+'.md','-o',str(raw)],check=True)
+    d=Document(raw)
+    d.core_properties.author='Fei Xia'
+    d.core_properties.title=d.paragraphs[0].text
+    d.core_properties.subject="MiCucumber • Sea cucumber metabarcoding"
+    if supp:
+        d.core_properties.title='Supporting Information S1 — '+d.paragraphs[1].text
+    sec=d.sections[0]
+    sec.page_width=Mm(210)
+    sec.page_height=Mm(297)
+    sec.left_margin=sec.right_margin=Mm(18)
+    sec.top_margin=sec.bottom_margin=Mm(18.5)
+    sec.header_distance=sec.footer_distance=Mm(9)
+    for s in d.styles:
+        if s.type not in (WD_STYLE_TYPE.PARAGRAPH,WD_STYLE_TYPE.CHARACTER):continue
         s.font.name='Times New Roman'
-        s.font.size=Pt(10)
+        s.font.size=Pt(10.5)
         s.font.color.rgb=RGBColor(0,0,0)
-        prop=s.element.get_or_add_rPr()
-        fonts=prop.find(qn('w:rFonts'))
-        if fonts is not None:
-            for k in list(fonts.attrib):
-                if 'Theme' in k: del fonts.attrib[k]
-            for k in ('ascii','hAnsi','eastAsia','cs'):
-                fonts.set(qn('w:'+k),'Times New Roman')
-    normal=doc.styles['Normal']
-    normal.paragraph_format.line_spacing=1.2
-    normal.paragraph_format.space_after=Pt(6)
-    for level in range(1,4):
-        s=doc.styles[f'Heading {level}']
-        s.font.bold=True
-        s.font.size=Pt(12 if level<3 else 10.5)
-        s.paragraph_format.keep_with_next=True
-        s.paragraph_format.space_before=Pt(12 if level<=2 else 7)
-        s.paragraph_format.space_after=Pt(4)
-    title=doc.styles['Title']
-    title.font.size=Pt(14)
-    title.font.bold=True
-    title.paragraph_format.space_after=Pt(8)
-    first=next(p for p in doc.paragraphs if p.style.name=='Heading 1')
-    first.style=title
-    for section in doc.sections:
-        section.page_width=Mm(210)
-        section.page_height=Mm(297)
-        section.left_margin=Mm(18)
-        section.right_margin=Mm(18)
-        section.top_margin=Mm(20)
-        section.bottom_margin=Mm(20)
-        section.footer_distance=Mm(10)
-        if key!='letter':
-            p=section.footer.paragraphs[0]
-            p._p.get_or_add_pPr().append(OxmlElement('w:suppressLineNumbers'))
-            p.alignment=WD_ALIGN_PARAGRAPH.RIGHT
-            field_start=OxmlElement('w:fldChar')
-            field_start.set(qn('w:fldCharType'),'begin')
-            p.add_run()._r.append(field_start)
-            page_instruction=OxmlElement('w:instrText')
-            page_instruction.text=' PAGE '
-            page_instruction.set(qn('xml:space'),'preserve')
-            p.add_run()._r.append(page_instruction)
-            field_separator=OxmlElement('w:fldChar')
-            field_separator.set(qn('w:fldCharType'),'separate')
-            p.add_run()._r.append(field_separator)
-            p.add_run('1')
-            field_end=OxmlElement('w:fldChar')
-            field_end.set(qn('w:fldCharType'),'end')
-            p.add_run()._r.append(field_end)
-        if key=='manuscript' and __import__('os').environ.get('REVIEW_LINES')=='1':
-            n=OxmlElement('w:lnNumType')
-            for a,b in [('countBy','1'),('distance','165'),('restart','continuous')]:
-                n.set(qn('w:'+a),b)
-            section._sectPr.insert_element_before(n,'w:pgNumType','w:cols')
-    for p in doc.paragraphs:
+        fp=s.element.get_or_add_rPr().find(qn('w:rFonts'))
+        if fp is not None:
+            for k in list(fp.attrib):
+                if 'theme' in k.lower(): del fp.attrib[k]
+    ft=sec.footer.paragraphs[0]
+    ft.alignment=A.RIGHT
+    if supp:ft.add_run('S')
+    elem(ft.add_run()._r,'fldChar',fldCharType='begin')
+    elem(ft.add_run()._r,'instrText').text=' PAGE '
+    elem(ft.add_run()._r,'fldChar',fldCharType='separate')
+    ft.add_run('1')
+    elem(ft.add_run()._r,'fldChar',fldCharType='end')
+    typ(ft,9.5)
+    assert len(imgs)==len(d.inline_shapes)
+    for i,sh in enumerate(d.inline_shapes):
+        w,h=Image.open(imgs[i]).size
+        wd=([269,246] if supp else [259,174,269])[i]
+        sh.height=Mm(wd*h/w)
+        sh.width=Mm(wd)
+    refs=False
+    discussion=False
+    for i,p in enumerate(d.paragraphs):
+        f=p.paragraph_format
+        t=p.text
+        sty=p.style.name
+        p.alignment=A.LEFT
         if p._p.xpath('.//w:drawing'):
-            p.alignment=WD_ALIGN_PARAGRAPH.CENTER
-            p.paragraph_format.keep_with_next=True
-        elif p.text.startswith('Table '):
-            p.paragraph_format.keep_with_next=True
-        if p.text.startswith('Fig. '):
-            p.paragraph_format.keep_together=True
-        if key=='esm' and p.text in ('Taxonomic resolution of reference inserts','Earlier reference-insert matrices','16S SD position screening','Additional primer identity matrices','Retrieval by order'):
-            p.paragraph_format.page_break_before=True
-        if p.style.name=='Heading 3':
-            # Pandoc maps level-3 headings under level-2 sections.
-            p.paragraph_format.keep_with_next=True
-    if key=='manuscript':
-        for p in doc.paragraphs:
-            if p.text.startswith(('Table 1.', 'Non-target matching')):p.paragraph_format.page_break_before=True
-        first_shape=doc.inline_shapes[0]
-        first_shape.width=Mm(157)
-        first_shape.height=Mm(157*297/210)
-        image_paragraph=next(p for p in doc.paragraphs if p._p.xpath('.//w:drawing'))
-        image_paragraph.paragraph_format.page_break_before=True
-        image_paragraph.paragraph_format.keep_with_next=True
-        image_paragraph.paragraph_format.space_before=Pt(0)
-        image_paragraph.paragraph_format.space_after=Pt(0)
-        caption=next(p for p in doc.paragraphs if p.text.startswith('Fig. 1'))
-        caption.paragraph_format.page_break_before=False
-        last_shape=doc.inline_shapes[-1]
-        last_shape.width=Mm(161)
-        last_shape.height=Mm(161*228/174)
-        in_refs=False
-        for p in doc.paragraphs:
-            if in_refs:
-                p.paragraph_format.keep_together=True
-                p.paragraph_format.left_indent=Mm(4)
-                p.paragraph_format.first_line_indent=Mm(-4)
-                p.paragraph_format.line_spacing=1.04
-                p.paragraph_format.space_after=Pt(4)
-                for run in p.runs:run.font.size=Pt(9.5)
-            in_refs=in_refs or p.text=='References'
-    if key=='esm':
-        for shape in list(doc.inline_shapes)[:4]:
-            aspect=shape.height/shape.width
-            shape.width=Mm(166)
-            shape.height=Mm(166*aspect)
-    widths_main=([21,18,65,16,28,26],[29,12,17,18,18,20,20,13,27],[31,42,49,52])
-    widths_supp=([23,29,30,29,31,32],[31,42,49,52],[25,22,21,27,27,27,25])
-    for table_index, (table, widths) in enumerate(zip(doc.tables, widths_supp if key=='esm' else widths_main)):
-        table.autofit=False
-        for j,w in enumerate(widths):
-            table._tbl.tblGrid.gridCol_lst[j].w=Mm(w)
-        for col, width in zip(table.columns,widths):
-            col.width=Mm(width)
-            for cell in col.cells:
-                cell.width=Mm(width)
-        header=OxmlElement('w:tblHeader')
-        table.rows[0]._tr.get_or_add_trPr().append(header)
-        for i,row in enumerate(table.rows):
-            cant_split=OxmlElement('w:cantSplit')
-            row._tr.get_or_add_trPr().append(cant_split)
-            for column_index, cell in enumerate(row.cells):
-                if not i or i%2==0:
-                    shade=OxmlElement('w:shd')
-                    shade.set(qn('w:fill'),'DAE5ED' if not i else 'F2F6F8')
-                    cell._tc.get_or_add_tcPr().append(shade)
-                if key=='manuscript' and table_index == 0 and column_index == 2:
-                    cell._tc.get_or_add_tcPr().append(OxmlElement('w:noWrap'))
-                for p in cell.paragraphs:
-                    for run in p.runs:
-                        run.font.size=Pt(8.5 if table_index==0 or (key=='manuscript' and table_index==1) else 9)
-                        if not i:run.bold=True
-                    p.paragraph_format.space_before=Pt(2)
-                    p.paragraph_format.space_after=Pt(2)
-                    p.paragraph_format.line_spacing=1.0
-                    p.paragraph_format.keep_with_next=i < len(table.rows)-1
-    dest=(work if key=='esm' else out)/filename
-    doc.save(dest)
-
-import shutil
-shutil.rmtree(raw)
+            p.alignment=A.CENTER
+            f.first_line_indent=Mm(0)
+            f.left_indent=f.right_indent=Mm(0)
+            f.line_spacing=1.
+            f.space_before=Pt(0)
+            f.space_after=Pt(1)
+            f.keep_with_next=True
+            f.keep_together=True
+        elif sty.startswith('Heading'):
+            lv=int(sty[-1])
+            if lv==1 and not supp:
+                p.text=t.replace('cucumbers: in silico','cucumbers:\nin silico')
+            typ(p,[0,16,13,11.5][lv],1.06,0 if lv==1 else 7,7 if lv==1 else 4,True,False)
+            f.keep_together=f.keep_with_next=True
+            if supp and lv==2 and not t.startswith(('S1 ','S5 ')): f.page_break_before=True
+            if t=='References':refs=True
+            if t=='4 Discussion':discussion=True
+            if t=='Data availability':discussion=False
+        elif t.startswith(('Fig. ','Table ')):
+            typ(p,9.5,1.04,2,5)
+            f.keep_together=True
+            f.keep_with_next=t.startswith('Table ')
+        elif refs:
+            typ(p,10.0,1.07,0,4)
+            f.keep_together=True
+            f.left_indent=Mm(4);f.first_line_indent=Mm(-4)
+        elif (supp and i<3) or (not supp and i<5):
+            if supp and i==1:f.right_indent=Mm(15)
+            typ(p,11.5 if i==1 else 10,1.,0,4)
+            f.keep_together=True
+        elif t.startswith('Keywords'):
+            typ(p,9.5,1.05,1,6)
+        elif t.startswith(('XS, S, M, L and XL','F0 and R0 are')):
+            typ(p,9.5,1.04,4,7)
+            f.keep_together=True
+        elif supp:
+            typ(p,10.55,1.145,1,5)
+        else:
+            if discussion:typ(p,10.95,1.12,0,5)
+            else:typ(p,11.15,1.18,0,6)
+        if not supp and t.startswith(('Table 1.', '2 Materials and methods','3.2 Non-target','Data availability')):f.page_break_before=True
+        if t.startswith(('Fig. 1.', 'Fig. 3.', 'Fig. S1.', 'Fig. S2.')):typ(p,12.25,1.075,3,0)
+    widths=[[15,14,14,56,64,11],[21,18,70,65],[36,30,34,34,40],[29,29,32,35,49]] if not supp else [[21,18,66,16,28,25],[24,28,31,29,34,28],[50,34,21,18,18,33],[21,39,31,34,49],[35,40,47,52],[30,24,28,29,29,34]]
+    assert len(d.tables)==len(widths)
+    for k,tbl in enumerate(d.tables):
+        tbl.autofit=False
+        tbl.alignment=WD_TABLE_ALIGNMENT.CENTER
+        tbl.style=None
+        pr=tbl._tbl.tblPr
+        bord=elem(pr,'tblBorders')
+        for pos in ['top','bottom','left','right','insideH','insideV']:
+            elem(bord,pos,val='single' if pos in ('top','bottom') else 'nil',sz=7,color='202020')
+        mar=elem(pr,'tblCellMar')
+        for side in ['top','left','bottom','right']:
+            elem(mar,side,w=('84' if not supp and k in (0,1) else '60') if side in ['top','bottom'] else '45',type='dxa')
+        for j,col in enumerate(tbl.columns):col.width=Mm(widths[k][j])
+        for ii,row in enumerate(tbl.rows):
+            rp=row._tr.get_or_add_trPr()
+            elem(rp,'cantSplit')
+            if ii==0:elem(rp,'tblHeader')
+            for j,c in enumerate(row.cells):
+                c.width=Mm(widths[k][j])
+                c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+                if not supp and ((k==0 and ii==10) or (k==1 and ii==6)):
+                    elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'top',val='single',sz=4,color='999999')
+                if ii==0:
+                    elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'bottom',val='single',sz=4,color='444444')
+                for p in c.paragraphs:
+                    typ(p,(9.25 if k==0 and supp else (10 if not supp and k<2 else 9.55)),1.,0,0,ii==0)
+                    p.alignment=A.LEFT if j==0 or (supp and (k,j) in [(0,2)]) or (not supp and (k,j) in [(0,3),(0,4),(1,2),(1,3)]) else A.CENTER
+                    if ii and ((not supp and (k,j) in ((0,3),(0,4),(1,2))) or (supp and (k,j)==(0,2))):
+                        for run in p.runs:
+                            run.font.name='Courier New'
+                            run.font.size=Pt(9.25 if supp else 9.65)
+                            elem(run._r.get_or_add_rPr(),'noProof')
+                    if not supp and k==0 and j==0:
+                        for run in p.runs:run.bold=True
+                    p.paragraph_format.keep_with_next=ii==0
+                    p.paragraph_format.widow_control=False
+    # The cover and wide tables span the text block. Separate Word sections
+    # keep both columns editable and retain the large figure pages.
+    from copy import deepcopy
+    from docx.section import Section
+    from docx.enum.section import WD_SECTION_START as Start
+    from docx.enum.text import WD_TAB_ALIGNMENT
+    def rule(p,side='bottom',size='7'):
+        bd=elem(p._p.get_or_add_pPr(),'pBdr')
+        elem(bd,side,val='single',sz=size,space='5',color='394B54')
+    ft.alignment=A.LEFT
+    ft.paragraph_format.tab_stops.add_tab_stop(Mm(173),WD_TAB_ALIGNMENT.RIGHT)
+    ft._p.insert(1,ft.add_run('MiCucumber   |   '+('Supporting Information' if supp else 'Working preprint   ·   27 December 2026')+'\t')._r)
+    typ(ft,9.0)
+    rule(ft,'top','5')
+    ps=d.paragraphs
+    tags={p.text:p for p in ps}
+    for i,p in enumerate(ps):
+        st=p.style.name
+        t=p.text
+        pf=p.paragraph_format
+        if st.startswith('Heading'):
+            if t=='Abstract':
+                p.text='ABSTRACT'
+                typ(p,11.5,1.0,8,5,True)
+                rule(p,'top')
+            elif t[0].isdigit() or re.match(r'^S[1-6] ',t):
+                a,b=t.split(' ',1)
+                p.text=a+'  |  '+b
+                if not supp:typ(p,13 if st=='Heading 2' else 11.25,1.02,6,4,True)
+            elif i==0 and not supp:
+                p.text=t
+                typ(p,19,1.02,0,8,True)
+            continue
+        if p._p.xpath('.//w:drawing'):continue
+        if not supp and i in (1,2,3,4):
+            typ(p,{1:12,2:9.5,3:9.5,4:9.5}[i],1.0,0,3)
+            continue
+        if not supp and t.startswith('Keywords'):
+            p._p.getparent().remove(p._p)
+            ps[5]._p.addprevious(p._p)
+            for run in p.runs:run.text=run.text.replace(' · ',' | ')
+            typ(p,9.2,1.0,1,5)
+            continue
+        if not supp and i==6:
+            typ(p,10.55,1.08,0,9)
+            rule(p)
+        if (supp and i<3) or not t.strip():continue
+        if not supp and i>next(j for j,q in enumerate(ps) if q.text=='References'):
+            typ(p,9.75,1.095,0,6)
+            pf.left_indent=Mm(3)
+            pf.first_line_indent=Mm(-3)
+            continue
+        p.alignment=A.JUSTIFY
+        if t.startswith(('Fig. ','Table ')):
+            label=p.runs[0]
+            if label.text.endswith('.'):
+                label.text=label.text[:-1].replace('Fig.','FIGURE').replace('Table','TABLE')+'  | '
+            continue
+        if not supp and i>6:
+            if i<14:typ(p,10.35,1.085,0,5)
+            elif i<=17:typ(p,9.6,1.04,4,6)
+            elif i<30:typ(p,11.25,1.2,0,8)
+            elif i<52:typ(p,11.05,1.17,0,7)
+            else:typ(p,10.9,1.13,0,6)
+    elem(d.settings.element,'autoHyphenation',val='true')
+    elem(d.settings.element,'consecutiveHyphenLimit',val='2')
+    def section_end(p,columns=1,continuous=False,large=False,first=False):
+        if p is None:block=sec._sectPr
+        else:
+            block=deepcopy(sec._sectPr)
+            p._p.get_or_add_pPr().append(block)
+        obj=Section(block,d.part)
+        obj.start_type=Start.CONTINUOUS if continuous else Start.NEW_PAGE
+        if not first:
+            for tag in ('footerReference','headerReference'):
+                for node in block.findall(qn('w:'+tag)):block.remove(node)
+        if large:
+            obj.page_width=Mm(297)
+            obj.page_height=Mm(420)
+            obj.left_margin=obj.right_margin=Mm(14)
+            obj.top_margin=Mm(14)
+            obj.bottom_margin=Mm(16)
+        cols=block.find(qn('w:cols'))
+        if cols is None:cols=elem(block,'cols')
+        cols.set(qn('w:num'),str(columns))
+        cols.set(qn('w:space'),'405')
+    def at(prefix):
+        return next(p for t,p in tags.items() if t.startswith(prefix))
+    def before(prefix,back=1):
+        return ps[ps.index(at(prefix))-back]
+    def end_balance(before_first):
+        p=before_first.insert_paragraph_before()
+        typ(p,1,1.0,0,0)
+        p.paragraph_format.line_spacing=Pt(1)
+        section_end(p,1,True)
+    if supp:
+        section_end(before('S5 Order-level'),first=True)
+        section_end(None,large=True)
+        for prefix in ['S5 Order-level','S6 12S']:typ(at(prefix),16,1.05,2,8,True,False)
+    else:
+        for p in ps:p.paragraph_format.page_break_before=False
+        section_end(before('1 Introduction',2),first=True)
+        section_end(before('Table 1.'),2,True)
+        end_balance(at('Table 1.'))
+        section_end(before('2 Materials and methods'))
+        section_end(before('Fig. 1.',2),2)
+        end_balance(before('Fig. 1.'))
+        section_end(at('Fig. 1.'),large=True)
+        section_end(before('Fig. 2.',2),2)
+        section_end(at('Fig. 2.'),1,True)
+        third=at('Table 3.')
+        def below(tbl):
+            p=tbl._tbl.getnext()
+            from docx.text.paragraph import Paragraph
+            blank=Paragraph(p,d).insert_paragraph_before()
+            typ(blank,1.0,1.,0,0)
+            blank.paragraph_format.line_spacing=Pt(1)
+            return blank
+        section_end(below(d.tables[2]))
+        section_end(before('Table 4.'),2,True)
+        section_end(below(d.tables[3]),1,True)
+        section_end(at('Fig. 3.'),large=True)
+        section_end(before('Data availability'),2)
+        end_balance(at('Data availability'))
+        section_end(at('References'))
+        section_end(ps[-1],2,True)
+        last=d.add_paragraph()
+        last.paragraph_format.line_spacing=Pt(1)
+        last.paragraph_format.space_after=Pt(0)
+        section_end(None,1,True)
+    for idx,item in enumerate(d.sections):
+        if idx and item.start_type==Start.NEW_PAGE:
+            item.footer.is_linked_to_previous=False
+            footer=item.footer.paragraphs[0]
+            footer._p.getparent().replace(footer._p,deepcopy(ft._p))
+            stops=item.footer.paragraphs[0].paragraph_format.tab_stops
+            stops.clear_all()
+            stops.add_tab_stop(Mm(268 if item.page_width>Mm(250) else 173),WD_TAB_ALIGNMENT.RIGHT)
+    elem(d.settings.element,'doNotAutoCompressPictures')
+    d.save('docs/'+stem+'.docx')
+for name in ['MiCucumber_revision','Supplementary']:build(name,name.startswith('Sup'))

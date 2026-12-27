@@ -1,0 +1,12 @@
+scope,assay,species,at_least_one_shared_insert,only_exclusive_inserts
+all,16S LD,99,15,84
+same_accessions,16S LD,75,13,62
+all,16S S,111,15,96
+all,16S SD,134,19,115
+same_accessions,16S SD,75,13,62
+all,16S SD5,158,19,139
+same_accessions,16S SD5,75,13,62
+all,Holo3,174,21,153
+same_accessions,Holo3,75,13,62
+all,hol.11,164,18,146
+same_accessions,hol.11,75,12,63

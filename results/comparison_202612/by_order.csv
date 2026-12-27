@@ -63,14 +63,6 @@ common,16S LD,Holothuriida,77,29,56,72
 common,16S LD,Molpadida,4,0,0,0
 common,16S LD,Persiculida,4,0,0,0
 common,16S LD,Synallactida,25,0,0,3
-full,COI LD,ALL,274,10,58,118
-full,COI LD,Apodida,19,0,1,1
-full,COI LD,Dendrochirotida,86,1,18,30
-full,COI LD,Elasipodida,38,0,0,2
-full,COI LD,Holothuriida,82,8,26,58
-full,COI LD,Molpadida,8,0,4,5
-full,COI LD,Persiculida,9,0,0,1
-full,COI LD,Synallactida,32,1,9,21
 full,hol.11,ALL,174,122,161,163
 full,hol.11,Apodida,5,0,2,4
 full,hol.11,Dendrochirotida,36,19,35,35

@@ -1,0 +1,151 @@
+reference_subset,assay,max_mismatches_per_primer,taxon,matched_labels,available_labels,percent
+all_lengths,16S SD,0,Asteroidea,0,441,0.00
+all_lengths,16S SD,0,Crinoidea,0,177,0.00
+all_lengths,16S SD,0,Echinoidea,0,171,0.00
+all_lengths,16S SD,0,Ophiuroidea,0,290,0.00
+all_lengths,16S SD,0,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S SD,1,Asteroidea,0,441,0.00
+all_lengths,16S SD,1,Crinoidea,0,177,0.00
+all_lengths,16S SD,1,Echinoidea,0,171,0.00
+all_lengths,16S SD,1,Ophiuroidea,0,290,0.00
+all_lengths,16S SD,1,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S SD,2,Asteroidea,0,441,0.00
+all_lengths,16S SD,2,Crinoidea,0,177,0.00
+all_lengths,16S SD,2,Echinoidea,0,171,0.00
+all_lengths,16S SD,2,Ophiuroidea,0,290,0.00
+all_lengths,16S SD,2,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S SD5,0,Asteroidea,0,441,0.00
+all_lengths,16S SD5,0,Crinoidea,0,177,0.00
+all_lengths,16S SD5,0,Echinoidea,0,171,0.00
+all_lengths,16S SD5,0,Ophiuroidea,0,290,0.00
+all_lengths,16S SD5,0,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S SD5,1,Asteroidea,0,441,0.00
+all_lengths,16S SD5,1,Crinoidea,0,177,0.00
+all_lengths,16S SD5,1,Echinoidea,0,171,0.00
+all_lengths,16S SD5,1,Ophiuroidea,0,290,0.00
+all_lengths,16S SD5,1,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S SD5,2,Asteroidea,0,441,0.00
+all_lengths,16S SD5,2,Crinoidea,0,177,0.00
+all_lengths,16S SD5,2,Echinoidea,0,171,0.00
+all_lengths,16S SD5,2,Ophiuroidea,0,290,0.00
+all_lengths,16S SD5,2,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S LD,0,Asteroidea,0,441,0.00
+all_lengths,16S LD,0,Crinoidea,0,177,0.00
+all_lengths,16S LD,0,Echinoidea,0,171,0.00
+all_lengths,16S LD,0,Ophiuroidea,0,290,0.00
+all_lengths,16S LD,0,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S LD,1,Asteroidea,0,441,0.00
+all_lengths,16S LD,1,Crinoidea,0,177,0.00
+all_lengths,16S LD,1,Echinoidea,0,171,0.00
+all_lengths,16S LD,1,Ophiuroidea,0,290,0.00
+all_lengths,16S LD,1,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,16S LD,2,Asteroidea,0,441,0.00
+all_lengths,16S LD,2,Crinoidea,0,177,0.00
+all_lengths,16S LD,2,Echinoidea,0,171,0.00
+all_lengths,16S LD,2,Ophiuroidea,0,290,0.00
+all_lengths,16S LD,2,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,hol.11,0,Asteroidea,0,441,0.00
+all_lengths,hol.11,0,Crinoidea,0,177,0.00
+all_lengths,hol.11,0,Echinoidea,0,171,0.00
+all_lengths,hol.11,0,Ophiuroidea,0,290,0.00
+all_lengths,hol.11,0,All_non_target_Echinodermata,0,1079,0.00
+all_lengths,hol.11,1,Asteroidea,101,441,22.90
+all_lengths,hol.11,1,Crinoidea,15,177,8.47
+all_lengths,hol.11,1,Echinoidea,155,171,90.64
+all_lengths,hol.11,1,Ophiuroidea,0,290,0.00
+all_lengths,hol.11,1,All_non_target_Echinodermata,271,1079,25.12
+all_lengths,hol.11,2,Asteroidea,337,441,76.42
+all_lengths,hol.11,2,Crinoidea,83,177,46.89
+all_lengths,hol.11,2,Echinoidea,155,171,90.64
+all_lengths,hol.11,2,Ophiuroidea,12,290,4.14
+all_lengths,hol.11,2,All_non_target_Echinodermata,587,1079,54.40
+all_lengths,Holo3,0,Asteroidea,105,441,23.81
+all_lengths,Holo3,0,Crinoidea,82,177,46.33
+all_lengths,Holo3,0,Echinoidea,105,171,61.40
+all_lengths,Holo3,0,Ophiuroidea,0,290,0.00
+all_lengths,Holo3,0,All_non_target_Echinodermata,292,1079,27.06
+all_lengths,Holo3,1,Asteroidea,321,441,72.79
+all_lengths,Holo3,1,Crinoidea,86,177,48.59
+all_lengths,Holo3,1,Echinoidea,165,171,96.49
+all_lengths,Holo3,1,Ophiuroidea,11,290,3.79
+all_lengths,Holo3,1,All_non_target_Echinodermata,583,1079,54.03
+all_lengths,Holo3,2,Asteroidea,408,441,92.52
+all_lengths,Holo3,2,Crinoidea,86,177,48.59
+all_lengths,Holo3,2,Echinoidea,167,171,97.66
+all_lengths,Holo3,2,Ophiuroidea,215,290,74.14
+all_lengths,Holo3,2,All_non_target_Echinodermata,876,1079,81.19
+ge_1200_bp,16S SD,0,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD,0,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD,0,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD,0,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD,0,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S SD,1,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD,1,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD,1,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD,1,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD,1,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S SD,2,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD,2,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD,2,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD,2,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD,2,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S SD5,0,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD5,0,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD5,0,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD5,0,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD5,0,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S SD5,1,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD5,1,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD5,1,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD5,1,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD5,1,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S SD5,2,Asteroidea,0,75,0.00
+ge_1200_bp,16S SD5,2,Crinoidea,0,20,0.00
+ge_1200_bp,16S SD5,2,Echinoidea,0,49,0.00
+ge_1200_bp,16S SD5,2,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S SD5,2,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S LD,0,Asteroidea,0,75,0.00
+ge_1200_bp,16S LD,0,Crinoidea,0,20,0.00
+ge_1200_bp,16S LD,0,Echinoidea,0,49,0.00
+ge_1200_bp,16S LD,0,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S LD,0,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S LD,1,Asteroidea,0,75,0.00
+ge_1200_bp,16S LD,1,Crinoidea,0,20,0.00
+ge_1200_bp,16S LD,1,Echinoidea,0,49,0.00
+ge_1200_bp,16S LD,1,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S LD,1,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,16S LD,2,Asteroidea,0,75,0.00
+ge_1200_bp,16S LD,2,Crinoidea,0,20,0.00
+ge_1200_bp,16S LD,2,Echinoidea,0,49,0.00
+ge_1200_bp,16S LD,2,Ophiuroidea,0,66,0.00
+ge_1200_bp,16S LD,2,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,hol.11,0,Asteroidea,0,75,0.00
+ge_1200_bp,hol.11,0,Crinoidea,0,20,0.00
+ge_1200_bp,hol.11,0,Echinoidea,0,49,0.00
+ge_1200_bp,hol.11,0,Ophiuroidea,0,66,0.00
+ge_1200_bp,hol.11,0,All_non_target_Echinodermata,0,210,0.00
+ge_1200_bp,hol.11,1,Asteroidea,18,75,24.00
+ge_1200_bp,hol.11,1,Crinoidea,5,20,25.00
+ge_1200_bp,hol.11,1,Echinoidea,49,49,100.00
+ge_1200_bp,hol.11,1,Ophiuroidea,0,66,0.00
+ge_1200_bp,hol.11,1,All_non_target_Echinodermata,72,210,34.29
+ge_1200_bp,hol.11,2,Asteroidea,64,75,85.33
+ge_1200_bp,hol.11,2,Crinoidea,20,20,100.00
+ge_1200_bp,hol.11,2,Echinoidea,49,49,100.00
+ge_1200_bp,hol.11,2,Ophiuroidea,2,66,3.03
+ge_1200_bp,hol.11,2,All_non_target_Echinodermata,135,210,64.29
+ge_1200_bp,Holo3,0,Asteroidea,18,75,24.00
+ge_1200_bp,Holo3,0,Crinoidea,18,20,90.00
+ge_1200_bp,Holo3,0,Echinoidea,35,49,71.43
+ge_1200_bp,Holo3,0,Ophiuroidea,0,66,0.00
+ge_1200_bp,Holo3,0,All_non_target_Echinodermata,71,210,33.81
+ge_1200_bp,Holo3,1,Asteroidea,62,75,82.67
+ge_1200_bp,Holo3,1,Crinoidea,19,20,95.00
+ge_1200_bp,Holo3,1,Echinoidea,48,49,97.96
+ge_1200_bp,Holo3,1,Ophiuroidea,2,66,3.03
+ge_1200_bp,Holo3,1,All_non_target_Echinodermata,131,210,62.38
+ge_1200_bp,Holo3,2,Asteroidea,75,75,100.00
+ge_1200_bp,Holo3,2,Crinoidea,19,20,95.00
+ge_1200_bp,Holo3,2,Echinoidea,48,49,97.96
+ge_1200_bp,Holo3,2,Ophiuroidea,58,66,87.88
+ge_1200_bp,Holo3,2,All_non_target_Echinodermata,200,210,95.24

@@ -1,22 +1,31 @@
-# MiCucumber manuscript
+# MiCucumber
 
-Fei Xia, The University of Tokyo, xf@g.ecc.u-tokyo.ac.jp
+## Current working preprint · 27 December 2026
 
-## Working revision, 27 December 2026
+**MiCucumber, a set of mitochondrial PCR primers for metabarcoding environmental DNA from sea cucumbers: in silico coverage of 166 species across six orders**
 
-[Manuscript PDF](submission/MiCucumber_revision.pdf) · [Editable Word](submission/MiCucumber_revision.docx) · [Markdown](submission/MiCucumber_revision.md) · [Supplementary PDF](submission/Supplementary.pdf)
+Fei Xia · The University of Tokyo · [Working preprint citation](submission/MiCucumber.bib)
 
-See the [matched-panel comparison](../results/comparison_202612/README.md), [Fig. 2](submission/figures/Fig2.pdf) and [order panels](submission/figures/FigS6.png). The working manuscript and its accompanying files are in [submission/](submission/). Use the methods and denominators in that manuscript when interpreting its results.
+| Document | PDF | Word | Source |
+|---|---|---|---|
+| Main text | [Read](submission/MiCucumber_revision.pdf) | [Edit](submission/MiCucumber_revision.docx) | [Markdown](submission/MiCucumber_revision.md) |
+| Supporting Information S1 | [Read](submission/Supplementary.pdf) | [Edit](submission/Supplementary.docx) | [Markdown](submission/Supplementary.md) |
 
-- [Online Resource 1](submission/ESM_1.xlsx) contains 29 baseline primer pairs and original panel summaries.
-- [Online Resource 2](submission/ESM_2.xlsx) contains 66 named records for 61 distinct sequences. [SD](../sequences/SD.fasta) contains one forward and one reverse primer. [SD5](../sequences/SD5.fasta) contains two forward and three reverse primers.
-- [Online Resource 3](submission/Supplementary.pdf) provides supplementary analyses and figures.
-- [Fig. 1 A4](submission/figures/Fig1_A4.pdf) displays five 16S windows and [31 representatives](submission/figures/Fig1_representatives.csv).
-- [Cover letter](submission/Cover_letter.docx) is an editable draft.
+[Data S1](../Data_S1/) · [Primer pairs](submission/supplementary_primers.csv) · [All figures](submission/figures/) · [16S and 12S maps, A3](submission/MiCucumber_positions_A3.pdf) · [Order-level heatmaps](submission/figures/Fig3_by_order.pdf)
 
-From the repository root, run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to check the working revision and `shasum -a 256 -c publications/submission/SHA256SUMS_revision.txt` to verify the delivered files. See [project files](../PROJECT_FILES.md), [review methods](../scripts/review/README.md) and [figure inputs](../results/visualization/).
+This preprint uses a journal-style layout. The article combines a full-width abstract, justified columns and full-width tables. The large maps and heatmaps retain A3 pages. The preprint has not been peer reviewed.
 
-Run `python3 scripts/render_submission_figures.py` with NumPy, Matplotlib and Pillow to regenerate the main figures and Figs. S5–S6. The renderer uses Arial when available. Run `python3 publications/submission/build_docx.py` with Pandoc and python-docx to rebuild the editable documents. Set REVIEW_LINES=1 for manuscript line numbers. Export the Word files to PDF and inspect pagination before replacing the checked PDFs.
+### Rebuilding the working documents
+
+Run the following from `publications/submission/` with Pandoc, Python 3, python-docx, Pillow, pypdf, LibreOffice and Times New Roman installed. The build directories are ignored. Inspect pagination and the positions of the five figures before replacing a checked copy. Page breaks can vary with the installed fonts.
+
+```sh
+python3 build_docx.py
+soffice -env:UserInstallation="file://$PWD/profile" --headless --convert-to 'pdf:writer_pdf_Export:{"UseLosslessCompression":{"type":"boolean","value":"true"},"ReduceImageResolution":{"type":"boolean","value":"false"}}' --outdir docs docs/*.docx
+python3 build_pdf.py
+```
+
+The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place of the embedded previews. From the repository root run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to verify the working revision and `shasum -a 256 -c publications/submission/SHA256SUMS_revision.txt` to verify file digests.
 
 ## Archived preprint
 

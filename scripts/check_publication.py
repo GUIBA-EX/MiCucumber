@@ -44,11 +44,15 @@ for line in (root/c['fasta']).read_text().splitlines():
   assert key is not None;seqs[key]+=line.strip()
 for key,seq in seqs.items():assert seq and seq in flat and seq in paper,(key,'primer missing')
 catalogue={}
-for line in (root/'sequences/all_testing_primers.fasta').read_text().splitlines():
+for line in (root/'sequences/MiCucumber_XS-XL.fasta').read_text().splitlines():
  if line.startswith('>'):
   key=line[1:];assert key not in catalogue;catalogue[key]=''
  elif line.strip():catalogue[key]+=line.strip()
-for key,seq in seqs.items():assert catalogue.get(key)==seq,(key,'archived primer differs from linked catalogue')
+# The archived FASTA and both v1.8 documents are checked in full above.
+# Compare the 17 retained pairs using their versioned catalogue identifiers.
+shared=set(catalogue) & set(seqs)
+assert len(shared)==34
+for key in shared:assert catalogue[key]==seqs[key],(key,'retained primer differs from the archive')
 for i,page in enumerate(reader.pages):assert len((page.extract_text() or '').strip())>150 or len(page.images)>0,('near-empty page',i+1)
 # Figure captions must be visible as text, rather than only image alt attributes.
 for num in re.findall(r'\*\*Figure ([\d]+[a-z]?)\.',paper):assert f'Figure{num}.' in flat,num
