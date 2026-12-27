@@ -6,11 +6,11 @@
 
 MiCucumber 收录 17 对基础引物。16S 有 9 对，覆盖 XS 至 XL 五个长度组。12S 有 8 对候选引物，覆盖 XS 至 L 四个长度组。正文表 1 和表 2 共有 42 个命名条目，对应 39 条不同序列。
 
-[配对与参考产物长度](sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](sequences/all_testing_primers.fasta) · [CSV](sequences/all_testing_primers.csv) · [A3 位置图](publications/submission/MiCucumber_positions_A3.pdf) · [分目热图](publications/submission/figures/Fig3_by_order.pdf)
+[配对与参考产物长度](Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [A3 位置图](publications/submission/MiCucumber_positions_A3.pdf) · [分目热图](publications/submission/figures/Fig3_by_order.pdf)
 
 ## 全球协作测试
 
-欢迎各地研究团队在同一批样品中优先比较 S、[SD](sequences/SD.fasta) 和 [SD5](sequences/SD5.fasta)，分享检出、漏检及非目标结果，为后续修订提供依据。S 为非简并单对，SD 为简并单对，SD5 在 SD 基础上增加三条引物。三组引物的短 16S 条形码边界相同。讨论 4.1 提出了跨地区比较建议。我们也欢迎分类学家和博物馆合作扩充有凭证标本的区域参考库。
+欢迎各地研究团队在同一批样品中优先比较 S、[SD](Data_S1/sequences/SD.fasta) 和 [SD5](Data_S1/sequences/SD5.fasta)，分享检出、漏检及非目标结果，为后续修订提供依据。S 为非简并单对，SD 为简并单对，SD5 在 SD 基础上增加三条引物。三组引物的短 16S 条形码边界相同。讨论 4.1 提出了跨地区比较建议。我们也欢迎分类学家和博物馆合作扩充有凭证标本的区域参考库。
 
 ## 16S 参考序列匹配
 
@@ -26,9 +26,9 @@ MiCucumber 收录 17 对基础引物。16S 有 9 对，覆盖 XS 至 XL 五个�
 
 最多 1 个错配时，S 和 SD 共有 4 种匹配。SD5 覆盖 SD 的全部 24 种及 S 的 26 种中的 24 种。最多 2 个错配时，SD5 和 LD 两次独立搜索去重后合计覆盖 174 种中的 166 种，分属六个目。LD 额外覆盖的 8 种中有 7 种属于 Elasipodida。两组均未匹配无足目的 5 种。将引物首个 5′ 碱基排除在计分之外，SD5 非目标匹配由 3 个增至 261 个。
 
-SD5 的 490 种不同条形码中有 480 种只对应一个种名，158 个物种中有 19 个共享条形码。对 455 个共同登录号进行[配对比较](results/revision/shared_pairs.csv)时，SD、SD5 和 LD 仍有相同的 7 对物种共享条形码。
+SD5 的 490 种不同条形码中有 480 种只对应一个种名，158 个物种中有 19 个共享条形码。对 455 个共同登录号进行[配对比较](Data_S1/results/revision/shared_pairs.csv)时，SD、SD5 和 LD 仍有相同的 7 对物种共享条形码。
 
-[全部比较](results/comparison_202612/) · [交集与敏感性分析](results/revision/) · [参考矩阵](Data_S1/figures/reference_matrices/)
+[全部比较](Data_S1/results/comparison_202612/) · [交集与敏感性分析](Data_S1/results/revision/) · [参考矩阵](Data_S1/figures/reference_matrices/)
 
 ![图 2　五组 16S 引物的目标和非目标匹配](publications/submission/figures/Fig2.png)
 

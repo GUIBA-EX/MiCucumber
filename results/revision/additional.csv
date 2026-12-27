@@ -1,9 +1,0 @@
-assay,name_on_full_panel,total,exact,le1,le2
-16S S,True,16,0,1,5
-16S S,False,15,0,0,3
-16S SD,True,16,0,2,9
-16S SD,False,15,0,2,12
-16S SD5,True,16,0,6,11
-16S SD5,False,15,0,3,12
-16S LD,True,16,2,5,8
-16S LD,False,15,0,0,8

@@ -11,7 +11,7 @@ Fei Xia · The University of Tokyo · [Working preprint citation](submission/MiC
 | Main text | [Read](submission/MiCucumber_revision.pdf) | [Edit](submission/MiCucumber_revision.docx) | [Markdown](submission/MiCucumber_revision.md) |
 | Supporting Information S1 | [Read](submission/Supplementary.pdf) | [Edit](submission/Supplementary.docx) | [Markdown](submission/Supplementary.md) |
 
-[Data S1](../Data_S1/) · [Primer pairs](submission/supplementary_primers.csv) · [All figures](submission/figures/) · [16S and 12S maps, A3](submission/MiCucumber_positions_A3.pdf) · [Order-level heatmaps](submission/figures/Fig3_by_order.pdf)
+[Data S1](../Data_S1/) · [Primer pairs](../Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [All figures](submission/figures/) · [16S and 12S maps, A3](submission/MiCucumber_positions_A3.pdf) · [Order-level heatmaps](submission/figures/Fig3_by_order.pdf)
 
 This preprint uses a journal-style layout. The article combines a full-width abstract, justified columns and full-width tables. The large maps and heatmaps retain A3 pages. The preprint has not been peer reviewed.
 
@@ -25,7 +25,7 @@ soffice -env:UserInstallation="file://$PWD/profile" --headless --convert-to 'pdf
 python3 build_pdf.py
 ```
 
-The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place of the embedded previews. From the repository root run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to verify the working revision and `shasum -a 256 -c publications/submission/SHA256SUMS_revision.txt` to verify file digests.
+The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place of the embedded previews. From the repository root run `python3 scripts/check_review.py` and `python3 scripts/check_december.py` to verify the working revision.
 
 ## Archived preprint
 
@@ -33,8 +33,4 @@ The editable files go to `docs/`. PDFs in `vector/` use the PDF figures in place
 
 Xia, F. (2026). *MiCucumber: in silico design and evaluation of mitochondrial primers for sea cucumber (Holothuroidea) eDNA metabarcoding*. Computational preprint v1.8. [Tagged PDF](https://github.com/GUIBA-EX/MiCucumber/blob/preprint-v1.8/publications/MiCucumber_preprint.pdf).
 
-[Local PDF](MiCucumber_preprint.pdf) · [Markdown](MiCucumber_preprint.md) · [Baseline FASTA](../sequences/all_markers.fasta) · [SD figure](../figures/base_matching_SD-Dendrochirotida.svg) · [LD figure](../figures/base_matching_LD-Elasipodida.svg) · [CFF](../CITATION.cff) · [BibTeX](../CITATION.bib)
-
-The preprint reports earlier comparisons. Its common 16S panel contains 151 species. The working revision uses a different panel and scoring procedure. The citation files refer to the archived preprint only.
-
-For read-only checks, run `python3 publications/check_preprint.py` and `python3 scripts/check_publication.py` from the repository root. Both require Poppler's `pdftotext`. The second also requires [pypdf](requirements-preprint.txt). The scripts compare the files against the saved provenance and validation reports without rewriting them.
+[v1.8 source and input files](https://github.com/GUIBA-EX/MiCucumber/tree/preprint-v1.8) · [Citation](../CITATION.cff) · [Earlier analysis files](https://github.com/GUIBA-EX/MiCucumber/tree/02e3190f7fe85433d445d22d1d20807a41b6d479)

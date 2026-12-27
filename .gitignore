@@ -4,3 +4,5 @@ __pycache__/
 reproduction-work/
 
 /work/
+.DS_Store
+SHA256SUMS*

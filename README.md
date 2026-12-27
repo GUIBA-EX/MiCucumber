@@ -8,7 +8,7 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 [简体中文项目简介](README.zh-CN.md) · [PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite this revision](publications/submission/MiCucumber.bib)
 
-**Primers** · [Pairs and lengths](sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](sequences/all_testing_primers.fasta) · [CSV](sequences/all_testing_primers.csv) · [SD](sequences/SD.fasta) · [SD5](sequences/SD5.fasta)
+**Primers** · [Pairs and lengths](Data_S1/sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [SD](Data_S1/sequences/SD.fasta) · [SD5](Data_S1/sequences/SD5.fasta)
 
 **Contents** · [Abstract](#abstract) · [Introduction](#1-introduction) · [Methods](#2-materials-and-methods) · [Results](#3-results) · [Discussion](#4-discussion) · [Conclusions](#5-conclusions) · [References](#references) · [Project resources](#project-resources)
 
@@ -261,7 +261,7 @@ Yang, Q., Q. Lin, J. Wu, et al. 2019. “The Complete Mitochondrial Genome Seque
 
 ## Project resources
 
-[Full results](results/comparison_202612/) · [Overlap and sensitivity](results/revision/) · [Shared species pairs](results/revision/shared_pairs.csv) · [Reference matrices](Data_S1/figures/reference_matrices/)
+[Full results](Data_S1/results/comparison_202612/) · [Overlap and sensitivity](Data_S1/results/revision/) · [Shared species pairs](Data_S1/results/revision/shared_pairs.csv) · [Reference matrices](Data_S1/figures/reference_matrices/)
 
 [A3 maps](publications/submission/MiCucumber_positions_A3.pdf) · [Heatmaps by order](publications/submission/figures/Fig3_by_order.pdf) · [Supporting Information in Word](publications/submission/Supplementary.docx)
 

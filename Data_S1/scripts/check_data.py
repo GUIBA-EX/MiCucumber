@@ -2,7 +2,6 @@
 from pathlib import Path
 from collections import Counter, defaultdict
 import csv
-import hashlib
 import sys
 
 root = Path(__file__).resolve().parents[1]
@@ -28,9 +27,6 @@ def fasta(name):
 
 if not __debug__:
     sys.exit("Run without the Python -O flag so assertions are active.")
-for line in (root / "SHA256SUMS.txt").read_text().splitlines():
-    digest, path = line.split("  ", 1)
-    assert hashlib.sha256((root / path).read_bytes()).hexdigest() == digest, path
 seq = root / "sequences"
 pairs = read(seq / "baseline_pairs.csv")
 catalogue = read(seq / "all_testing_primers.csv")

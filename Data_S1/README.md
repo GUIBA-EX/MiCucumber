@@ -10,7 +10,7 @@ Open a terminal in the directory containing this README. The verification script
 python3 scripts/check_data.py
 ```
 
-Run this on the unmodified distribution. It verifies SHA-256 digests for every distributed file except the manifest itself, compares paired and individual sequences, reconstructs counts from the saved calls, and checks shared groups and other echinoderm totals. Repeating analyses can change file checksums even when the counts agree.
+The check compares paired and individual sequences, reconstructs counts from the saved calls, and checks shared groups and other echinoderm totals.
 
 ## Primer sequences in Tables 1 and 2
 

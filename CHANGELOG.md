@@ -1,5 +1,9 @@
 # MiCucumber changelog
 
+## Repository layout
+
+The active preprint, figures and supporting information live in `publications/`. Data S1 is the single source for sequence downloads, analysis inputs and results. [Previous layout and retired files](https://github.com/GUIBA-EX/MiCucumber/tree/02e3190f7fe85433d445d22d1d20807a41b6d479).
+
 ## Working revision · 27 December 2026
 
 - Integrate the 16S and 12S preprint, editable supporting information, full-size maps and identity matrices. Preserve the archived v1.8 publication.

@@ -1,17 +1,3 @@
 *.pdf binary
-
-# Keep empty terminal fields in tab-separated scan outputs.
-markers/**/*.tsv whitespace=-blank-at-eol
-
-# This upstream result table uses CRLF.
-results/complementarity/coi_worms_panel.csv whitespace=cr-at-eol
-
-# Preserve the exact bytes of files in the revision manifests.
-Data_S1/** -text
-publications/submission/** -text
-sequences/*.csv -text
-sequences/*.fasta -text
-results/comparison_202612/** -text
-results/revision/** -text
 *.csv whitespace=cr-at-eol
 *.fasta whitespace=cr-at-eol
