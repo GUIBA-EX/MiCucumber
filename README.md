@@ -6,8 +6,6 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 *Correspondence* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-*Working preprint, 27 December 2026. Not peer reviewed.*
-
 [简体中文项目简介](README.zh-CN.md) · [PDF](publications/submission/MiCucumber_revision.pdf) · [Word](publications/submission/MiCucumber_revision.docx) · [Source](publications/submission/MiCucumber_revision.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite this revision](publications/submission/MiCucumber.bib)
 
 **Primers** · [Pairs and lengths](sequences/MiCucumber_pairs_with_spans.csv) · [FASTA](sequences/all_testing_primers.fasta) · [CSV](sequences/all_testing_primers.csv) · [SD](sequences/SD.fasta) · [SD5](sequences/SD5.fasta)
