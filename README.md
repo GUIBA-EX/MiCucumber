@@ -16,23 +16,23 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 ## Abstract
 
-We developed MiCucumber, a set of 17 mitochondrial 16S and 12S primer pairs for metabarcoding environmental DNA (eDNA) from sea cucumbers (Holothuroidea). In an in silico analysis of 174 species, we compared three primer sets flanking the same short 16S barcode. With up to one mismatch per primer, the non-degenerate pair S and the degenerate pair SD matched 26 and 24 species, respectively, with four in common. Adding three primers to SD increased coverage to 84 species, mainly in Holothuriida and Dendrochirotida. Neither SD nor the five-primer pool (SD5) matched any of 118,998 non-target species labels in MIDORI2 at this threshold. With up to two mismatches per primer, SD5 matched 158 species and three non-target labels. Excluding the first 5′ base of each primer from scoring raised these counts to 160 and 261, respectively. Under full-length scoring, a separate search with the long 16S primer set (LD) added eight species, including seven Elasipodida. Together, SD5 and LD covered 166 of 174 species (95.4%) across six orders and matched 48 non-target labels. Of 490 distinct SD5 barcodes, 480 (98.0%) occurred under a single species name, yet 19 of 158 species (12.0%) shared a barcode. We recommend testing S, SD and SD5 in parallel and working with taxonomists to expand regional libraries of voucher-linked sequences.
+Sea cucumbers that burrow in sediment can escape visual surveys, and closely related species are often difficult to distinguish. We developed MiCucumber, a set of 17 mitochondrial 16S and 12S primer pairs for environmental DNA (eDNA) metabarcoding of sea cucumbers (Holothuroidea). Our in silico comparison of three primer sets flanking the same short 16S barcode included 174 species. With up to one mismatch per primer, the non-degenerate pair S and the degenerate pair SD matched 26 and 24 species, respectively, with only four in common. Adding three primers to SD increased coverage to 84 species, mainly in Holothuriida and Dendrochirotida. The resulting five-primer pool (SD5) matched none of the 118,998 non-target species labels in MIDORI2 at this threshold. With up to two mismatches per primer, SD5 matched 158 sea cucumber species and three non-target labels. A separate search with the longer 16S primer set LD added eight species, seven of them in Elasipodida. Together, SD5 and LD matched 166 of 174 species (95.4%) across six orders and 48 non-target labels. Among 455 accessions compared directly, LD distinguished more sequence variants than SD5, but the same seven species pairs shared barcodes with both sets. We recommend field comparisons of S, SD and SD5 in collaboration with taxonomists who can verify species identifications and expand regional reference libraries.
 
 **Keywords** Holothuroidea · environmental DNA · metabarcoding · mitochondrial DNA · primer specificity · DNA barcoding
 
 ## 1 Introduction
 
-The sandfish *Holothuria scabra* burrows into sediment and can easily escape a diver’s notice. Around Weizhou Island, China, E et al. (2023) used environmental DNA (eDNA) to map its distribution and assess the effects of releasing juveniles. To extend this approach to whole assemblages, we need to recognise many species in the same sample, often without knowing in advance which ones live there.
+The sandfish *Holothuria scabra* burrows into sediment, where divers can easily overlook it. Around Weizhou Island, China, E et al. (2023) used environmental DNA (eDNA) to map its distribution and assess the effects of releasing juveniles. Extending such surveys to a whole assemblage requires a way to recognise several species in a single sample. With eDNA metabarcoding, the DNA that sea cucumbers shed into seawater could reveal which species occur together at a site.
 
-In an eDNA survey of the Venice Lagoon, Martino et al. (2025) detected eight of the 15 echinoderm species known to occur there. Three of the seven missing species were sea cucumbers for which GenBank held no 16S reference sequence at the time. Even where reference material is available, closely related sea cucumbers can be difficult to distinguish (Uthicke et al. 2010, Lizano et al. 2024).
+Primer choice influences which species an eDNA survey recovers (Chen et al. 2025). Taxon-specific primers have enabled surveys of fishes, corals and cetaceans in seawater containing DNA from many other organisms (Miya et al. 2015, McCartin et al. 2024, Ushio et al. 2025). Primers for sea cucumbers must accommodate sequence variation across the seven orders of Holothuroidea (Miller et al. 2017) while limiting amplification of DNA from other animals.
 
-Primer choice also shapes the species list (Chen et al. 2025). Taxon-specific primers help recover DNA from fishes, corals or cetaceans amid DNA from other organisms (Miya et al. 2015, McCartin et al. 2024, Ushio et al. 2025). Previous comparisons of echinoderm barcodes identified several candidate regions for sea cucumbers (Licuanan and Matias 2022). Within each region, primers must accommodate sequence variation across seven orders (Miller et al. 2017). Moving the primers to more conserved sites can also change which variable sites lie within the barcode (Ficetola et al. 2010).
+Assigning a sequence to a species also requires a reference library. In the Venice Lagoon, Martino et al. (2025) detected eight of the 15 echinoderm species known from the area. Among the species they missed were three sea cucumbers for which GenBank then lacked 16S sequences. Even with specimens available for comparison, closely related sea cucumbers can be difficult to distinguish (Uthicke et al. 2010, Lizano et al. 2024).
 
-Here we introduce MiCucumber, a set of mitochondrial 16S and 12S primers (Tables 1 and 2). We compared three primer sets flanking the same short 16S barcode in reference sequences from 174 species. This comparison allowed us to ask how much coverage could change without altering the barcode itself. We also assessed matches to other animals and the ability of a longer, overlapping region to distinguish species.
+Several mitochondrial regions have been proposed as barcodes for sea cucumbers (Licuanan and Matias 2022). Moving a primer to a more conserved site can change both the species it matches and the variable sites included in the barcode (Ficetola et al. 2010). We therefore asked how far we could extend species coverage while keeping the barcode itself unchanged.
 
-We invite researchers worldwide to test MiCucumber against their local faunas and use the results to guide further revisions.
+Here we describe MiCucumber, a set of mitochondrial 16S and 12S primers (Tables 1 and 2). We compared three sets flanking the same short 16S barcode in 174 sea cucumber species. We then asked whether a longer, overlapping region covered additional species or distinguished species that shared the short barcode. We invite researchers worldwide to test MiCucumber against local species inventories and help refine the primers as regional results become available.
 
-**Table 1.** MiCucumber primer pairs by gene and size class. Product lengths include both primers and refer to the mitochondrial genome of *Apostichopus japonicus* (AB525437.1).
+**Table 1.** MiCucumber primer pairs for mitochondrial 16S and 12S. Product lengths include both primers and refer to the mitochondrial genome of *Apostichopus japonicus* (AB525437.1).
 
 | Gene | Class | Pair | Forward (5′–3′) | Reverse (5′–3′) | bp |
 | --- | --- | --- | --- | --- | --- |
@@ -54,9 +54,9 @@ We invite researchers worldwide to test MiCucumber against their local faunas an
 | 12S | L | L | AACACCAGAGCAGTACGGCT | GCGATGTGTGCGCATTCTAGAG | 346 |
 | 12S | L | LD | AACACCAGAGYAGTACRGYT | GCGATGTGTGCRYATTYTAGAG | 346 |
 
-XS, S, M, L and XL indicate relative product lengths within each gene. D denotes a degenerate alternative. The single 16S XS pair also contains an ambiguity code. Table 3 gives 16S coverage, and Fig. S2 shows the positions of the candidate 12S primers.
+XS, S, M, L and XL indicate relative product lengths within each gene. D identifies the degenerate alternative to a primer pair. The 16S XS pair also contains an ambiguity code. Table 3 summarises 16S coverage. Figure S2 shows the 12S primer sites.
 
-**Table 2.** Components of the 16S SD5 pool (first five rows) and lineage-specific primers (last three rows). F and R denote forward and reverse primers, respectively.
+**Table 2.** The five primers in the 16S SD5 pool (rows 1–5) and three primers for individual sea cucumber lineages (rows 6–8). F and R indicate forward and reverse primers.
 
 | 16S set | Primer | Sequence (5′–3′) | Role or lineage |
 | --- | --- | --- | --- |
@@ -69,57 +69,57 @@ XS, S, M, L and XL indicate relative product lengths within each gene. D denotes
 | LD | F | GGACCTGTATGAATGGCTTTTCAT | Synallactida, alternative |
 | LD | F | AAACTAGTATGAATGGCTTTTCAT | Elasipodida, included in LD |
 
-F0 and R0 are the two primers in SD (Table 1). The 42 entries in Tables 1 and 2 correspond to 39 distinct sequences (Data S1, FASTA and CSV). Tables 3 and S3 report coverage for the full pool and its subsets.
+F0 and R0 are the forward and reverse primers of SD (Table 1). The 42 entries in Tables 1 and 2 represent 39 distinct sequences (Data S1). Tables 3 and S3 give the coverage of SD5 and its subsets.
 
 ## 2 Materials and methods
 
-### 2.1 Primer catalogue and reference sequences
+### 2.1 Primer sets and reference sequences
 
-MiCucumber comprises nine primer pairs for mitochondrial 16S ribosomal RNA and eight for 12S (Table 1). In *Apostichopus japonicus* (AB525437.1), predicted products span 191–396 bp for 16S (XS to XL) and 176–346 bp for 12S (XS to L). Figures 1 and S2 show primer positions and nucleotide frequencies for each gene.
+MiCucumber includes nine primer pairs for the mitochondrial 16S rRNA gene and eight for 12S (Table 1). In *Apostichopus japonicus* (AB525437.1), predicted products span 191–396 bp for 16S and 176–346 bp for 12S (Figs. 1 and S2). We assessed coverage and barcode sharing for 16S.
 
-Of 1,848 public 16S records, 253 lacked a species identification, 83 lacked an evaluable window and six had unresolved names (Supporting Information, Section S1). Within species, we ranked the 1,506 eligible records by the number of complete windows, sequence ambiguity and alignment coverage. We selected one representative for each of 174 species without using primer mismatches as a criterion.
+Of 1,848 public 16S records, 253 lacked a species identification, 83 lacked a region suitable for comparison and six had unresolved names (Section S1). We ranked the 1,506 eligible records within species by the number of complete regions, sequence ambiguity and alignment coverage. This gave one representative per species (174 in total), selected independently of primer mismatches.
 
-We aligned the sequences with MAFFT (Katoh and Standley 2013) and mapped each window to the 16S sequence of AB525437.1 (Fig. 1). A complete binding site spanned both boundaries, covered at least 90% of the reference site and contained no ambiguous bases. For primer pools, we used the outermost boundaries of the component sites.
+We aligned sequences with MAFFT (Katoh and Standley 2013) and mapped primer sites to AB525437.1 (Fig. 1). A complete site spanned both boundaries, covered at least 90% of the reference site and contained no ambiguous bases. For pools, we used the outermost boundaries of the component sites.
 
-### 2.2 Short and long 16S primer sets
+### 2.2 Short and long 16S regions
 
-The non-degenerate pair S and the degenerate pair SD differ in sequence but flank the same 178 bp insert on AB525437.1 (positions 978–1155). SD5 combines SD with one additional forward primer and two additional reverse primers (Table 2). All six forward–reverse combinations retain the same barcode boundaries. The long primer set LD includes a supplementary forward primer for Elasipodida and flanks a partly overlapping region (positions 892–1151).
+The non-degenerate pair S and the degenerate pair SD flank the same 178 bp barcode in AB525437.1 (positions 978–1155). SD5 combines SD with one additional forward and two additional reverse primers (Table 2). All six combinations retain the same barcode boundaries. LD includes an additional forward primer for Elasipodida and flanks a longer, partly overlapping barcode (positions 892–1151).
 
-We selected SD5 using 169 species from six orders and included five Apodida in the final evaluation. Selection criteria included matches at the three terminal 3′ bases and coverage at zero or one mismatch per primer. We also considered matches to 31 additional accessions and to non-target sequences in MIDORI2 (Section S2). We estimated melting temperatures with Primer3 (Untergasser et al. 2012) and assessed each SD5 primer’s contribution by omitting it in turn (Tables S1 and S3).
+We selected SD5 using 169 species in six orders and added five Apodida for the final evaluation. We considered matches at the three terminal 3′ bases, coverage at zero or one mismatch per primer, and matches to 31 additional accessions and non-target sequences in MIDORI2 (Section S2). We estimated melting temperatures with Primer3 (Untergasser et al. 2012) and assessed each SD5 primer’s contribution by omitting it in turn (Tables S1 and S3).
 
-We compared SD, SD5 and LD with hol.11 (Licuanan and Matias 2022) and Holo3 ([Manuputty et al. 2026, preprint](https://doi.org/10.3897/arphapreprints.e227713)). Eight representatives lacked a complete hol.11 reverse binding site, leaving 166 species for the five-way comparison (Table S2). We used S as a baseline for comparisons within Holothuroidea.
+We compared SD, SD5 and LD with hol.11 (Licuanan and Matias 2022) and Holo3 ([Manuputty et al. 2026, preprint](https://doi.org/10.3897/arphapreprints.e227713)). Eight representatives lacked a complete hol.11 reverse primer site, leaving a common panel of 166 species for the five sets (Table S2). S provided a baseline for comparisons within Holothuroidea.
 
-### 2.3 Target and non-target matching
+### 2.3 Target and non-target matches
 
-We searched both strands for linked, full-length primer matches with Cutadapt 5.0 (Martin 2011). We applied three mismatch limits per primer (0, ≤1 and ≤2), weighting all positions equally and counting compatible degenerate bases as matches. We excluded alignments with indels and required a product of 150–500 bp with at least 50 bp between the primers. Each accession counted once per primer set at each threshold. We repeated the SD and SD5 searches excluding the first 5′ base of each primer from scoring.
+We searched both strands for paired, full-length matches with Cutadapt 5.0 (Martin 2011). We set the mismatch limit per primer to 0, 1 or 2. All positions carried equal weight, and compatible degenerate bases counted as matches. We excluded alignments with indels and required products of 150–500 bp with at least 50 bp between primers. Each accession counted once per set at each threshold. We repeated the SD and SD5 searches without scoring each primer’s first 5′ base.
 
-We screened SD, SD5, LD and the two published pairs against mitochondrial 16S sequences in MIDORI2 GB273 (Leray et al. 2022). We retained the longest record per species label, taking the first in a tie. We counted matches outside Holothuroidea, tallied other echinoderms separately and repeated the screen for records ≥1,200 bp (Tables S4 and S5). Combined counts include each species or label once across the separate SD5 and LD searches.
+We screened SD, SD5, LD and the two reference pairs against mitochondrial 16S sequences in MIDORI2 GB273 (Leray et al. 2022). We retained the longest record per species label, taking the first in a tie. We counted matches outside Holothuroidea, tallied other echinoderms separately and repeated the screen for records ≥1,200 bp (Tables S4 and S5). Combined counts include each species or label once across the separate SD5 and LD searches.
 
 ![MiCucumber 16S windows](publications/submission/figures/Fig1.png)
 
-**Fig. 1.** Five 16S windows in *Apostichopus japonicus* (AB525437.1). Arrows mark forward (F) and reverse (R) primer sites. The 31 examples span 21 families and seven orders. Colours show the frequency of each displayed base among all 174 representatives. Gaps count towards the denominator, so partial sequences can lower frequencies near the ends of the alignment. White indicates gaps or ambiguous bases.
+**Fig. 1.** Positions of the five MiCucumber 16S regions in *Apostichopus japonicus* (AB525437.1). Arrows indicate forward (F) and reverse (R) primer sites. The 31 sequences shown represent 21 families across seven orders. Colours indicate the frequency of each nucleotide at that position among all 174 representatives. The denominator includes gaps, so frequencies can decline towards the ends of partial sequences. White denotes gaps or ambiguous bases.
 
-### 2.4 Barcode comparisons
+### 2.4 Barcode sharing and sequence identity
 
-We searched all 1,848 records at the two-mismatch limit and retained unambiguous inserts from records identified to species. We counted inserts unique to one species name and species sharing at least one insert. We repeated the counts without one accession reported under two names (Section S4). To compare shared barcodes across regions, we restricted the analysis to accessions common to all five sets in Fig. 2. We calculated pairwise identity from aligned inserts, one per matched representative, omitting sites with a gap in either sequence.
+For the barcode analysis, we searched all 1,848 records with up to two mismatches per primer. We retained unambiguous sequences between the primers from records identified to species. We counted barcodes unique to one name and species sharing at least one barcode, then repeated the counts without one accession reported under two names (Section S4). We compared regions using accessions matched by all five sets in Fig. 2. Pairwise identity calculations used one aligned barcode per matched representative and excluded positions with gaps in either sequence.
 
 ## 3 Results
 
-### 3.1 Species coverage of the short and long 16S regions
+### 3.1 Species coverage of the 16S primer sets
 
-S and SD5 each matched five species exactly, with no overlap. SD had no exact matches (Table 3). At the one-mismatch limit, S matched 26 species and SD matched 24, with four in common. SD5 matched 84 species, including all 24 covered by SD and 24 of the 26 covered by S. Relative to SD, SD5 added 35 Holothuriida, 23 Dendrochirotida and two Synallactida. Among the 31 additional accessions, S matched one, SD four and SD5 nine (Table S2).
+S and SD5 each matched five species exactly, with no overlap. SD had no exact matches (Table 3). With up to one mismatch per primer, S matched 26 species and SD matched 24, with four in common. SD5 matched 84 species, including all those matched by SD and all but two matched by S. Of these 84 species, 40 matched neither S nor SD (Data S1). Relative to SD, SD5 added 35 Holothuriida, 23 Dendrochirotida and two Synallactida. Of the 31 additional accessions, S matched one, SD four and SD5 nine (Table S2).
 
-At the same threshold, LD added 21 Holothuriida and six Elasipodida to the species covered by SD5. With up to two mismatches per primer, SD5 matched 158 species and LD matched 99, with 91 in common. LD added seven Elasipodida and one Holothuriida, bringing the total to 166 of 174 species (95.4%) across six orders. Neither primer set matched any of the five Apodida (Fig. S1).
+At the same threshold, LD added 21 Holothuriida and six Elasipodida to the species matched by SD5. With up to two mismatches per primer, SD5 matched 158 species and LD matched 99. The two sets shared 91 species. The eight species unique to LD comprised seven Elasipodida and one Holothuriida, bringing combined coverage to 166 of 174 species (95.4%) across six orders. Neither set matched any of the five Apodida (Fig. S1).
 
-Among the 166 species with complete sites for all five primer sets, SD matched 127, SD5 matched 155 and LD matched 92 at the two-mismatch limit. The corresponding counts for hol.11 and Holo3 were 163 and 166 (Fig. 2A). Together, SD5 and LD covered 158 of these 166 species (95.2%).
+On the common panel of 166 species, SD, SD5 and LD matched 127, 155 and 92 species, respectively, at the two-mismatch limit. Together, SD5 and LD matched 158 of these species (95.2%). The two reference pairs, hol.11 and Holo3, matched 163 and 166 species, respectively (Fig. 2A).
 
 ![Target coverage and non-target matches](publications/submission/figures/Fig2.png)
 
-**Fig. 2.** Target coverage and non-target matches for five 16S primer sets. (A) Species coverage on the common panel of 166 species with complete binding sites for all five sets. (B) Matches among 118,998 non-target species labels in MIDORI2 GB273. The vertical axis shows log₁₀(count + 1), with tick labels in the original units. Lines connect the three mismatch limits for each primer set.
+**Fig. 2.** Matches to sea cucumbers and other animals for five 16S primer sets. (A) Coverage of the 166 species with complete binding sites for all five sets. (B) Matches among 118,998 non-target species labels in MIDORI2 GB273. The vertical axis in B shows log₁₀(count + 1), with tick labels in the original units. Lines connect the three mismatch limits for each set.
 
 ### 3.2 Non-target matches and sensitivity to scoring
 
-**Table 3.** Matches among 174 target species and 118,998 non-target labels under full-length scoring. Percentages refer to target species. With up to one mismatch per primer, SD, SD5 and LD matched no non-target labels. The final row counts each species or label once across the SD5 and LD searches.
+**Table 3.** Coverage of 174 sea cucumber species and matches among 118,998 non-target labels. Percentages refer to the 174 species. With up to one mismatch per primer, SD, SD5 and LD matched no non-target labels. The last row counts each species or label once across the two searches. All counts use full-length primer matches.
 
 | 16S formulation | Exact | ≤1 mismatch | ≤2 mismatches | Non-targets (≤2) |
 | --- | ---: | ---: | ---: | ---: |
@@ -129,19 +129,19 @@ Among the 166 species with complete sites for all five primer sets, SD matched 1
 | LD | 29 (16.7%) | 66 (37.9%) | 99 (56.9%) | 45 |
 | SD5 or LD | 31 (17.8%) | 111 (63.8%) | 166 (95.4%) | 48 |
 
-At the two-mismatch limit, SD matched the barnacle *Capitulum mitella* and the bivalve *Chionopsis intapurpurea*. SD5 matched both species and a second bivalve, *Tapes platyptycha*. LD matched 39 arthropod and six chordate labels, bringing the combined SD5 and LD count to 48. None of the three sets matched any of the 1,079 other echinoderm labels (Tables S4 and S5).
+With up to two mismatches per primer, SD matched the barnacle *Capitulum mitella* and the bivalve *Chionopsis intapurpurea*. SD5 also matched a second bivalve, *Tapes platyptycha*. LD matched 39 arthropod and six chordate labels, bringing the total for SD5 and LD to 48. None of the three sets matched any of the 1,079 echinoderm labels outside Holothuroidea (Tables S4 and S5).
 
-At the same limit, hol.11 matched 49,352 non-target labels and Holo3 matched 34,148 (Fig. 2B). Among the 33,551 non-target records at least 1,200 bp long, hol.11 matched 20,808, Holo3 matched 16,045 and SD5 matched one (Table S4).
+At this threshold, hol.11 matched 49,352 non-target labels and Holo3 matched 34,148 (Fig. 2B). Restricting the comparison to the 33,551 non-target records at least 1,200 bp long gave 20,808 matches for hol.11, 16,045 for Holo3 and one for SD5 (Table S4).
 
-At the one-mismatch limit, removing F29, R14 or R83 from SD5 reduced coverage from 84 species to 51, 57 or 83, respectively (Table S3). At the two-mismatch limit, excluding the first 5′ base of each primer from scoring increased target matches from 158 to 160. Non-target matches rose from three to 261 under the same rule.
+At the one-mismatch limit, omitting F29, R14 or R83 from SD5 reduced coverage from 84 of the 174 species to 51, 57 or 83, respectively (Table S3). At the two-mismatch limit, excluding each primer’s first 5′ base from scoring increased the number of sea cucumber matches from 158 to 160. Non-target matches rose from three to 261.
 
 ### 3.3 Barcode sharing among species
 
-S, SD and SD5 yielded 379, 427 and 490 distinct barcodes, respectively (Table S6). The 1,351 SD5 records covered 158 species, including 65 with a single record. Of the 490 barcodes, 480 (98.0%) occurred under a single species name. The ten shared barcodes accounted for 87 records and involved 19 of the 158 species (12.0%). Figure 3 shows pairwise sequence identity within each of the six orders.
+S, SD and SD5 yielded 379, 427 and 490 distinct barcodes, respectively (Table S6). The 1,351 SD5 records represented 158 species, including 65 with a single record. Of the 490 barcodes, 480 (98.0%) occurred under a single species name. The ten shared barcodes occurred in 87 records and involved 19 of the 158 species (12.0%). Figure 3 shows pairwise sequence identity within each order.
 
-All five primer sets in Fig. 2 matched a common set of 455 accessions from 75 species. On these accessions, LD yielded 270 distinct barcodes, compared with 230 each for SD and SD5. The same seven pairs of species shared barcodes with SD, SD5 and LD, involving 13 species in total (Table 4).
+A total of 455 accessions from 75 species matched all five sets in Fig. 2. For these accessions, LD yielded 270 distinct barcodes, compared with 230 each for SD and SD5. The same seven pairs of species shared barcodes with SD, SD5 and LD, involving 13 species in all (Table 4).
 
-**Table 4.** Barcode sharing among 75 species represented by 455 accessions common to all five primer sets in Fig. 2. Each distinct insert counts once. The last column gives the fraction of species sharing at least one insert with another species.
+**Table 4.** Barcode sharing among 75 species represented by the 455 accessions matched by all five sets in Fig. 2. Each distinct sequence between the primers counts once. The last column gives the proportion of species sharing at least one barcode with another species.
 
 | Formulation | Distinct inserts | One species name | Multiple names | Species sharing an insert |
 | --- | --- | --- | --- | --- |
@@ -153,45 +153,45 @@ All five primer sets in Fig. 2 matched a common set of 455 accessions from 75 sp
 
 ![Within-order SD5 sequence identities](publications/submission/figures/Fig3.png)
 
-**Fig. 3.** Pairwise sequence identity of SD5 inserts from the 158 species matched in the full panel of 174. Both axes follow the same taxonomic order. Solid boxes delimit families and dashed boxes delimit genera, following McCartin et al. (2024). Labels identify the most widely represented families in each order. All six panels use the same scale (50–100%).
+**Fig. 3.** Pairwise identity of SD5 barcodes within six sea cucumber orders. Each panel includes one sequence per species matched with up to two mismatches per primer (158 species in total). Both axes follow the same taxonomic order. Solid and dashed boxes delimit families and genera, respectively (McCartin et al. 2024). Labels identify the most widely represented families. All panels use the same scale (50–100%).
 
 ## 4 Discussion
 
-### 4.1 Which species does SD5 add?
+### 4.1 Species coverage and specificity
 
-The two short primer pairs, S and SD, gave similar species counts but quite different species lists. With up to one mismatch per primer, S matched 26 species and SD matched 24, with only four in common. Both flank the same barcode, so variation at the binding sites alone accounts for this difference. Of the 84 species matched by SD5, 40 were absent from both lists (Data S1). Most of the gain over SD came from Holothuriida and Dendrochirotida.
+S and SD matched almost equal numbers of species at the one-mismatch limit, yet only four species matched both pairs. Because the barcode boundaries were identical, this difference arose at the primer binding sites. SD5 extended coverage well beyond either pair, particularly in Holothuriida and Dendrochirotida. Retaining the same barcode means that a sequence recovered with any of the three sets can be compared directly with the others.
 
-For some assemblages, the longer region may be especially useful. At the two-mismatch limit, seven of the eight species that LD added to SD5 belonged to Elasipodida. This brought coverage of the order from 14 to 21 of 22 species. On the Emperor Seamount Chain, for example, Elasipodida was one of the two most diverse orders collected (Kremenetskaia et al. 2026). Neither set matched any of the five Apodida in our panel.
+For surveys of deep-sea assemblages, the contribution of LD may be greater than the overall gain in coverage suggests. At the two-mismatch limit, seven of the eight species added by LD belonged to Elasipodida. The combined searches covered 21 of 22 species in this order, compared with 14 for SD5 alone. Elasipodida was one of the two most diverse orders collected on the Emperor Seamount Chain (Kremenetskaia et al. 2026).
 
-At the same threshold, both published primer pairs covered more sea cucumbers than SD5 on the common panel, but each also matched hundreds of other echinoderms. Even for SD5, ignoring the first base at each primer’s 5′ end added 258 non-target labels and just two sea cucumbers. In surveys of aquatic invertebrates, target sequences can account for a smaller fraction of reads than database searches suggest (Chen et al. 2025).
+The two reference pairs matched more sea cucumbers than SD5 on the common panel at the two-mismatch limit. Each also matched hundreds of other echinoderms, whereas SD5 matched none. The number of non-target matches for SD5 was particularly sensitive to how we scored the 5′ end. Omitting the first base of each primer added 258 non-target labels and just two sea cucumber species. In surveys of aquatic invertebrates, the fraction of reads assigned to the target group can be lower than database comparisons suggest (Chen et al. 2025).
 
-### 4.2 From a sequence to a species name
+### 4.2 Species identification from short barcodes
 
-Longer barcodes can help distinguish closely related fishes (Doorenspleet et al. 2025). Among the same 455 sea cucumber accessions, LD yielded 40 more distinct barcodes than SD5, yet the same seven species pairs still shared barcodes. Because the two regions differ at both ends, we cannot attribute the additional variation to length alone.
+Longer mitochondrial barcodes can distinguish some closely related fishes that share a short barcode (Doorenspleet et al. 2025). In our comparison of 455 sea cucumber accessions, LD distinguished 40 more sequence variants than SD5. The two regions differ in position as well as length, yet the same seven species pairs shared barcodes in both.
 
-Aquarium studies show how such ambiguity affects species identification in water samples. In developing μCeta, Ushio et al. (2025) found that all four candidate primer sets amplified cetacean DNA from tissue. In aquarium water, three of the four failed to identify at least one species correctly because the barcode varied too little among species. For SD5, just ten of 490 distinct barcodes occurred under multiple names, but those ten involved nearly one in eight sea cucumber species.
+How often barcode sharing affects identification depends on which species occur in a sample. In developing μCeta, Ushio et al. (2025) amplified cetacean DNA from tissue with all four candidate primer sets. In aquarium water, three sets gave incorrect identifications for at least one species because the barcode varied too little among species. For SD5, just 2% of the distinct barcodes occurred under multiple names, but those barcodes involved nearly one in eight of the 158 species.
 
-One such barcode occurred in 55 records of *Isostichopus badionotus* and one labelled *Stichopus horrens* (MN128376.1). Two studies used different names for this accession (Yang et al. 2019, Drake et al. 2021). Re-examining the voucher could clarify whether the two genera genuinely share this barcode (Section S4).
+A single reference record can change how we interpret a shared barcode. One sequence occurred in 55 records of *Isostichopus badionotus* and in one record labelled *Stichopus horrens* (MN128376.1). Yang et al. (2019) reported this accession as *Stichopus variegatus*, whereas Drake et al. (2021) listed it as *S. horrens*. Re-examining the voucher would help establish whether these two genera share a barcode (Section S4).
 
-For 65 species, only one SD5 record was available. Museum collections offer a way to expand this library, as Torres et al. (2026) showed for marine gastropods with Gastro16. Working with taxonomists to link sequences from several localities to vouchers, photographs and ossicle preparations would allow future researchers to revisit identifications (Watts et al. 2026).
+We know little about geographic variation in the SD5 barcode for the 65 species represented by a single record. Museum collections can help fill these gaps, as they did for marine gastropods in the Gastro16 study (Torres et al. 2026). Sea cucumber taxonomists can document variation across localities by linking reference sequences to specimens, photographs and ossicle preparations. These records also allow taxonomists to revisit identifications as species boundaries change (Watts et al. 2026).
 
-### 4.3 Testing MiCucumber across regions
+### 4.3 Regional evaluation of MiCucumber
 
-Most species in our evaluation also contributed to the selection of SD5. An independent test would ask whether SD5 retains its advantage in local assemblages. We recommend testing S, SD and SD5 in parallel on the same samples. We suggest KOD One PCR Master Mix (TOYOBO) for this comparison, following its use with MiFish (Kogayu et al. 2023).
+We recommend testing S, SD and SD5 in parallel on the same samples to see whether the differences in species coverage persist in local assemblages. We suggest KOD One PCR Master Mix (TOYOBO) for this comparison, following its use with MiFish (Kogayu et al. 2023). Mock communities of known composition would show which species each set misses. Seawater samples would also reveal the proportion of reads from other animals.
 
-The evaluation of the aquatic insect primers fwhF2/EPTDr2n across 92 Swiss rivers offers a precedent for regional comparisons (Leese et al. 2021, Brantschen et al. 2022). We invite colleagues across ocean basins to report which species each set detects or misses in mock communities of known composition. In seawater, the proportion of non-target reads would help us interpret differences among sites. Where gaps recur, comparing successive versions of MiCucumber on new samples would show whether gains in one region extend to others.
+The evaluation of the aquatic insect primers fwhF2/EPTDr2n across 92 Swiss rivers illustrates the value of comparing sites with different faunas (Leese et al. 2021, Brantschen et al. 2022). We invite colleagues across ocean basins to share species lists for each primer set, including known members of the local fauna that went undetected. Repeated omissions of the same lineages would help guide revisions of MiCucumber. Testing successive versions on new samples would show whether improvements in one region extend to others.
 
 ## 5 Conclusions
 
-SD5 more than tripled the coverage of SD at the one-mismatch limit while preserving the short 16S barcode. The first tests should compare S, SD and SD5 in parallel, with LD evaluated separately for surveys of Elasipodida. Species identification will depend on expanding voucher-based reference libraries with sea cucumber taxonomists.
+MiCucumber SD5 broadened coverage across sea cucumber lineages while retaining the short 16S barcode. The longer LD region added mainly Elasipodida and left the same seven species pairs unresolved. Local inventories and voucher collections will be essential for determining which sea cucumbers can be identified from seawater.
 
 ## Data availability
 
-Data S1 includes the primer catalogue, results for each accession and analysis scripts. Each record links the accession version to a taxonomic name and the selection decision (Takahashi et al. 2025). Source data are available from the [MiCucumber repository](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52) and [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701).
+Data S1 contains the primer catalogue, results for individual accessions and analysis scripts. Each record links a versioned accession to the species name and the decision to retain or exclude it (Takahashi et al. 2025). Source data are available from the [MiCucumber repository](https://github.com/GUIBA-EX/MiCucumber/tree/d9f920800dfaacf6c5a5b88dc1e1f5f4bcdffc52) and [MIDORI2 GB273](https://doi.org/10.5281/zenodo.22685701).
 
 ## Declarations
 
-**Ethics.** All analyses used public sequence records and involved no new animal sampling or sequencing.
+**Ethics.** We analysed publicly available sequences. The study involved no new animal sampling or sequencing.
 
 **Use of artificial intelligence.** OpenAI Codex assisted with literature searches, scripting, analysis, figure preparation and manuscript drafting.
 
